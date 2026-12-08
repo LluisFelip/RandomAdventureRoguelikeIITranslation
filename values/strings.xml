@@ -3332,6 +3332,7 @@
     <string name="food_cooked_fish">&font_white;Cooked &font_end;&font_blue;Fish&font_end;</string>
     <string name="share_dialog_title">Share</string>
     <string name="share_dialog_message">Share your hero\'s status as an image or as text!</string>
+    <string name="share_status_error">Error trying to share status, please, contact the developer!</string>
     <string name="button_share_image">As Image</string>
     <string name="button_share_text">As Text</string>
 
@@ -4020,6 +4021,12 @@
     <string name="a11y_unknown">Unknown</string>
     <string name="a11y_amount_out_of">%1$d out of %2$d</string>
     <string name="a11y_title_with_amount">%1$s, %2$s</string>
+    <string name="a11y_increase_attack">Increase Attack</string>
+    <string name="a11y_increase_defense">Increase Defense</string>
+    <string name="a11y_increase_speed">Increase Speed</string>
+    <string name="a11y_increase_intelligence">Increase Intelligence</string>
+    <string name="a11y_world_mark_island">Mark %1$s</string>
+    <string name="a11y_shop_sell_all">Sell all</string>
     <string name="a11y_cemetery_remove_action">Remove from graveyard</string>
     <string name="a11y_cemetery_info_for">Show details for %1$s</string>
     <string name="a11y_cemetery_row">%1$d. %2$s</string>
