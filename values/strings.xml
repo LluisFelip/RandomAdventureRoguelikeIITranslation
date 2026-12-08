@@ -3305,6 +3305,11 @@
     <string name="dungeon_offset_south">%1$d south</string>
     <string name="dungeon_offset_east">%1$d east</string>
     <string name="dungeon_offset_west">%1$d west</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="one">then %1$d more step</item>
+        <item quantity="other">then %1$d more steps</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (no known path yet)</string>
     <string name="dungeon_announce_floor">Floor %1$d.</string>
     <string name="dungeon_announce_open">Open: %1$s.</string>
     <string name="dungeon_announce_discovered">Discovered: %1$s.</string>
