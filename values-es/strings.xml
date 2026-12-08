@@ -3794,25 +3794,15 @@
     <string name="pyramid_was_cursed_and_closed">¡La &font_pyramid;Pirámide &font_end;estaba maldita y se cerró!</string>
     <string name="pyramid_is_now_open">¡La &font_pyramid;Pirámide &font_end;se ha abierto!</string>
     <string name="pyramid_didnt_open">La &font_pyramid;Pirámide &font_end;no se abrió…</string>
-    <string name="new_game_chicken_mode_selected">En el &font_animal;Modo Gallina &font_end;tendrás las siguientes ventajas:&br;&br;* Los &font_red;Monstruos &font_end;no bloquearán las interacciones con los &font_cyan;PNJs&font_end;.&br;&br;* Empezarás con algo más de &font_gold;Oro&font_end;.&br;&br;* Tus atributos iniciales serán ligeramente mejores.&br;&br;* Tendrás algo de &font_speed;Velocidad &font_end;extra cuando intentes &font_cyan;huir &font_end;de los &font_red;Monstruos&font_end;.&br;&br;* ¡Ten en cuenta que \"&font_animal;Modo Gallina&font_end;\" será mostrado en tu pantalla de estado!</string>
-    <string name="chicken_mode_checkbox">&font_animal;Modo Gallina&font_end;</string>
-    <string name="new_game_chicken_mode_not_selected">Disfruta la experiencia RAR II al completo.</string>
-    <string name="chicken_mode_in_stats">&font_animal;Modo Gallina&font_end;</string>
-    <string name="the_chicken_smiles_at_you">El &font_animal;Pollo &font_end;te sonríe…</string>
-    <string name="achievement_name_chicken_feed_chicken">Gallina Alimenta a Pollo</string>
-    <string name="achievement_desc_chicken_feed_chicken">Alimenta un Pollo en el Modo Gallina.</string>
 
     <string name="no_permadeath_gold_penalty">&br;&br;&font_cyan;* &font_end;Si mueres, perderás el &font_cyan;50% &font_end;del &font_gold;oro &font_end;que lleves encima.</string>
     <string name="pet_dead">(&font_red;&italic;Inconsciente&italic_end;&font_end;)</string>
 
     <string name="your_active_pet_is_not_dead">Tu &font_pet;Mascota &font_end;activa no está muerta…</string>
 
-    <string name="void_master_after_killing_text_3_new_chicken_mode">Vaya, vaya… Llevas un set completo del &font_void;Vacío&font_end;… Toma, esto es para tí…</string>
 
     <string name="tile_content_type_rubber_chicken">&font_animal;Pollo &font_end;de &font_legendary;Goma&font_end;</string>
 
-    <string name="achievement_name_rubber_chicken">Pollo de Goma</string>
-    <string name="achievement_desc_rubber_chicken">Mata al Maestro del Vacío con el equipo completo del Vacío en el Modo Gallina.</string>
 
     <string name="dead_reason_by_cactus">Moriste cogiendo un &font_cactus;Cactus&font_end;!</string>
 

@@ -3817,29 +3817,15 @@
     <string name="pyramid_was_cursed_and_closed">&font_pyramid;Kim tự tháp &font_end;đã bị nguyền rủa và đóng lại!</string>
     <string name="pyramid_is_now_open">&font_pyramid;Kim tự tháp &font_end;hiện đã mở!</string>
     <string name="pyramid_didnt_open">&font_pyramid;Kim tự tháp &font_end;đã không mở…</string>
-    <string name="new_game_chicken_mode_selected">Trong &font_animal;Chế độ Gà &font_end;bạn sẽ có những lợi thế sau:&br;&br;&font_cyan;* &font_end;&font_red;Quái vật &font_end;sẽ không chặn bạn tương tác với &font_cyan;NPC&font_end;.&br;&br;&font_cyan;* &font_end;
-        Bạn sẽ bắt đầu với một ít &font_gold;Vàng&font_end; bổ sung.&br;&br;&font_cyan;* &font_end;
-        Các chỉ số cơ bản ban đầu của bạn sẽ tốt hơn một chút.&br;&br;&font_cyan;* &font_end; Bạn sẽ có thêm &font_speed;Tốc độ &font_end;khi &font_cyan;bỏ chạy &font_end;khỏi &font_red;Quái vật&font_end;.&br;&br;&font_cyan;* &font_end;
-        \"&font_animal;Chế độ Gà&font_end;\" sẽ được hiển thị trong màn hình chỉ số &font_cyan;anh hùng &font_end;của bạn!&br;&br;Lưu ý, trong &font_animal;Chế độ Gà &font_end;nội dung cuối game sẽ bị khóa!</string>
-    <string name="chicken_mode_checkbox">Chế độ &font_animal;Gà&font_end;</string>
-    <string name="new_game_chicken_mode_not_selected">Tận hưởng trải nghiệm RAR II thông thường.</string>
-    <string name="chicken_mode_in_stats">Chế độ &font_animal;Gà&font_end;</string>
-    <string name="the_chicken_smiles_at_you">&font_animal;Con gà &font_end;mỉm cười với bạn…</string>
-    <string name="achievement_name_chicken_feed_chicken">Gà cho Gà ăn</string>
-    <string name="achievement_desc_chicken_feed_chicken">Cho một con Gà ăn trong Chế độ Gà.</string>
 
 
     <string name="no_permadeath_gold_penalty">&br;&br;&font_cyan;* &font_end;Nếu bạn chết, bạn sẽ mất &font_cyan;50% &font_end;số &font_gold;vàng &font_end;bạn đang mang theo.</string>
     <string name="pet_dead">(&font_red;&italic;Đã chết&italic_end;&font_end;)</string>
     <string name="your_active_pet_is_not_dead">&font_pet;Thú cưng &font_end;chính của bạn chưa chết…</string>
 
-    <string name="void_master_after_killing_text_3_new_chicken_mode">Chà chà… Ngươi đang mặc một bộ đồ &font_void;Hư không&font_end;
-        hoàn chỉnh… Đây, cầm lấy thứ này…</string>
 
     <string name="tile_content_type_rubber_chicken">Gà &font_animal;&font_end; &font_legendary;Cao su&font_end;</string>
 
-    <string name="achievement_name_rubber_chicken">Gà Cao su</string>
-    <string name="achievement_desc_rubber_chicken">Giết Bậc Thầy Hư Vô khi đang mặc một bộ Giáp Hư không hoàn chỉnh trong Chế độ Gà.</string>
 
     <string name="dead_reason_by_cactus">Bạn đã chết khi nhặt một &font_cactus;cây Xương rồng&font_end;!</string>
 

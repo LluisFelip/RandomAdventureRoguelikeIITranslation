@@ -3941,28 +3941,17 @@
     <string name="pyramid_was_cursed_and_closed">A &font_pyramid;Pirâmide &font_end;estava amaldiçoada e fechada!</string>
     <string name="pyramid_is_now_open">A &font_pyramid;Pirâmide &font_end;está aberta agora!</string>
     <string name="pyramid_didnt_open">A &font_pyramid;Pirâmide &font_end;não abriu…</string>
-    <string name="new_game_chicken_mode_selected">No &font_animal;Modo Franguinho &font_end;você terá as seguintes vantagens:&br;&br;* Os &font_red;monstros &font_end;não irão impedi-lo de interagir com &font_cyan;NPCs&font_end;.&br;&br;* Você começará com um pouco de &font_gold;Ouro&font_end;
-        extra.&br;&br;* A suas estatísticas básicas serão um pouco melhores.&br;&br;* Você terá &font_speed;Velocidade &font_end;extra quando estiver &font_cyan;fugindo &font_end;de &font_red;monstros&font_end;.&br;&br;* O \"&font_animal;Modo Franguinho&font_end;\" será exibido na tela de estatísticas da &font_cyan;Lenda&font_end;!</string>
-    <string name="chicken_mode_checkbox">&font_animal;Modo Franguinho&font_end;</string>
-    <string name="new_game_chicken_mode_not_selected">Divirta-se com a experiência RAR II normal.</string>
-    <string name="chicken_mode_in_stats">&font_animal;Modo Franguinho&font_end;</string>
-    <string name="the_chicken_smiles_at_you">O &font_animal;Franguinho &font_end;sorri para você…</string>
-    <string name="achievement_name_chicken_feed_chicken">Frango alimenta Frango</string>
-    <string name="achievement_desc_chicken_feed_chicken">Alimente um Frango no Modo Franguinho.</string>
 
 
     <string name="no_permadeath_gold_penalty">&br;&br;&font_cyan;* &font_end;Se morrer, você perderá &font_cyan;50% &font_end;do &font_gold;Ouro &font_end;que estiver caregando.</string>
     <string name="pet_dead">(&font_red;&italic;Morto&italic_end;&font_end;)</string>
     <string name="your_active_pet_is_not_dead">O seu &font_pet;Mascote &font_end;ativo não está morto…</string>
 
-    <string name="void_master_after_killing_text_3_new_chicken_mode">Vejam só… Você está usando um conjunto completo do &font_void;Vazio&font_end;… Aqui está…</string>
 
     <string name="tile_content_type_rubber_chicken">&font_animal;Frango&font_end;
         de &font_legendary;Borracha&font_end;</string>
 
 
-    <string name="achievement_name_rubber_chicken">Frango de Borracha</string>
-    <string name="achievement_desc_rubber_chicken">Mate o Mestre do Vazio usando o conjunto completo da Armadura do Vazio no Modo Franguinho.</string>
 
 
     <string name="dead_reason_by_cactus">Você morreu recolhendo um &font_cactus;Cacto&font_end;!</string>

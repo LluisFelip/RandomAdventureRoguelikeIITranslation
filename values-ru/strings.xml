@@ -3783,25 +3783,15 @@
     <string name="pyramid_was_cursed_and_closed">&font_pyramid;Пирамиду &font_end;прокляли и закрыли!</string>
     <string name="pyramid_is_now_open">&font_pyramid;Пирамида &font_end;теперь открыта!</string>
     <string name="pyramid_didnt_open">&font_pyramid;Пирамида &font_end;не открылась…</string>
-    <string name="new_game_chicken_mode_selected">В режиме &font_animal;Курочки &font_end;у вас будут следующие преимущества:&br;&br;* &font_red;Монстры &font_end;не помешают вам взаимодействовать с &font_cyan;NPC&font_end;.&br;&br;* Вы начнёте с дополнительным &font_gold;золотом&font_end;.&br;&br;* Ваши исходные характеристики будут выше.&br;&br;* У вас будет дополнительная &font_speed;скорость &font_end;при &font_cyan;побеге &font_end;от &font_red;монстров&font_end;.&br;&br;* \"&font_animal;Режим Курочки&font_end;\" будет отображаться на экране характеристик вашего &font_cyan;героя&font_end;!</string>
-    <string name="chicken_mode_checkbox">&font_animal;Режим Курочки&font_end;</string>
-    <string name="new_game_chicken_mode_not_selected">Наслаждайтесь обычным режимом RAR II.</string>
-    <string name="chicken_mode_in_stats">&font_animal;Режим Курочки&font_end;</string>
-    <string name="the_chicken_smiles_at_you">&font_animal;Курочка &font_end;улыбается тебе…</string>
-    <string name="achievement_name_chicken_feed_chicken">Курочка кормит курицу</string>
-    <string name="achievement_desc_chicken_feed_chicken">Покормить курицу в режиме Курочки.</string>
 
 
     <string name="no_permadeath_gold_penalty">&br;&br;&font_cyan;* &font_end;Если вы умрёте, то потеряете &font_cyan;50% &font_end;&font_gold;золота&font_end;, что вы носите с собой.</string>
     <string name="pet_dead">(&font_red;&italic;Смерть&italic_end;&font_end;)</string>
     <string name="your_active_pet_is_not_dead">Ваш активный &font_pet;питомец &font_end;жив…</string>
 
-    <string name="void_master_after_killing_text_3_new_chicken_mode">Что ж… На тебе полный комплект &font_void;Бездны&font_end;… Вот, возьми…</string>
 
     <string name="tile_content_type_rubber_chicken">&font_legendary;Резиновая &font_end;&font_animal;курица&font_end;</string>
 
-    <string name="achievement_name_rubber_chicken">Резиновая курица</string>
-    <string name="achievement_desc_rubber_chicken">Убить Владыку Бездны в полном комплекте Бездны в режиме Курочки.</string>
 
     <string name="dead_reason_by_cactus">Вы погибли, подбирая &font_cactus;кактус&font_end;!</string>
 

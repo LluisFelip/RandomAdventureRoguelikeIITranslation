@@ -3887,27 +3887,15 @@
     <string name="pyramid_was_cursed_and_closed">&font_pyramid;Piramit &font_end;lanetliydi ve kapandı!</string>
     <string name="pyramid_is_now_open">&font_pyramid;Piramit &font_end;artık açık!</string>
     <string name="pyramid_didnt_open">&font_pyramid;Piramit &font_end;açılmadı…</string>
-    <string name="new_game_chicken_mode_selected">&font_animal;Tavuk Modunda &font_end;şu avantajlara sahip olacaksın:&br;&br;&font_cyan;* &font_end;&font_red;Canavarlar &font_end;senin &font_cyan;NPC\'lerle etkileşime girmeni engellemeyecek&font_end;.&br;&br;&font_cyan;* &font_end;
-        Ekstra &font_gold;Altınla&font_end; başlayacaksın.&br;&br;&font_cyan;* &font_end; Taban başlangıç İstatistiklerin biraz daha iyi olacak.&br;&br;&font_cyan;* &font_end;&font_red;Canavarlardan&font_end; &font_cyan;kaçarken &font_end;ekstra &font_speed;hıza &font_end;sahip olacaksın.&br;&br;&font_cyan;* &font_end;
-        \"&font_animal;Tavuk Modu&font_end;\" &font_cyan;kahraman &font_end;istatistikleri ekranında gözükecek!</string>
-    <string name="chicken_mode_checkbox">&font_animal;Tavuk Modu&font_end;</string>
-    <string name="new_game_chicken_mode_not_selected">Normal RAR II deneyiminin tadını çıkar.</string>
-    <string name="chicken_mode_in_stats">&font_animal;Tavuk Modu&font_end;</string>
-    <string name="the_chicken_smiles_at_you">&font_animal;Tavuk &font_end;sana gülümsüyor…</string>
-    <string name="achievement_name_chicken_feed_chicken">Tavuk Tavuğu Besler</string>
-    <string name="achievement_desc_chicken_feed_chicken">Tavuk Modunda bir Tavuk Besle.</string>
 
 
     <string name="no_permadeath_gold_penalty">&br;&br;&font_cyan;* &font_end;Eğer ölürsen, &font_gold;taşırıdığın altınının &font_end;&font_cyan;%50sini &font_end;kaybedeceksin.</string>
     <string name="pet_dead">(&font_red;&italic;Ölü&italic_end;&font_end;)</string>
     <string name="your_active_pet_is_not_dead">Aktif &font_pet;Evcil Hayvanın &font_end;ölü değil…</string>
 
-    <string name="void_master_after_killing_text_3_new_chicken_mode">Pekala pekala… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this…</string>
 
     <string name="tile_content_type_rubber_chicken">&font_legendary;Rubber &font_end;&font_animal;Chicken&font_end;</string>
 
-    <string name="achievement_name_rubber_chicken">Plastik Tavuk</string>
-    <string name="achievement_desc_rubber_chicken">Tavuk modunda Hiçlik Zırhı Setinin her parçasını giyerken Hiçlik Ustası\'nı öldür</string>
 
     <string name="dead_reason_by_cactus">Bir &font_cactus;Kaktüs&font_end; alırken öldün!</string>
 
