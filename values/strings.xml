@@ -87,6 +87,7 @@
     <string name="button_shortcut_content_description">Add to combat shortcut</string>
     <string name="content_description_ranged_weapon_image">Ranged Weapon</string>
     <string name="content_description_dungeon_current_position_info">Current dungeon position button</string>
+    <string name="content_description_dungeon_minimap">Dungeon minimap. Use the Info button for directions.</string>
 
 
     <string name="menu_new_game">New Game</string>
@@ -3267,6 +3268,7 @@
 
     <string name="dungeon_exit">Exit</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">Info</string>
     <string name="dungeon_exit_dungeon">You exit %1$s.</string>
     <string name="dungeon_accessibility">You are at &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;in %3$s, Floor &font_cyan;%4$d&font_end;.&br;&br;You can move to the following directions: %5$s.</string>
     <string name="dungeon_can_go_up">You can go &font_cyan;up &font_end;from here.</string>
