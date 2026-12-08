@@ -176,7 +176,7 @@
     <string name="about_title">&line_break;О RAR II</string>
     <string name="about_text">Игра была создана одним человеком с любовью и терпением :)&br;&br;Я бы хотел услышать ваше мнение! Если у вас есть предложения и идеи - обязательно свяжитесь со мной!&br;&br;Надеюсь, вам понравится приключение!</string>
     <string name="about_discord">RAR II в Discord</string>
-    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_games" tools:sameAsEnglish="true">Archison Games</string>
     <string name="about_archison_website">Сайт Archison</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Здравствуй, герой! Как тебя зовут?</string>
@@ -305,7 +305,7 @@
     <string name="void_seal_message">Нечто перешло из мира, которого больше нет.&br;&br;Если &font_void;Фрагмент &font_end;&font_infinity;Бесконечности&font_end; принадлежал вам в мире до этого… назовите имя, которое вы носили там, и &font_void;Фрагмент&font_end;, который оно вам дало…</string>
     <string name="void_seal_message_again">Вы уже носите %1$d…&br;&br;Если в мире до этого вам принадлежал ещё один &font_void;Фрагмент&font_end;, назовите то имя и его печать.&br;&br;Уже названная печать потрачена.</string>
     <string name="void_seal_hint_hero_name">Имя героя</string>
-    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_hint_sigil" tools:sameAsEnglish="true">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
     <string name="void_seal_button_speak">Назвать</string>
     <string name="void_seal_accepted_title">&font_void;Бездна &font_end;&font_white;помнит&font_end;</string>
     <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Оно знает это имя…&br;&br;Оно помнит &font_cyan;%2$d &font_end;раз, когда вы укладывали его в землю, и ни одного не забыло…&br;&br;То, чем вы были, не будет потеряно: теперь вы &font_infinity;Вечный&font_end;.</string>
@@ -3877,7 +3877,7 @@
     <string name="animal_newt">Тритон</string>
     <string name="animal_parrot">Попугай</string>
     <string name="animal_dragonfly">Стрекоза</string>
-    <string name="animal_quetzalcoatlus">Quetzalcoatlus</string>
+    <string name="animal_quetzalcoatlus" tools:sameAsEnglish="true">Quetzalcoatlus</string>
     <string name="animal_koala">Коала</string>
     <string name="animal_smilodon">Смилодон</string>
 
@@ -3934,16 +3934,16 @@
     <string name="tile_content_type_obelisk">&font_gold;Обелиск&font_end;</string>
     <string name="tile_content_type_troll_portal">&font_green;Троллий &font_end;&font_portal;портал&font_end;</string>
 
-    <string name="obelisk_text_1">1. jlinwg f xfm</string>
-    <string name="obelisk_text_2">2. jwzxfjwy jyfrnyqz</string>
-    <string name="obelisk_text_3">3. yfmy jhfqu</string>
-    <string name="obelisk_text_4">4. hmnw jg qqnb ztd isf,</string>
-    <string name="obelisk_text_5">5. wztd utwI.</string>
-    <string name="obelisk_text_6">6. jmy pjjx ztd kN.</string>
-    <string name="obelisk_text_7">7. dfb wztd ymlnk,</string>
-    <string name="obelisk_text_8">8. ynfb isf gwt</string>
-    <string name="obelisk_text_9">9. xswzy sjajx</string>
-    <string name="obelisk_text_10">10. jmy pjjx,</string>
+    <string name="obelisk_text_1" tools:sameAsEnglish="true">1. jlinwg f xfm</string>
+    <string name="obelisk_text_2" tools:sameAsEnglish="true">2. jwzxfjwy jyfrnyqz</string>
+    <string name="obelisk_text_3" tools:sameAsEnglish="true">3. yfmy jhfqu</string>
+    <string name="obelisk_text_4" tools:sameAsEnglish="true">4. hmnw jg qqnb ztd isf,</string>
+    <string name="obelisk_text_5" tools:sameAsEnglish="true">5. wztd utwI.</string>
+    <string name="obelisk_text_6" tools:sameAsEnglish="true">6. jmy pjjx ztd kN.</string>
+    <string name="obelisk_text_7" tools:sameAsEnglish="true">7. dfb wztd ymlnk,</string>
+    <string name="obelisk_text_8" tools:sameAsEnglish="true">8. ynfb isf gwt</string>
+    <string name="obelisk_text_9" tools:sameAsEnglish="true">9. xswzy sjajx</string>
+    <string name="obelisk_text_10" tools:sameAsEnglish="true">10. jmy pjjx,</string>
 
     <string name="troll_island_dialog_title">&font_portal;Портал &font_end;&font_gold;на остров &font_end;&font_cyan;троллей&font_end;</string>
     <string name="troll_island_dialog_message">Появился странный &font_portal;портал&font_end;! Хотите войти?</string>

@@ -128,7 +128,7 @@
     <string name="about_title">&line_break;Về RAR II</string>
     <string name="about_text">Trò chơi này được tạo ra bởi một nhà phát triển độc lập với tất cả tình yêu và sự kiên nhẫn :)&br;&br;Tôi rất muốn nghe ý kiến của bạn! Xin đừng ngần ngại liên hệ và chia sẻ ý tưởng cũng như góp ý của bạn.&br;&br;Chúc bạn có một cuộc phiêu lưu vui vẻ!</string>
     <string name="about_discord">RAR II trên Discord</string>
-    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_games" tools:sameAsEnglish="true">Archison Games</string>
     <string name="about_archison_website">Trang web Archison</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Chào mừng, hỡi người hùng! Tên của bạn là gì?</string>
@@ -259,7 +259,7 @@
     <string name="void_seal_message">Có thứ gì đó đã băng qua từ một thế giới đã tàn lụi.&br;&br;Nếu một &font_void;Mảnh &font_end;&font_white;của &font_end;&font_infinity;Vô Cực&font_end; từng thuộc về ngươi trong thế giới trước thế giới này… hãy xướng lên cái tên ngươi từng mang ở đó, và &font_void;Mảnh &font_end;mà nó đã ban cho ngươi…</string>
     <string name="void_seal_message_again">Ngươi đã mang %1$d…&br;&br;Nếu còn một &font_void;Mảnh&font_end; khác từng thuộc về ngươi trong thế giới trước, hãy xướng lên cái tên đó và dấu ấn của nó.&br;&br;Dấu ấn đã xướng lên rồi thì không còn giá trị.</string>
     <string name="void_seal_hint_hero_name">Tên anh hùng</string>
-    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_hint_sigil" tools:sameAsEnglish="true">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
     <string name="void_seal_button_speak">Xướng lên</string>
     <string name="void_seal_accepted_title">&font_void;Hư Không &font_end;&font_white;Ghi Nhớ&font_end;</string>
     <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Nó biết cái tên này…&br;&br;Nó nhớ &font_cyan;%2$d &font_end;lần ngươi chôn nó xuống đất, và không quên một lần nào…&br;&br;Những gì ngươi từng là sẽ không mất đi: giờ đây ngươi là &font_infinity;Vĩnh Hằng&font_end;.</string>
@@ -3436,7 +3436,7 @@
     <string name="dungeon_infinite_vortex">Xoáy &font_void;&font_end; &font_infinity;Vô cực&font_end;</string>
     <string name="collection_tiles">Ô Địa hình</string>
     <string name="collection_cassettes">Băng Cassette</string>
-    <string name="cassette_menu">Menu</string>
+    <string name="cassette_menu" tools:sameAsEnglish="true">Menu</string>
     <string name="cassette_new_game">Chơi mới</string>
     <string name="cassette_journey">Hành trình</string>
     <string name="cassette_game_over">Kết thúc</string>
@@ -3445,7 +3445,7 @@
 
     <string name="button_play">Phát</string>
 
-    <string name="cassette_rar1_menu">RAR I - Menu</string>
+    <string name="cassette_rar1_menu" tools:sameAsEnglish="true">RAR I - Menu</string>
     <string name="cassette_rar1_journey">RAR I - Hành trình</string>
     <string name="cassette_rar1_game_over">RAR I - Kết thúc</string>
     <string name="cassette_rar1_collections">RAR I - Bộ sưu tập</string>
@@ -3903,7 +3903,7 @@
     <string name="animal_newt">Sa giông</string>
     <string name="animal_parrot">Vẹt</string>
     <string name="animal_dragonfly">Chuồn chuồn</string>
-    <string name="animal_quetzalcoatlus">Quetzalcoatlus</string>
+    <string name="animal_quetzalcoatlus" tools:sameAsEnglish="true">Quetzalcoatlus</string>
     <string name="animal_koala">Gấu Koala</string>
     <string name="animal_smilodon">Hổ răng kiếm</string>
 
@@ -3959,16 +3959,16 @@
     <string name="tile_content_type_obelisk">Đài tưởng niệm &font_gold;&font_end;</string>
     <string name="tile_content_type_troll_portal">Cổng &font_portal;&font_end; &font_green;Quỷ khổng lồ&font_end;</string>
 
-    <string name="obelisk_text_1">1. jlinwg f xfm</string>
-    <string name="obelisk_text_2">2. jwzxfjwy jyfrnyqz</string>
-    <string name="obelisk_text_3">3. yfmy jhfqu</string>
-    <string name="obelisk_text_4">4. hmnw jg qqnb ztd isf,</string>
-    <string name="obelisk_text_5">5. wztd utwI.</string>
-    <string name="obelisk_text_6">6. jmy pjjx ztd kN.</string>
-    <string name="obelisk_text_7">7. dfb wztd ymlnk,</string>
-    <string name="obelisk_text_8">8. ynfb isf gwt</string>
-    <string name="obelisk_text_9">9. xswzy sjajx</string>
-    <string name="obelisk_text_10">10. jmy pjjx,</string>
+    <string name="obelisk_text_1" tools:sameAsEnglish="true">1. jlinwg f xfm</string>
+    <string name="obelisk_text_2" tools:sameAsEnglish="true">2. jwzxfjwy jyfrnyqz</string>
+    <string name="obelisk_text_3" tools:sameAsEnglish="true">3. yfmy jhfqu</string>
+    <string name="obelisk_text_4" tools:sameAsEnglish="true">4. hmnw jg qqnb ztd isf,</string>
+    <string name="obelisk_text_5" tools:sameAsEnglish="true">5. wztd utwI.</string>
+    <string name="obelisk_text_6" tools:sameAsEnglish="true">6. jmy pjjx ztd kN.</string>
+    <string name="obelisk_text_7" tools:sameAsEnglish="true">7. dfb wztd ymlnk,</string>
+    <string name="obelisk_text_8" tools:sameAsEnglish="true">8. ynfb isf gwt</string>
+    <string name="obelisk_text_9" tools:sameAsEnglish="true">9. xswzy sjajx</string>
+    <string name="obelisk_text_10" tools:sameAsEnglish="true">10. jmy pjjx,</string>
 
     <string name="troll_island_dialog_title">Cổng &font_portal;&font_end; &font_gold;Đảo &font_end;&font_cyan;Quỷ khổng lồ&font_end;</string>
     <string name="troll_island_dialog_message">Một &font_portal;Cổng dịch chuyển &font_end;kỳ lạ đã xuất hiện! Bạn có muốn vào không?</string>
@@ -4018,7 +4018,7 @@
     <string name="spell_almost_kill_desc_combat">Bạn đánh %1$s! %2$s nhận &font_red;%3$d &font_end;sát thương!</string>
     <string name="you_left_the_monster_very_weak">Bạn đã khiến %1$s rất yếu! Tăng cơ hội &font_pet;bắt &font_end;nó!</string>
 
-    <string name="button_points_of_interest">POI</string>
+    <string name="button_points_of_interest" tools:sameAsEnglish="true">POI</string>
     <string name="used_item">Đã sử dụng %1$s!</string>
     <string name="material_type_apple">Táo &font_plant;&font_end;</string>
     <string name="tile_content_type_young_boy_not_so_young">Cậu bé không còn trẻ</string>

@@ -80,7 +80,7 @@
     <string name="about_title">&line_break;RAR II Hakkında</string>
     <string name="about_text">Bu oyun tek kişilik bir geliştirici takımı tarafından sevgi ve sabırla oluşturulmuştur :)&br;&br;Görüşlerini duymak isterim! Lütfen benimle iletişime geçmekten çekinme ve fikir ve önerilerini paylaş.&br;&br;Umarım macerandan zevk alırsın!</string>
     <string name="about_discord">Discord\'da RAR II</string>
-    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_games" tools:sameAsEnglish="true">Archison Games</string>
     <string name="about_archison_website">Archison Web Sitesi</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Hoşgeldin, kahraman! Adın ne?</string>
@@ -218,7 +218,7 @@
     <string name="void_seal_message">Sona ermiş bir dünyadan bir şey geçip geldi.&br;&br;Bu dünyadan önceki bir dünyada bir &font_void;Sonsuzluk &font_end;&font_infinity;Parçası&font_end; senindiyse… orada taşıdığın adı söyle, bir de sana verdiği &font_void;Parçayı&font_end;…</string>
     <string name="void_seal_message_again">Zaten %1$d tane taşıyorsun…&br;&br;Bu dünyadan önceki dünyada başka bir &font_void;Parça&font_end; senindiyse, o adı ve mührünü söyle.&br;&br;Bir kez söylenmiş mühür tükenir.</string>
     <string name="void_seal_hint_hero_name">Kahraman adı</string>
-    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_hint_sigil" tools:sameAsEnglish="true">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
     <string name="void_seal_button_speak">Söyle</string>
     <string name="void_seal_accepted_title">&font_void;Hiçlik &font_end;&font_white;Hatırlıyor&font_end;</string>
     <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Bu adı biliyor…&br;&br;Onu &font_cyan;%2$d &font_end;kez toprağa gömdüğünü hatırlıyor ve hiçbirini unutmadı…&br;&br;Eskiden ne olduysan kaybolmayacak: artık &font_infinity;Ebedi&font_end;sin.</string>
@@ -283,7 +283,7 @@
     <string name="inventory_equipment_levels_up_string">&font_green;\*&font_end;</string>
 
     <string name="status_health_two_dots">Sağlık:</string>
-    <string name="status_mana_two_dots">Mana:</string>
+    <string name="status_mana_two_dots" tools:sameAsEnglish="true">Mana:</string>
     <string name="status_hunger_two_dots">Açlık:</string>
     <string name="status_exp_two_dots">Tecrübe Puanı:</string>
     <string name="status_data">&font_cyan;Veri&font_end;</string>
@@ -305,7 +305,7 @@
     <string name="status_met_the_creator_times">Yaratıcıyla Tanıştığın Sayı: &font_asterisk_creator;%1$d&font_end;</string>
     <string name="status_general">&font_cyan;Genel&font_end;</string>
     <string name="status_health">Sağlık:&font_health;\t%1$d&font_end;/&font_health;%2$d&font_end;</string>
-    <string name="status_mana">Mana:&font_mana;\t%1$d&font_end;/&font_mana;%2$d&font_end;</string>
+    <string name="status_mana" tools:sameAsEnglish="true">Mana:&font_mana;\t%1$d&font_end;/&font_mana;%2$d&font_end;</string>
     <string name="status_hunger">Açlık:&font_hunger;\t%1$d&font_end;/&font_hunger;%2$d&font_end;</string>
     <string name="status_attack">Saldırı:&font_attack;\t%1$d&font_end;</string>
     <string name="status_defense">Savunma:\t&font_defense;%1$d&font_end;</string>
@@ -431,8 +431,8 @@
     <string name="material_leather">&font_leather;Deri&font_end;</string>
     <string name="material_yin_piece">&font_black_low;Yin&font_end; Parçası</string>
     <string name="material_yang_piece">&font_white;Yang&font_end; Parçası</string>
-    <string name="material_yin">&font_black_low;Yin&font_end;</string>
-    <string name="material_yang">&font_white;Yang&font_end;</string>
+    <string name="material_yin" tools:sameAsEnglish="true">&font_black_low;Yin&font_end;</string>
+    <string name="material_yang" tools:sameAsEnglish="true">&font_white;Yang&font_end;</string>
     <string name="material_volcanic_stone">&font_volcano;Volkanik&font_end; &font_stone;Taş&font_end;</string>
     <string name="material_icy_stone">&font_icy;Buzlu&font_end; &font_stone;Taş&font_end;</string>
     <string name="item_info_material_edible">&font_hunger;%1$d &font_end;açlık yenilemek için yenilebilir.</string>
@@ -546,7 +546,7 @@
     <string name="tile_type_jungle">Sık Orman</string>
     <string name="tile_type_mesa">Yüksek Ova</string>
     <string name="tile_type_taiga">Tayga</string>
-    <string name="tile_type_tundra">Tundra</string>
+    <string name="tile_type_tundra" tools:sameAsEnglish="true">Tundra</string>
     <string name="tile_type_volcano">Yanardağ</string>
     <string name="tile_type_lava">Lav</string>
     <string name="tile_type_deadland">Ölü Ülke</string>
@@ -585,12 +585,12 @@
     <string name="islandtype_aberration">Sapkın</string>
     <string name="islandtype_ooze">Balçık</string>
     <string name="islandtype_swarm">Böcek Sürüsü</string>
-    <string name="islandtype_elemental">Elemental</string>
+    <string name="islandtype_elemental" tools:sameAsEnglish="true">Elemental</string>
     <string name="islandtype_construct">Robotsu</string>
     <string name="islandtype_humanoid">İnsansı</string>
     <string name="islandtype_dragons">Ejderhalar</string>
     <string name="islandtype_giants">Devler</string>
-    <string name="islandtype_tyrant">Tyrant</string>
+    <string name="islandtype_tyrant" tools:sameAsEnglish="true">Tyrant</string>
     <string name="islandtype_heaven">Cennet</string>
 
     <string name="island_type_black_island">Siyah Ada</string>
@@ -819,7 +819,7 @@
     <string name="villager_text_hello_4" tools:ignore="UnusedResources">Selam!</string>
     <string name="villager_text_hello_5" tools:ignore="UnusedResources">Selam, maceraperest!</string>
     <string name="villager_text_hello_6" tools:ignore="UnusedResources">Selam, kahraman!</string>
-    <string name="villager_text_hello_7" tools:ignore="UnusedResources">Hey…</string>
+    <string name="villager_text_hello_7" tools:sameAsEnglish="true" tools:ignore="UnusedResources">Hey…</string>
     <string name="villager_text_hello_8" tools:ignore="UnusedResources">Hey, maceraperest…</string>
     <string name="villager_text_hello_9" tools:ignore="UnusedResources">Hey, kahraman…</string>
     <string name="villager_text_hello_10" tools:ignore="UnusedResources">Tanıştığıma memnun oldum!</string>
@@ -831,12 +831,12 @@
     <string name="villager_text_hello_16" tools:ignore="UnusedResources">Nasılsın?</string>
     <string name="villager_text_hello_17" tools:ignore="UnusedResources">Nasılsın, maceraperest?</string>
     <string name="villager_text_hello_18" tools:ignore="UnusedResources">Nasılsın, kahraman?</string>
-    <string name="villager_text_hello_19" tools:ignore="UnusedResources">Mmm…</string>
-    <string name="villager_text_hello_20" tools:ignore="UnusedResources">Pse…</string>
+    <string name="villager_text_hello_19" tools:sameAsEnglish="true" tools:ignore="UnusedResources">Mmm…</string>
+    <string name="villager_text_hello_20" tools:sameAsEnglish="true" tools:ignore="UnusedResources">Pse…</string>
     <string name="villager_text_hello_21" tools:ignore="UnusedResources">Vay!</string>
     <string name="villager_text_hello_22" tools:ignore="UnusedResources">Oh!</string>
     <string name="villager_text_hello_23" tools:ignore="UnusedResources">Eh!</string>
-    <string name="villager_text_hello_24" tools:ignore="UnusedResources">Hey!</string>
+    <string name="villager_text_hello_24" tools:sameAsEnglish="true" tools:ignore="UnusedResources">Hey!</string>
     <string name="villager_text_hello_25" tools:ignore="UnusedResources">Nasıl gidiyor ahbap!</string>
     <string name="villager_text_hello_26" tools:ignore="UnusedResources">Naber?</string>
     <string name="villager_text_hello_27" tools:ignore="UnusedResources">Naber, maceraperest?</string>
@@ -851,7 +851,7 @@
     <string name="villager_text_hello_36" tools:ignore="UnusedResources">Yo!</string>
     <string name="villager_text_hello_37" tools:ignore="UnusedResources">Merhaba.</string>
     <string name="villager_text_hello_38" tools:ignore="UnusedResources">Selam.</string>
-    <string name="villager_text_hello_39" tools:ignore="UnusedResources">Hey.</string>
+    <string name="villager_text_hello_39" tools:sameAsEnglish="true" tools:ignore="UnusedResources">Hey.</string>
     <string name="villager_text_hello_40" tools:ignore="UnusedResources" />
 
 
@@ -1356,7 +1356,7 @@
     <string name="skill_absorbs_health">Düşman &font_health;Sağlığını&font_end; emer</string>
     <string name="skill_absorbs_mana">Düşman &font_mana;Manasını&font_end; emer</string>
     <string name="skill_hunger_cost">Açlık: &font_hunger;%1$s&font_end;</string>
-    <string name="skill_mana_cost">Mana: &font_mana;%1$s&font_end;</string>
+    <string name="skill_mana_cost" tools:sameAsEnglish="true">Mana: &font_mana;%1$s&font_end;</string>
 
     <string name="action_trader_no_merchants_pending">Adada bulunacak &font_gold;tüccar &font_end;kalmadı.</string>
     <string name="action_trader_merchants_pending_amount">Adada bulunmayı bekleyen &font_cyan;%d&font_end; &font_gold;tüccar &font_end;var.</string>
@@ -1581,7 +1581,7 @@
     <string name="tile_content_type_inn">Han</string>
     <string name="tile_content_type_shop">Dükkan</string>
     <string name="tile_content_type_ship">Gemi</string>
-    <string name="tile_content_type_bar">Bar</string>
+    <string name="tile_content_type_bar" tools:sameAsEnglish="true">Bar</string>
     <string name="tile_content_type_tavern">Taverna</string>
     <string name="tile_content_type_bank">Banka</string>
     <string name="tile_content_type_stash">Depo</string>
@@ -1623,7 +1623,7 @@
     <string name="tile_content_type_shipwreck">Gemi Enkazı</string>
     <string name="tile_content_type_young_boy">Genç Erkek</string>
     <string name="tile_content_type_well">Kuyu</string>
-    <string name="tile_content_type_portal">&font_portal;Portal&font_end;</string>
+    <string name="tile_content_type_portal" tools:sameAsEnglish="true">&font_portal;Portal&font_end;</string>
     <string name="tile_content_type_crafting_recipe">&font_cyan;Üretim&font_end; Tarifi</string>
     <string name="tile_content_type_island_soul">&font_cyan;Ada Ruhu&font_end;</string>
     <string name="tile_content_type_food">Yiyecek</string>
@@ -1815,7 +1815,7 @@
         sahip olduğunu görüyorum. Eğer &font_cyan;%1$d &font_end;tane verirsen, sana karşılığında bir &font_gold;Kraliyet&font_end; &font_iron;Kalkanı &font_end;vereceğim.&br;&br;Anlaştık mı?</string>
     <string name="castle_message_royal_seal_not_enough">Yeterli &font_gold;RKraliyet Mührün&font_end; yok… &font_cyan;%1$d&font_end;
         olunca tekrar gel!</string>
-    <string name="bar_caps">Bar</string>
+    <string name="bar_caps" tools:sameAsEnglish="true">Bar</string>
     <string name="bar_text_question_eat_at_the" tools:ignore="PluralsCandidate">&font_gold;%1$,d Altına&font_end; yemek ister misin?</string>
     <string name="bar_not_hungry">Aç değilim…</string>
     <string name="bar_ate_at_the">%1$s\'de yedin.</string>
@@ -1931,7 +1931,7 @@
 
     <string name="monster_info_stats_at_level_1">(&font_cyan;%1$d&font_end;. seviyede istatistikler)</string>
     <string name="monster_info_health">&font_health;Sağlık&font_end;: &font_health;%1$d&font_end;</string>
-    <string name="monster_info_mana">&font_mana;Mana&font_end;: &font_mana;%1$d&font_end;</string>
+    <string name="monster_info_mana" tools:sameAsEnglish="true">&font_mana;Mana&font_end;: &font_mana;%1$d&font_end;</string>
     <string name="monster_info_attack">&font_attack;Saldırı&font_end;: &font_attack;%1$d&font_end;</string>
     <string name="monster_info_defense">&font_defense;Savunma&font_end;: &font_defense;%1$d&font_end;</string>
     <string name="monster_info_intelligence">&font_mana;Zeka&font_end;: &font_mana;%1$d&font_end;</string>
@@ -2056,7 +2056,7 @@
     <string name="spell_heavyrain_name">&font_water;Yoğun Yağmur&font_end;</string>
     <string name="spell_heavyrain_desc">Düşmana hasar vermek için &font_water;yoğun yağmur bulutları &font_end;çağırırsın ve düşmana iri su damlaları yağdırıp hasar verirsin..</string>
     <string name="spell_heavyrain_desc_combat">%1$s &font_water;yoğun yağmurdan &font_end;şikayetçi! %2$s &font_red;%3$d &font_end;hasar aldı.</string>
-    <string name="spell_tsunami_name">&font_water;Tsunami&font_end;</string>
+    <string name="spell_tsunami_name" tools:sameAsEnglish="true">&font_water;Tsunami&font_end;</string>
     <string name="spell_tsunami_desc">Güçlü bir &font_water;tsunami&font_end; çağırır.</string>
     <string name="spell_tsunami_desc_combat">%1$s &font_water;tsunamiden &font_end;muzdarip! %2$s &font_red;%3$d &font_end;hasar aldı.</string>
     <string name="spell_icebolt_name">&font_ice;Buzdan Ok&font_end;</string>
@@ -3025,8 +3025,8 @@
     <string name="race_dwarf">&font_red;Cüce&font_end;</string>
     <string name="race_halfling">&font_speed;Buçukluk&font_end;</string>
     <string name="race_gnome">&font_green;Gnom&font_end;</string>
-    <string name="race_elf">&font_gold;Elf&font_end;</string>
-    <string name="race_drow">&font_black_low;Drow&font_end;</string>
+    <string name="race_elf" tools:sameAsEnglish="true">&font_gold;Elf&font_end;</string>
+    <string name="race_drow" tools:sameAsEnglish="true">&font_black_low;Drow&font_end;</string>
     <string name="race_undead">&font_mushroom;Yaşayan Ölü&font_end;</string>
     <string name="race_orc">&font_dark_green;Ork&font_end;</string>
     <string name="race_lizard">&font_yellow;Kertenkele&font_end;</string>
@@ -3453,7 +3453,7 @@
     <string name="material_type_saphir">&font_saphir;Safir&font_end;</string>
     <string name="material_type_ruby">&font_ruby;Yakut&font_end;</string>
 
-    <string name="material_type_ankh">&font_gold;Ankh&font_end;</string>
+    <string name="material_type_ankh" tools:sameAsEnglish="true">&font_gold;Ankh&font_end;</string>
 
     <string name="material_type_infinity_energy">&font_infinity;Sonsuzluk &font_end;&font_cyan;Enerjisi&font_end;</string>
     <string name="material_type_creator_medal">&font_asterisk_creator;Yaratıcı &font_end;&font_white;Madalyası&font_end;</string>
@@ -3979,9 +3979,9 @@
     <string name="animal_newt">Semender</string>
     <string name="animal_parrot">Papağan</string>
     <string name="animal_dragonfly">Yusufçuk</string>
-    <string name="animal_quetzalcoatlus">Quetzalcoatlus</string>
-    <string name="animal_koala">Koala</string>
-    <string name="animal_smilodon">Smilodon</string>
+    <string name="animal_quetzalcoatlus" tools:sameAsEnglish="true">Quetzalcoatlus</string>
+    <string name="animal_koala" tools:sameAsEnglish="true">Koala</string>
+    <string name="animal_smilodon" tools:sameAsEnglish="true">Smilodon</string>
 
     <string name="food_kalamari_kebab">&font_pet;Kalamar &font_end;&font_wood;Kebabı&font_end;</string>
     <string name="food_impaled_insects">&font_wood;Şişe Geçirilmiş &font_end;&font_insect;Böcekler&font_end;</string>
@@ -4036,16 +4036,16 @@
     <string name="tile_content_type_obelisk">&font_gold;Dikilitaş&font_end;</string>
     <string name="tile_content_type_troll_portal">&font_green;Trol &font_end;&font_portal;Portalı&font_end;</string>
 
-    <string name="obelisk_text_1">1. jlinwg f xfm</string>
-    <string name="obelisk_text_2">2. jwzxfjwy jyfrnyqz</string>
-    <string name="obelisk_text_3">3. yfmy jhfqu</string>
-    <string name="obelisk_text_4">4. hmnw jg qqnb ztd isf,</string>
-    <string name="obelisk_text_5">5. wztd utwI.</string>
-    <string name="obelisk_text_6">6. jmy pjjx ztd kN.</string>
-    <string name="obelisk_text_7">7. dfb wztd ymlnk,</string>
-    <string name="obelisk_text_8">8. ynfb isf gwt</string>
-    <string name="obelisk_text_9">9. xswzy sjajx</string>
-    <string name="obelisk_text_10">10. jmy pjjx,</string>
+    <string name="obelisk_text_1" tools:sameAsEnglish="true">1. jlinwg f xfm</string>
+    <string name="obelisk_text_2" tools:sameAsEnglish="true">2. jwzxfjwy jyfrnyqz</string>
+    <string name="obelisk_text_3" tools:sameAsEnglish="true">3. yfmy jhfqu</string>
+    <string name="obelisk_text_4" tools:sameAsEnglish="true">4. hmnw jg qqnb ztd isf,</string>
+    <string name="obelisk_text_5" tools:sameAsEnglish="true">5. wztd utwI.</string>
+    <string name="obelisk_text_6" tools:sameAsEnglish="true">6. jmy pjjx ztd kN.</string>
+    <string name="obelisk_text_7" tools:sameAsEnglish="true">7. dfb wztd ymlnk,</string>
+    <string name="obelisk_text_8" tools:sameAsEnglish="true">8. ynfb isf gwt</string>
+    <string name="obelisk_text_9" tools:sameAsEnglish="true">9. xswzy sjajx</string>
+    <string name="obelisk_text_10" tools:sameAsEnglish="true">10. jmy pjjx,</string>
 
     <string name="troll_island_dialog_title">&font_gold;Trol &font_end;&font_cyan;Adası &font_end;&font_portal;Portalı &font_end;</string>
     <string name="troll_island_dialog_message">Garip bir &font_portal;Portal &font_end;belirdi! Girmek istiyor musun?</string>
@@ -4069,7 +4069,7 @@
     <string name="material_type_troll_crown">&font_green;Trol &font_end;&font_gold;Tacı&font_end;</string>
     <string name="troll_portal_enter_message">Bu &font_green;Trol &font_end;&font_portal;Portalına &font_end;girilsin mi?&br;&br;(Girersen bu adaya geri dönemeyeceksin…)</string>
 
-    <string name="tile_content_type_arena">&font_red;Arena&font_end;</string>
+    <string name="tile_content_type_arena" tools:sameAsEnglish="true">&font_red;Arena&font_end;</string>
     <string name="enter_arena_message">&font_red;Arenaya &font_end;girilsin mi?&br;&br;Aynı seviyedeki çeşitli düşmanlarla sırayla savaşacaksın.&br;&br;Kazanırsan özel bir ödül alacaksın!&br;&br;Katılım ücreti &font_gold;%d Altın&font_end;.</string>
     <string name="won_arena_message">Tebrikler!&br;&br;Kazandın! İşte ödülün: %1$s ve &font_gold;%2$d Altın&font_end;!&br;&br;Güle güle, şampiyon!</string>
     <string name="arena_already_completed">Bu &font_red;Arenayı &font_end;zaten kazandın, şampiyon!</string>

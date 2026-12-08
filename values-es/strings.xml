@@ -168,7 +168,7 @@
     <string name="collections_title">Colecciones</string>
     <string name="collection_plants">Plantas</string>
     <string name="collection_fishes">Peces</string>
-    <string name="collection_cactus">Cactus</string>
+    <string name="collection_cactus" tools:sameAsEnglish="true">Cactus</string>
     <string name="collection_monsters">Monstruos</string>
     <string name="collection_island">Islas</string>
     <string name="collection_icon">Icono de Colección</string>
@@ -180,7 +180,7 @@
     <string name="about_text">Creado por un desarrollador con mucho amor y paciencia :)&br;&br;Me encanta escuchar vuestra opinión, ¡suscribiros al subreddit y/o al canal Discord para compartir vuestras ideas o sugerencias!&br;&br;Espero que disfrutéis en vuestras aventuras.</string>
     <string name="about_reddit">RAR II en Reddit</string>
     <string name="about_discord">RAR II en Discord</string>
-    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_games" tools:sameAsEnglish="true">Archison Games</string>
     <string name="about_archison_website">Sitio web de Archison</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Bienvenido, ¡héroe! ¿Cuál es tu nombre?</string>
@@ -196,7 +196,7 @@
     <string name="advantage_worker">&font_wood;Trabajador&font_end;</string>
     <string name="advantage_alchemist">&font_alchemist;Alquimista&font_end;</string>
     <string name="advantage_blacksmith">&font_silver;Herrero&font_end;</string>
-    <string name="advantage_noble">&font_gold;Noble&font_end;</string>
+    <string name="advantage_noble" tools:sameAsEnglish="true">&font_gold;Noble&font_end;</string>
     <string name="advantage_librarian">&font_wood;Bibliotecario&font_end;</string>
     <string name="advantage_librarian_desc">(Empezarás con una receta de fabricación aleatoria, una poción de &font_cyan;experiencia &font_end;y 5 puntos de &font_cyan;habilidad&font_end;)</string>
     <string name="advantage_random_desc">(Empezarás con un talento aleatorio)</string>
@@ -223,8 +223,8 @@
     <string name="cemetery_permadeath">(&font_red;P&font_end;)</string>
     <string name="cemetery_no_permadeath">(&font_green;NP&font_end;)</string>
 
-    <string name="button_permadeath">Permadeath</string>
-    <string name="button_no_permadeath">No Permadeath</string>
+    <string name="button_permadeath" tools:sameAsEnglish="true">Permadeath</string>
+    <string name="button_no_permadeath" tools:sameAsEnglish="true">No Permadeath</string>
     <string name="button_start">Empezar</string>
     <string name="button_east">Este</string>
     <string name="button_south">  Sur  </string>
@@ -284,7 +284,7 @@
     <string name="button_pets">Mascota</string>
     <string name="button_rescue">Rescatar</string>
     <string name="button_learn">Aprender</string>
-    <string name="button_ranking">Ranking</string>
+    <string name="button_ranking" tools:sameAsEnglish="true">Ranking</string>
     <string name="button_about">Acerca de</string>
     <string name="button_feed">Alimentar</string>
     <string name="button_leave">Abandonar</string>
@@ -307,7 +307,7 @@
     <string name="void_seal_message">Algo ha cruzado desde un mundo que terminó.&br;&br;Si un &font_void;Fragmento &font_end;&font_white;del &font_end;&font_infinity;Infinito&font_end; fue tuyo en un mundo anterior a este… pronuncia el nombre que llevabas allí, y el &font_void;Fragmento &font_end;que te dio…</string>
     <string name="void_seal_message_again">Ya llevas %1$d…&br;&br;Si otro &font_void;Fragmento&font_end; fue tuyo en el mundo anterior a este, pronuncia ese nombre, y su sello.&br;&br;Un sello ya pronunciado queda gastado.</string>
     <string name="void_seal_hint_hero_name">Nombre del héroe</string>
-    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_hint_sigil" tools:sameAsEnglish="true">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
     <string name="void_seal_button_speak">Pronunciarlo</string>
     <string name="void_seal_accepted_title">El &font_void;Vacío &font_end;&font_white;Recuerda&font_end;</string>
     <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Conoce el nombre…&br;&br;Recuerda las &font_cyan;%2$d &font_end;veces que lo enterraste, y no olvidó ni una sola…&br;&br;Lo que fuiste no se perderá: ahora eres &font_infinity;Eterno&font_end;.</string>
@@ -343,7 +343,7 @@
     <string name="button_stash_mode">Alijo</string>
     <string name="button_stash_increase_stash">Mejorar &font_wood;Alijo&font_end;</string>
     <string name="button_scrap_per_gold">Desguazar: &font_gold;%1$,d&font_end; Oro</string>
-    <string name="button_feedback">&font_cyan;Feedback&font_end;</string>
+    <string name="button_feedback" tools:sameAsEnglish="true">&font_cyan;Feedback&font_end;</string>
     <string name="button_blacksmith_upgrade_equipment">Mejorar Equipo &font_green;\*&font_end;</string>
     <string name="button_blacksmith_scrap_equipment">&font_copper;Desguazar &font_end;Equipo</string>
     <string name="button_blacksmith_craft_bars">Fabricar &font_gold;Barras&font_end;</string>
@@ -373,9 +373,9 @@
     <string name="inventory_equipment_levels_up_string">&font_green;\*&font_end;</string>
 
     <string name="status_health_two_dots">Vida:</string>
-    <string name="status_mana_two_dots">Mana:</string>
+    <string name="status_mana_two_dots" tools:sameAsEnglish="true">Mana:</string>
     <string name="status_hunger_two_dots">Hambre:</string>
-    <string name="status_exp_two_dots">Exp:</string>
+    <string name="status_exp_two_dots" tools:sameAsEnglish="true">Exp:</string>
     <string name="status_data">&font_cyan;Info&font_end;</string>
     <string name="status_monsters_killed">Monstruos Eliminados: &font_attack;%1$d&font_end;</string>
     <string name="status_quests_completed">Misiones Completadas: &font_cyan;%1$d&font_end;</string>
@@ -393,14 +393,14 @@
     <string name="status_cause_of_death_unknown">Desconocida</string>
     <string name="status_ascended_times">Veces Ascendido: &font_green;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">El Creador (Veces Encontrado): &font_green;%1$d&font_end;</string>
-    <string name="status_general">&font_cyan;General&font_end;</string>
+    <string name="status_general" tools:sameAsEnglish="true">&font_cyan;General&font_end;</string>
     <string name="status_health">Vida:&font_health;\t%1$d&font_end;/&font_health;%2$d&font_end;</string>
-    <string name="status_mana">Mana:&font_mana;\t%1$d&font_end;/&font_mana;%2$d&font_end;</string>
+    <string name="status_mana" tools:sameAsEnglish="true">Mana:&font_mana;\t%1$d&font_end;/&font_mana;%2$d&font_end;</string>
     <string name="status_hunger">Hambre:&font_hunger;\t%1$d&font_end;/&font_hunger;%2$d&font_end;</string>
     <string name="status_attack">Ata:&font_attack;\t%1$d&font_end;</string>
-    <string name="status_defense">Def:\t&font_defense;%1$d&font_end;</string>
+    <string name="status_defense" tools:sameAsEnglish="true">Def:\t&font_defense;%1$d&font_end;</string>
     <string name="status_speed">Vel:\t&font_speed;%1$d&font_end;</string>
-    <string name="status_intelligence">Int:\t&font_mana;%1$d&font_end;</string>
+    <string name="status_intelligence" tools:sameAsEnglish="true">Int:\t&font_mana;%1$d&font_end;</string>
     <string name="status_caps">&font_cyan;Estado&font_end;</string>
     <string name="status_turns_in_game">Turnos: &font_cyan;%1$d&font_end;</string>
     <string name="status_currently_at">En &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;en &font_cyan;%3$s&font_end;</string>
@@ -408,8 +408,8 @@
     <string name="status_player_level">Nivel &font_cyan;%1$d&font_end;</string>
     <string name="status_player_experience_needed">Experiencia: &font_cyan;%1$,d&font_end;/&font_cyan;%2$,d&font_end;</string>
     <string name="status_player_gold">Oro: &font_gold;%1$,d &font_end;(&font_gold;%2$,d &font_end;+ &font_gold;%3$,d &font_end;en el &font_gold;Banco&font_end;)</string>
-    <string name="status_permadeath">&font_red;&bold;PERMADEATH&bold_end;&font_end;</string>
-    <string name="status_no_permadeath">&font_green;&bold;NO PERMADEATH&bold_end;&font_end;</string>
+    <string name="status_permadeath" tools:sameAsEnglish="true">&font_red;&bold;PERMADEATH&bold_end;&font_end;</string>
+    <string name="status_no_permadeath" tools:sameAsEnglish="true">&font_green;&bold;NO PERMADEATH&bold_end;&font_end;</string>
 
     <string name="shop_capitalised">Tienda</string>
     <string name="shop_title_sell">Tienda (Vender)</string>
@@ -507,9 +507,9 @@
     <string name="material_dust">&font_white;Polvo&font_end;</string>
     <string name="material_blood">&font_blood;Sangre&font_end;</string>
     <string name="material_eye">&font_swamp;Ojo&font_end;</string>
-    <string name="material_cactus">&font_cactus;Cactus&font_end;</string>
+    <string name="material_cactus" tools:sameAsEnglish="true">&font_cactus;Cactus&font_end;</string>
     <string name="material_mushroom">&font_mushroom;Seta&font_end;</string>
-    <string name="material_liana">&font_liana;Liana&font_end;</string>
+    <string name="material_liana" tools:sameAsEnglish="true">&font_liana;Liana&font_end;</string>
     <string name="material_string">&font_string;Cuerda&font_end;</string>
     <string name="material_fish">&font_cyan;Pez&font_end;</string>
     <string name="material_insect">&font_insect;Insecto&font_end;</string>
@@ -517,8 +517,8 @@
     <string name="material_leather">&font_leather;Cuero&font_end;</string>
     <string name="material_yin_piece">Pieza de &font_black_low;Yin&font_end;</string>
     <string name="material_yang_piece">Pieza de &font_white;Yang&font_end;</string>
-    <string name="material_yin">&font_black_low;Yin&font_end;</string>
-    <string name="material_yang">&font_white;Yang&font_end;</string>
+    <string name="material_yin" tools:sameAsEnglish="true">&font_black_low;Yin&font_end;</string>
+    <string name="material_yang" tools:sameAsEnglish="true">&font_white;Yang&font_end;</string>
     <string name="material_volcanic_stone">&font_stone;Piedra&font_end; &font_volcano;Volcánica&font_end;</string>
     <string name="material_icy_stone">&font_stone;Piedra&font_end; &font_icy;Helada&font_end;</string>
 
@@ -636,10 +636,10 @@
     <string name="tile_type_savanna">Sabana</string>
     <string name="tile_type_jungle">Jungla</string>
     <string name="tile_type_mesa">Colina Baja</string>
-    <string name="tile_type_taiga">Taiga</string>
-    <string name="tile_type_tundra">Tundra</string>
+    <string name="tile_type_taiga" tools:sameAsEnglish="true">Taiga</string>
+    <string name="tile_type_tundra" tools:sameAsEnglish="true">Tundra</string>
     <string name="tile_type_volcano">Volcán</string>
-    <string name="tile_type_lava">Lava</string>
+    <string name="tile_type_lava" tools:sameAsEnglish="true">Lava</string>
     <string name="tile_type_deadland">Tierra Muerta</string>
     <string name="tile_type_hell_fortress">Fortaleza Infernal</string>
     <string name="tile_type_cemetery">Cementerio</string>
@@ -655,7 +655,7 @@
     <string name="tile_type_crater">Cráter</string>
     <string name="tile_type_witch_hut">Cabaña de la Bruja</string>
     <string name="tile_type_tyrant_quarters">Cuartel del Tirano</string>
-    <string name="tile_type_oasis">Oasis</string>
+    <string name="tile_type_oasis" tools:sameAsEnglish="true">Oasis</string>
     <string name="tile_type_pyramid">Pirámide</string>
     <string name="tile_type_frozen_cave">Cueva Helada</string>
     <string name="tile_type_city">Ciudad</string>
@@ -671,12 +671,12 @@
     <string name="islandtype_high_mountains">Montañas Altas</string>
     <string name="islandtype_undead">No-Muertos</string>
     <string name="islandtype_plant">Planta</string>
-    <string name="islandtype_fey">Fey</string>
+    <string name="islandtype_fey" tools:sameAsEnglish="true">Fey</string>
     <string name="islandtype_beast">Bestia</string>
     <string name="islandtype_aberration">Aberración</string>
     <string name="islandtype_ooze">Limo</string>
     <string name="islandtype_swarm">Enjambre</string>
-    <string name="islandtype_elemental">Elemental</string>
+    <string name="islandtype_elemental" tools:sameAsEnglish="true">Elemental</string>
     <string name="islandtype_construct">Constructo</string>
     <string name="islandtype_humanoid">Humanoide</string>
     <string name="islandtype_dragons">Dragones</string>
@@ -934,8 +934,8 @@
     <string name="villager_text_hello_16" tools:ignore="UnusedResources">¿Cómo estás?</string>
     <string name="villager_text_hello_17" tools:ignore="UnusedResources">¿Cómo estás, aventurero?</string>
     <string name="villager_text_hello_18" tools:ignore="UnusedResources">¿Cómo estás, héroe?</string>
-    <string name="villager_text_hello_19" tools:ignore="UnusedResources">Mmm…</string>
-    <string name="villager_text_hello_20" tools:ignore="UnusedResources">Pse…</string>
+    <string name="villager_text_hello_19" tools:sameAsEnglish="true" tools:ignore="UnusedResources">Mmm…</string>
+    <string name="villager_text_hello_20" tools:sameAsEnglish="true" tools:ignore="UnusedResources">Pse…</string>
     <string name="villager_text_hello_21" tools:ignore="UnusedResources">¡Wow!</string>
     <string name="villager_text_hello_22" tools:ignore="UnusedResources">¡Oh!</string>
     <string name="villager_text_hello_23" tools:ignore="UnusedResources">¡Eh!</string>
@@ -1434,7 +1434,7 @@
     <string name="skill_absorbs_health">Absorbe &font_health;Vida&font_end; del enemigo</string>
     <string name="skill_absorbs_mana">Absorbe &font_mana;Mana&font_end; del enemigo</string>
     <string name="skill_hunger_cost">Hambre: &font_hunger;%1$s&font_end;</string>
-    <string name="skill_mana_cost">Mana: &font_mana;%1$s&font_end;</string>
+    <string name="skill_mana_cost" tools:sameAsEnglish="true">Mana: &font_mana;%1$s&font_end;</string>
 
     <string name="action_trader_no_merchants_pending">No quedan &font_gold;mercaderes &font_end;pendientes de encontrar en la isla.</string>
     <string name="action_trader_merchants_pending_amount">Hay &font_cyan;%d&font_end; &font_gold;mercaderes &font_end;pendientes de encontrar en la isla.</string>
@@ -1648,7 +1648,7 @@
     <string name="tile_content_type_armor">Armadura</string>
     <string name="tile_content_type_weapon">Arma</string>
     <string name="tile_content_type_shield">Escudo</string>
-    <string name="tile_content_type_material">Material</string>
+    <string name="tile_content_type_material" tools:sameAsEnglish="true">Material</string>
     <string name="tile_content_type_tool">Herramienta</string>
     <string name="tile_content_type_monster">Monstruo</string>
     <string name="tile_content_type_monster_corpse">Cadáver de Monstruo</string>
@@ -1658,7 +1658,7 @@
     <string name="tile_content_type_inn">Posada</string>
     <string name="tile_content_type_shop">Tienda</string>
     <string name="tile_content_type_ship">Barco</string>
-    <string name="tile_content_type_bar">Bar</string>
+    <string name="tile_content_type_bar" tools:sameAsEnglish="true">Bar</string>
     <string name="tile_content_type_tavern">Taverna</string>
     <string name="tile_content_type_bank">Banco</string>
     <string name="tile_content_type_stash">Alijo</string>
@@ -1668,7 +1668,7 @@
     <string name="tile_content_type_villager">Aldeano</string>
     <string name="tile_content_type_merchant">Mercader</string>
     <string name="tile_content_type_quest">Misión</string>
-    <string name="tile_content_type_animal">Animal</string>
+    <string name="tile_content_type_animal" tools:sameAsEnglish="true">Animal</string>
     <string name="tile_content_type_slave">Esclavo</string>
     <string name="tile_content_type_guard">Guardia</string>
     <string name="tile_content_type_pet">&font_pet;Mascota&font_end;</string>
@@ -1682,7 +1682,7 @@
     <string name="tile_content_type_witch">Bruja</string>
     <string name="tile_content_type_pier">Muelle</string>
     <string name="tile_content_type_sphinx">Esfinge</string>
-    <string name="tile_content_type_oasis">Oasis</string>
+    <string name="tile_content_type_oasis" tools:sameAsEnglish="true">Oasis</string>
     <string name="tile_content_type_farm">Granja</string>
     <string name="tile_content_type_windmill">Molino</string>
     <string name="tile_content_type_house">Casa</string>
@@ -1700,7 +1700,7 @@
     <string name="tile_content_type_shipwreck">Naufragio</string>
     <string name="tile_content_type_young_boy">Chico Joven</string>
     <string name="tile_content_type_well">Pozo</string>
-    <string name="tile_content_type_portal">&font_portal;Portal&font_end;</string>
+    <string name="tile_content_type_portal" tools:sameAsEnglish="true">&font_portal;Portal&font_end;</string>
     <string name="tile_content_type_crafting_recipe">Receta dfe &font_cyan;Creación&font_end;</string>
     <string name="tile_content_type_island_soul">&font_cyan;Alma de Isla&font_end;</string>
     <string name="tile_content_type_food">Comida</string>
@@ -1835,7 +1835,7 @@
     <string name="crafting_filter_tool">Herramienta</string>
     <string name="crafting_filter_food">Comida</string>
     <string name="crafting_filter_potion">Poción</string>
-    <string name="crafting_filter_material">Material</string>
+    <string name="crafting_filter_material" tools:sameAsEnglish="true">Material</string>
     <string name="crafting_filter_other">Otros</string>
 
     <string name="dead_reason_monster">¡Asesinado por %s!</string>
@@ -1871,7 +1871,7 @@
     <string name="castle_message_royal_seal_message">Veo que tienes algún &font_gold;Sello Real &font_end;del &font_gold;Rey&font_end;. Si me das &font_cyan;%1$d &font_end;, te daré un &font_iron;Escudo &font_end;&font_gold;Real&font_end;
         a cambio.&br;&br;¿Lo quieres?</string>
     <string name="castle_message_royal_seal_not_enough">No tienes suficientes &font_gold;Sellos Reales&font_end;… ¡Vuelve cuando tengas al menos &font_cyan;%1$d&font_end;!</string>
-    <string name="bar_caps">Bar</string>
+    <string name="bar_caps" tools:sameAsEnglish="true">Bar</string>
     <string name="bar_text_question_eat_at_the" tools:ignore="PluralsCandidate">¿Quieres comer por &font_gold;%1$,d &font_end;monedas de &font_gold;oro&font_end;?</string>
     <string name="bar_not_hungry">No tienes hambre…</string>
     <string name="bar_ate_at_the">Has comido en el %1$s.</string>
@@ -1975,7 +1975,7 @@
 
     <string name="monster_info_stats_at_level_1">(Datos al nivel &font_cyan;%1$d&font_end;)</string>
     <string name="monster_info_health">&font_health;Vida&font_end;: &font_health;%1$d&font_end;</string>
-    <string name="monster_info_mana">&font_mana;Mana&font_end;: &font_mana;%1$d&font_end;</string>
+    <string name="monster_info_mana" tools:sameAsEnglish="true">&font_mana;Mana&font_end;: &font_mana;%1$d&font_end;</string>
     <string name="monster_info_attack">&font_attack;Ataque&font_end;: &font_attack;%1$d&font_end;</string>
     <string name="monster_info_defense">&font_defense;Defensa&font_end;: &font_defense;%1$d&font_end;</string>
     <string name="monster_info_intelligence">&font_mana;Inteligencia&font_end;: &font_mana;%1$d&font_end;</string>
@@ -2029,7 +2029,7 @@
     <string name="skill_efficient_professional_saved_tool_usage">Salvas un uso de %1$s gracias a tu habilidad %2$s.</string>
     <string name="skill_discrete">&font_cyan;Discreto&font_end;</string>
     <string name="skill_discrete_description">Reduce un &font_cyan;33&font_end;% las probabilidades de ser atacado por un &font_red;monstruo&font_end;.</string>
-    <string name="skill_invisible">&font_cyan;Invisible&font_end;</string>
+    <string name="skill_invisible" tools:sameAsEnglish="true">&font_cyan;Invisible&font_end;</string>
     <string name="skill_invisible_description">Reduce un &font_cyan;66&font_end;% las probabilidades de ser atacado por un &font_red;monstruo&font_end;.</string>
     <string name="skill_invisible_discrete_avoided_monster_sensing_you">Has evitado que %1$s te detecte gracias a tu habilidad %2$s.</string>
     <string name="skill_carnivore">&font_cyan;Carnívoro&font_end;</string>
@@ -2095,7 +2095,7 @@
     <string name="spell_heavyrain_name">&font_water;Lluvia Pesada&font_end;</string>
     <string name="spell_heavyrain_desc">Invoca una &font_water;lluvia pesada &font_end;al enemigo.</string>
     <string name="spell_heavyrain_desc_combat">¡Invocas una &font_water;lluvia pesada &font_end;sobre %1$s! %2$s recibe &font_red;%3$d &font_end;puntos de daño.</string>
-    <string name="spell_tsunami_name">&font_water;Tsunami&font_end;</string>
+    <string name="spell_tsunami_name" tools:sameAsEnglish="true">&font_water;Tsunami&font_end;</string>
     <string name="spell_tsunami_desc">Invoca un poderoso &font_water;tsunami&font_end;.</string>
     <string name="spell_tsunami_desc_combat">¡Invocas un poderoso &font_water;tsunami &font_end;hacia %1$s! %2$s recibe &font_red;%3$d &font_end;puntos de daño.</string>
     <string name="spell_icebolt_name">&font_ice;Rayo de Hielo&font_end;</string>
@@ -2127,7 +2127,7 @@
     <string name="spell_windhole_name">&font_spell_wind;Agujero de Viento&font_end;</string>
     <string name="spell_windhole_desc">Invoca un &font_spell_wind;agujero de viento &font_end;letal.</string>
     <string name="spell_windhole_desc_combat">¡Invocas un &font_spell_wind;agujero de viento &font_end;letal sobre %1$s! %2$s recibe &font_red;%3$d &font_end;puntos de daño.</string>
-    <string name="spell_tornado_name">&font_spell_wind;Tornado&font_end;</string>
+    <string name="spell_tornado_name" tools:sameAsEnglish="true">&font_spell_wind;Tornado&font_end;</string>
     <string name="spell_tornado_desc">Invoca un poderoso &font_spell_wind;tornado&font_end;.</string>
     <string name="spell_tornado_desc_combat">¡Invocas un poderoso &font_spell_wind;tornado &font_end;sobre %1$s! %2$s recibe &font_red;%3$d &font_end;puntos de daño.</string>
     <string name="spell_electricjolt_name">&font_electric;Sacudida Eléctrica&font_end;</string>
@@ -2402,7 +2402,7 @@
     <string name="monster_action_shorsword">espada corta</string>
     <string name="monster_action_longsword">espada larga</string>
     <string name="monster_action_greatsword">gran espada</string>
-    <string name="monster_action_glaive">glaive</string>
+    <string name="monster_action_glaive" tools:sameAsEnglish="true">glaive</string>
     <string name="monster_action_spear">lanza</string>
     <string name="monster_action_dagger">daga</string>
     <string name="monster_action_sling">honda</string>
@@ -2474,13 +2474,13 @@
     <string name="achievement_name_filthy_rich">Rico</string>
     <string name="achievement_name_killer">Matador</string>
     <string name="achievement_name_assassin">Asesino</string>
-    <string name="achievement_name_terminator">Terminator</string>
-    <string name="achievement_name_questor">Questor</string>
+    <string name="achievement_name_terminator" tools:sameAsEnglish="true">Terminator</string>
+    <string name="achievement_name_questor" tools:sameAsEnglish="true">Questor</string>
     <string name="achievement_name_hard_worker">Trabajador Nato</string>
     <string name="achievement_name_employee_of_the_month">Empleado del mes</string>
     <string name="achievement_name_full_equip">Equipado hasta las…</string>
     <string name="achievement_name_traveller">Viajero</string>
-    <string name="achievement_name_willy_fog">Willy fog</string>
+    <string name="achievement_name_willy_fog" tools:sameAsEnglish="true">Willy fog</string>
     <string name="achievement_name_explorer">Explorador</string>
     <string name="achievement_name_completionist">Complecionista</string>
     <string name="achievement_name_isnt_it_cute">¿No es mono?</string>
@@ -2518,7 +2518,7 @@
     <string name="achievement_name_merchant">Mercader</string>
     <string name="achievement_name_merchant_master">Maestro Mercader</string>
     <string name="achievement_name_well_done">Mi pozo en un gozo</string>
-    <string name="achievement_name_bomberman">Bomberman</string>
+    <string name="achievement_name_bomberman" tools:sameAsEnglish="true">Bomberman</string>
     <string name="achievement_name_dont_touch_this">No tocar</string>
     <string name="achievement_name_my_treasure">Mi tesoro…</string>
     <string name="achievement_name_mimic">Mímico</string>
@@ -2713,7 +2713,7 @@
     <string name="void_master_after_killing_text_2">¿Tú de nuevo…? Vaya… Estoy sorprendido que hayas llegado tan lejos con mis &font_red;Monstruos &font_end;del &font_void;Vacío &font_end;por el mundo… Nos veremos de nuevo…</string>
     <string name="void_master_after_killing_text_3">Vaya vaya… ¿Qué ven mis ojos? Llevas un set completo del &font_void;Vacío&font_end;… Ahora mismo no hay nada más que te pueda ofrecer, pero vuelve pronto y te daré algo que necesitas…</string>
 
-    <string name="void_monster_prefix">&font_void;Void&font_end;</string>
+    <string name="void_monster_prefix" tools:sameAsEnglish="true">&font_void;Void&font_end;</string>
     <string name="your_ship_appears_magically">Tu &font_wood;Barco &font_end;aparece…</string>
 
     <string name="item_void_helmet">Casco del &font_void;Vacío&font_end;</string>
@@ -2973,7 +2973,7 @@
     <string name="race_halfling">&font_speed;Mediano&font_end;</string>
     <string name="race_gnome">&font_green;Gnomo&font_end;</string>
     <string name="race_elf">&font_gold;Elfo&font_end;</string>
-    <string name="race_drow">&font_black_low;Drow&font_end;</string>
+    <string name="race_drow" tools:sameAsEnglish="true">&font_black_low;Drow&font_end;</string>
     <string name="race_undead">&font_mushroom;No-muerto&font_end;</string>
     <string name="race_orc">&font_dark_green;Orco&font_end;</string>
     <string name="race_lizard">&font_yellow;Lagarto&font_end;</string>
@@ -3020,8 +3020,8 @@
 
     <string name="drink_beer_restored">¡Bebes &font_gold;Cerveza &font_end;y recuperas &font_health;%1$d &font_end;puntos de vida, &font_mana;%2$d &font_end;puntos de maná y &font_hunger;%3$d &font_end;puntos de hambre!</string>
 
-    <string name="skill_foodie">&font_food;Foodie&font_end;</string>
-    <string name="skill_gourmet">&font_food;Gourmet&font_end;</string>
+    <string name="skill_foodie" tools:sameAsEnglish="true">&font_food;Foodie&font_end;</string>
+    <string name="skill_gourmet" tools:sameAsEnglish="true">&font_food;Gourmet&font_end;</string>
 
     <string name="skill_foodie_description">Incrementa el máximo de hambre que se puede resistir, permitiendo aguantar más tiempo sin comer.</string>
     <string name="skill_gourmet_description">Incrementa el hambre regenerada cuando come.</string>
@@ -3294,7 +3294,7 @@
 
     <string name="dungeon_exit">Salir</string>
     <string name="dungeon_question_mark">\?</string>
-    <string name="dungeon_info">Info</string>
+    <string name="dungeon_info" tools:sameAsEnglish="true">Info</string>
     <string name="dungeon_exit_dungeon">Sales de %1$s.</string>
     <string name="dungeon_accessibility">Estás en &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;en %3$s, Piso &font_cyan;%4$d&font_end;.&br;&br;Puedes moverte en las siguientes direcciones: %5$s.</string>
     <string name="dungeon_can_go_up">Puedes &font_cyan;subir &font_end;hacia arriba desde aquí.</string>
@@ -3370,7 +3370,7 @@
     <string name="pyramid_interact">Interactuar</string>
     <string name="pyramid_opened">La Pirámide absorbe el &font_beetle_talisman;Talismán Escarabajo &font_end;y se abre!</string>
 
-    <string name="material_type_jade">&font_jade;Jade&font_end;</string>
+    <string name="material_type_jade" tools:sameAsEnglish="true">&font_jade;Jade&font_end;</string>
     <string name="material_type_quartz">&font_quartz;Quarzo&font_end;</string>
     <string name="material_type_jasper">&font_jasper;Jaspe&font_end;</string>
     <string name="material_type_sodalite">&font_sodalite;Sodalita&font_end;</string>
@@ -3381,7 +3381,7 @@
     <string name="material_type_saphir">&font_saphir;Zafiro&font_end;</string>
     <string name="material_type_ruby">&font_ruby;Rubí&font_end;</string>
 
-    <string name="material_type_ankh">&font_gold;Ankh&font_end;</string>
+    <string name="material_type_ankh" tools:sameAsEnglish="true">&font_gold;Ankh&font_end;</string>
 
     <string name="material_type_infinity_energy">&font_cyan;Energía &font_end;&font_infinity;Infinita&font_end;</string>
     <string name="material_type_creator_medal">&font_white;Medalla &font_end;del &font_asterisk_creator;Creador&font_end;</string>
@@ -3473,7 +3473,7 @@
     <string name="cassette_collector_message">¡Hola! Soy un &font_gold;Coleccionista &font_end;de &font_alchemist;Casetes&font_end;!&br;&br;Si por casualidad encuentras algún &font_alchemist;Casete&font_end;, ¿me lo darías? Te daría %1$s a cambio…</string>
     <string name="cassette_collector_you_dont_have_any_cassette">No tienes ningún &font_alchemist;Casete&font_end;…</string>
 
-    <string name="collection_material">Material</string>
+    <string name="collection_material" tools:sameAsEnglish="true">Material</string>
 
     <string name="material_type_red_opal">&font_onyx;Ópalo &font_end;&font_red;Rojo&font_end;</string>
     <string name="material_type_green_opal">&font_onyx;Ópalo &font_end;&font_green;Verde&font_end;</string>
@@ -3885,13 +3885,13 @@
     <string name="animal_newt">Tritón</string>
     <string name="animal_parrot">Loro</string>
     <string name="animal_dragonfly">Libélula</string>
-    <string name="animal_quetzalcoatlus">Quetzalcoatlus</string>
-    <string name="animal_koala">Koala</string>
-    <string name="animal_smilodon">Smilodon</string>
+    <string name="animal_quetzalcoatlus" tools:sameAsEnglish="true">Quetzalcoatlus</string>
+    <string name="animal_koala" tools:sameAsEnglish="true">Koala</string>
+    <string name="animal_smilodon" tools:sameAsEnglish="true">Smilodon</string>
 
     <string name="food_kalamari_kebab">&font_wood;Brocheta &font_end;&font_pet;de Calamar&font_end;</string>
     <string name="food_impaled_insects">&font_insect;Insectos &font_end;&font_wood;Ensartados&font_end;</string>
-    <string name="food_sushi">&font_blue;Sushi&font_end;</string>
+    <string name="food_sushi" tools:sameAsEnglish="true">&font_blue;Sushi&font_end;</string>
     <string name="food_stone_soup">&font_white;Sopa &font_end;&font_stone;de Piedra&font_end;</string>
     <string name="food_jello">&font_red;Gelatina&font_end;</string>
 
@@ -3942,16 +3942,16 @@
     <string name="tile_content_type_obelisk">&font_gold;Obelisco&font_end;</string>
     <string name="tile_content_type_troll_portal">&font_portal;Portal &font_end;&font_green;Trol&font_end;</string>
 
-    <string name="obelisk_text_1">1. jlinwg f xfm</string>
-    <string name="obelisk_text_2">2. jwzxfjwy jyfrnyqz</string>
-    <string name="obelisk_text_3">3. yfmy jhfqu</string>
-    <string name="obelisk_text_4">4. hmnw jg qqnb ztd isf,</string>
-    <string name="obelisk_text_5">5. wztd utwI.</string>
-    <string name="obelisk_text_6">6. jmy pjjx ztd kN.</string>
-    <string name="obelisk_text_7">7. dfb wztd ymlnk,</string>
-    <string name="obelisk_text_8">8. ynfb isf gwt</string>
-    <string name="obelisk_text_9">9. xswzy sjajx</string>
-    <string name="obelisk_text_10">10. jmy pjjx,</string>
+    <string name="obelisk_text_1" tools:sameAsEnglish="true">1. jlinwg f xfm</string>
+    <string name="obelisk_text_2" tools:sameAsEnglish="true">2. jwzxfjwy jyfrnyqz</string>
+    <string name="obelisk_text_3" tools:sameAsEnglish="true">3. yfmy jhfqu</string>
+    <string name="obelisk_text_4" tools:sameAsEnglish="true">4. hmnw jg qqnb ztd isf,</string>
+    <string name="obelisk_text_5" tools:sameAsEnglish="true">5. wztd utwI.</string>
+    <string name="obelisk_text_6" tools:sameAsEnglish="true">6. jmy pjjx ztd kN.</string>
+    <string name="obelisk_text_7" tools:sameAsEnglish="true">7. dfb wztd ymlnk,</string>
+    <string name="obelisk_text_8" tools:sameAsEnglish="true">8. ynfb isf gwt</string>
+    <string name="obelisk_text_9" tools:sameAsEnglish="true">9. xswzy sjajx</string>
+    <string name="obelisk_text_10" tools:sameAsEnglish="true">10. jmy pjjx,</string>
 
     <string name="troll_island_dialog_title">&font_portal;Portal &font_end;&font_cyan;Isla &font_end;&font_gold;Trol &font_end;</string>
     <string name="troll_island_dialog_message">¡Ha aparecido un extraño &font_portal;Portal&font_end;! ¿Quieres entrar?</string>
@@ -3975,7 +3975,7 @@
     <string name="material_type_troll_crown">&font_gold;Corona &font_end;&font_green;de Trol&font_end;</string>
     <string name="troll_portal_enter_message">¿Entrar en este &font_portal;Portal &font_end;&font_green;Trol&font_end;?&br;&br;(Si lo haces, no podrás volver a esta isla…)</string>
 
-    <string name="tile_content_type_arena">&font_red;Arena&font_end;</string>
+    <string name="tile_content_type_arena" tools:sameAsEnglish="true">&font_red;Arena&font_end;</string>
     <string name="enter_arena_message">¿Entrar en la &font_red;Arena&font_end;?&br;&br;Lucharás contra varios enemigos de tu mismo nivel, uno tras otro.&br;&br;¡Si ganas, obtendrás un premio especial!&br;&br;Participar cuesta &font_gold;%d de oro&font_end;.</string>
     <string name="won_arena_message">¡Enhorabuena!&br;&br;¡Has ganado! Aquí tienes tu premio: %1$s y &font_gold;%2$d de oro&font_end;.&br;&br;¡Adiós, campeón!</string>
     <string name="arena_already_completed">¡Ya ganaste en esta &font_red;Arena&font_end;, campeón!</string>
