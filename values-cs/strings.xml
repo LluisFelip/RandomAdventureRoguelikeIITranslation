@@ -138,11 +138,13 @@
     <string name="content_description_tile_content_image">Obrázek políčka</string>
     <string name="content_description_recipe_image">Obrázek receptu</string>
     <string name="content_description_monster_icon">Ikona příšery</string>
+    <string name="content_description_monster_captured">Příšera zajata</string>
     <string name="content_description_decrease_minimap_size">Zmenšit velikost minimapy</string>
     <string name="content_description_increase_minimap_size">Zvětšit velikost minimapy</string>
     <string name="button_shortcut_content_description">Přidat do zkratek v boji</string>
     <string name="content_description_ranged_weapon_image">Zbraň na dálku</string>
     <string name="content_description_dungeon_current_position_info">Tlačítko současné pozice v doupěti</string>
+    <string name="content_description_dungeon_minimap">Minimapa doupěte. Pro směry použij tlačítko Info.</string>
 
 
     <string name="menu_new_game">Nová hra</string>
@@ -195,6 +197,8 @@
     <string name="about_title">&line_break;O RAR II</string>
     <string name="about_text">Tato hra byla vytvořena s láskou a trpělivostí jediným vývojářem :)&br;&br;Rád si přečtu vaše názory! Neváhejte mě kontaktovat s jakýmikoliv nápady a chybami, na které narazíte.&br;&br;Užijte si své dobrodružství!</string>
     <string name="about_discord">RAR II na Discordu</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Web Archison</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Vítej, dobrodruhu! Jaké je tvé jméno?</string>
     <string name="new_game_hero_name">Dobrodruh</string>
@@ -296,6 +300,8 @@
     <string name="button_sort_by_level">Seřadit (úroveň)</string>
     <string name="button_sort_by_type">Seřadit (typ)</string>
     <string name="button_sort_by_az">Seřadit (A-Z)</string>
+    <string name="button_sort_by_mark">Řadit (Značka)</string>
+    <string name="button_sort_by_notes">Řadit (Info)</string>
     <string name="button_mine">Vytěžit</string>
     <string name="button_chop_tree">Pokácet strom</string>
     <string name="button_fish">Rybařit</string>
@@ -324,6 +330,23 @@
     <string name="button_deposit_bank">&font_gold;Vložit&font_end;</string>
     <string name="button_exit">Odejít</string>
     <string name="button_cancel">Zrušit</string>
+    <string name="void_seal_menu">Fragment Nekonečna</string>
+    <string name="void_seal_eternal">Věčný</string>
+    <string name="void_seal_title">&font_void;Fragment &font_end;&font_infinity;Nekonečna&font_end;</string>
+    <string name="void_seal_message">Něco přešlo ze světa, který skončil.&br;&br;Pokud ti ve světě před tímto patřil &font_void;Fragment &font_end;&font_infinity;Nekonečna&font_end;… vyslov jméno, které jsi tam nesl, a &font_void;Fragment &font_end;, který ti dalo…</string>
+    <string name="void_seal_message_again">Už neseš %1$d…&br;&br;Pokud ti ve světě před tímto patřil další &font_void;Fragment&font_end;, vyslov to jméno a jeho pečeť.&br;&br;Už vyslovená pečeť je spotřebovaná.</string>
+    <string name="void_seal_hint_hero_name">Jméno hrdiny</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">Vyslovit</string>
+    <string name="void_seal_accepted_title">&font_void;Prázdnota &font_end;&font_white;si pamatuje&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Zná to jméno…&br;&br;Pamatuje si &font_cyan;%2$d &font_end;případů, kdy jsi ji uložil do země, a nezapomněla na jediný z nich…&br;&br;To, čím jsi byl, nebude ztraceno: nyní jsi &font_infinity;Věčný&font_end;.</string>
+    <string name="void_seal_accepted_message_again">&font_infinity;%1$s&font_end; také…&br;&br;Další z tvých jmen a &font_cyan;%2$d &font_end;smrtí, které mi způsobilo. Teď si tedy musím pamatovat &font_cyan;%3$d &font_end;tebe.&br;&br;Netěší mě to…</string>
+    <string name="void_seal_rejected_spent">To už bylo vysloveno… Je to spotřebované.&br;&br;Přines mi jméno, které jsem neslyšela.</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;To, co jsi nesl, je zase tvé. Tento putuje jako &font_infinity;Věčný&font_end;.</string>
+    <string name="void_seal_rejected_title">&font_void;Ticho&font_end;</string>
+    <string name="void_seal_rejected_sigil">Ta pečeť tady nic neznamená. Zkontroluj ji a vyslov znovu.</string>
+    <string name="void_seal_rejected_name">Pečeť je pravá… ale to není jméno, pro které byla vytvořena.</string>
+    <string name="void_seal_rejected_version">Tuto pečeť vytvořil svět novější než tento. Zatím ji nelze přečíst.</string>
     <string name="button_free">Osvobodit</string>
     <string name="button_thanks">Díky</string>
     <string name="button_idontknow">Nevím…</string>
@@ -396,6 +419,8 @@
     <string name="status_main_story_times">Hlavní příběh dokončen: &font_green;%1$d&font_end;</string>
     <string name="status_void_master_times">Pán prázdnoty poražen: &font_green;%1$d&font_end;</string>
     <string name="status_deaths">Smrtí: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">Příčina smrti:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">Neznámá</string>
 
     <string name="status_ascended_times">Ascended Times: &font_green;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">Poslán ke Stvořiteli: &font_green;%1$d&font_end;</string>
@@ -1673,6 +1698,7 @@
     <string name="tile_content_type_tool">Nástroj</string>
     <string name="tile_content_type_monster">Příšera</string>
     <string name="tile_content_type_monster_corpse">Tělo příšery</string>
+    <string name="tile_content_type_monster_flesh">Maso příšery</string>
     <string name="tile_content_type_firecamp">Táborák</string>
     <string name="tile_content_type_material_source">Zdrojmateriálu</string>
     <string name="tile_content_type_inn">Hostinec</string>
@@ -3309,6 +3335,7 @@
 
     <string name="dungeon_exit">Exit</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">Info</string>
     <string name="dungeon_exit_dungeon">You exit %1$s.</string>
     <string name="dungeon_accessibility">You are at &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;in %3$s, Floor &font_cyan;%4$d&font_end;.&br;&br;You can move to the following directions: %5$s.</string>
     <string name="dungeon_can_go_up">You can go &font_cyan;up &font_end;from here.</string>
@@ -3326,8 +3353,39 @@
     <string name="dungeon_south_content">&font_cyan;South&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;East&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;West&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;Směry&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: jdi &font_cyan;%2$s&font_end;, vzdálenost %3$s.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="one">%1$d krok</item>
+        <item quantity="few">%1$d kroky</item>
+        <item quantity="many">%1$d kroku</item>
+        <item quantity="other">%1$d kroků</item>
+    </plurals>
+    <string name="dungeon_nearest_item">Nejbližší předmět</string>
+    <string name="dungeon_nearest_monster">Nejbližší příšera</string>
+    <string name="dungeon_stairs_down">Schody dolů</string>
+    <string name="dungeon_stairs_up">Schody nahoru</string>
+    <string name="dungeon_way_out">Východ</string>
+    <string name="dungeon_known_title">&font_cyan;Objeveno v tomto patře&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">V tomto patře zatím nebylo nic dalšího objeveno.</string>
+    <string name="dungeon_offset_north">%1$d na sever</string>
+    <string name="dungeon_offset_south">%1$d na jih</string>
+    <string name="dungeon_offset_east">%1$d na východ</string>
+    <string name="dungeon_offset_west">%1$d na západ</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="one">poté ještě %1$d krok</item>
+        <item quantity="few">poté ještě %1$d kroky</item>
+        <item quantity="many">poté ještě %1$d kroku</item>
+        <item quantity="other">poté ještě %1$d kroků</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (zatím neznámá cesta)</string>
+    <string name="dungeon_announce_floor">Patro %1$d.</string>
+    <string name="dungeon_announce_open">Otevřeno: %1$s.</string>
+    <string name="dungeon_announce_discovered">Objeveno: %1$s.</string>
     <string name="dungeon_boss">&font_dungeon_boss;Boss&font_end;</string>
     <string name="settings_show_combat_shortcuts">Enable Combat Shortcuts</string>
+    <string name="settings_combat_animations">Povolit animace v boji</string>
 
     <string name="dungeon_enter_portal">Enter Portal</string>
     <string name="dungeon_entered_portal">You entered the portal and appeared at the entrance of the dungeon!</string>
@@ -3344,6 +3402,7 @@
     <string name="food_cooked_fish">&font_white;Cooked &font_end;&font_blue;Fish&font_end;</string>
     <string name="share_dialog_title">Share</string>
     <string name="share_dialog_message">Share your hero\'s status as an image or as text!</string>
+    <string name="share_status_error">Chyba při sdílení stavu, kontaktuj prosím vývojáře!</string>
     <string name="button_share_image">As Image</string>
     <string name="button_share_text">As Text</string>
 
@@ -3441,6 +3500,9 @@
     <string name="title_the_ascended_male">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_female">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
+    <string name="title_the_eternal_male">%1$s, &font_infinity;Věčný&font_end;</string>
+    <string name="title_the_eternal_female">%1$s, &font_infinity;Věčná&font_end;</string>
+    <string name="title_the_eternal_no_gender">%1$s, &font_infinity;Věčné&font_end;</string>
 
     <string name="material_type_ascension_flame">&asterisk_ascend_color;Ascension &font_end;&font_red;Flame&font_end;</string>
 
@@ -3716,6 +3778,7 @@
 
     <string name="tool_chopping_axe_infinite">&font_infinity;Infinite &font_end;&font_wood;Chopping &font_end;Axe</string>
     <string name="tool_pickaxe_infinite">&font_infinity;Infinite &font_end;&font_silver;Pickaxe&font_end;</string>
+    <string name="tool_shovel_infinite">&font_infinity;Nekonečná &font_end;&font_stone;lopata&font_end;</string>
     <string name="tool_fishing_rod_infinite">&font_infinity;Infinite &font_end;&font_cyan;Fishing &font_end;Rod</string>
     <string name="tool_net_infinite">&font_infinity;Infinite &font_end;&font_insect;Net&font_end;</string>
     <string name="tool_skinning_knife_infinite">&font_infinity;Infinite &font_end;&font_skin;Skinning &font_end;Knife</string>
@@ -3808,6 +3871,7 @@
     <string name="settings_show_progress_bars">Show Progress Bars</string>
 
     <string name="wise_have_in_void_island">Great, you are here! You should be careful… Creatures here are more dangerous… And there\'s a powerful being waiting for you…</string>
+    <string name="void_master_after_killing_text_void_touched">Ty…&br;&br;Tato slova jsem ti už řekl… Ve světě, který je nyní popelem, v tom, který se potopil dřív, než se narodil tento.&br;&br;&font_infinity;%1$s&font_end;. Uložil jsi mě tam do země &font_cyan;%2$d &font_end;krát a &font_cyan;%2$d &font_end;krát jsem se probudil pod nebem, které tvé jméno nikdy neslyšelo…&br;&br;A přesto jsi přešel. Přechází téměř nic.&br;&br;Zabíjej mě tady, jak často chceš. Čekal jsem…</string>
 
     <string name="void_master_after_killing_text_3_new">Well well… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this… You will know what to do with it… See you soon…</string>
     <string name="settings_show_double_space_map">Double Space In Map</string>
@@ -3923,8 +3987,11 @@
 
     <string name="island_type_troll">&font_gold;Troll&font_end;</string>
     <string name="island_arrival_type_troll_island">You arrive to what seems to be a small island. You hear some growlings in the distance.</string>
+    <string name="island_type_dream">&font_cyan;Sen&font_end;</string>
+    <string name="island_arrival_type_dream_island">Zdá se, že jsi usnul, ale dorazil jsi na takové snové místo. Cítíš tu mír a klid…</string>
 
     <string name="tile_type_troll_cave">Troll Cave</string>
+    <string name="tile_type_dream_cloud">&font_cyan;Snový oblak&font_end;</string>
 
     <string name="achievement_name_troll_hunter">Troll Hunter</string>
     <string name="achievement_desc_troll_hunter">Arrive to a Troll Island for the first time.</string>
@@ -3940,7 +4007,10 @@
     <string name="enter_arena_message">Enter the &font_red;Arena&font_end;?&br;&br;You will fight against various enemies of your same level, one after the other.&br;&br;If you win, you will earn a special prize!&br;&br;It costs &font_gold;%d Gold &font_end;to participate.</string>
     <string name="won_arena_message">Congratulations!&br;&br;You won! Here you have the prize: %1$s and &font_gold;%2$d Gold&font_end;!&br;&br;Bye, champion!</string>
     <string name="arena_already_completed">You already won in this &font_red;Arena&font_end;, champion!</string>
+    <string name="achievement_arena_fighter" tools:ignore="MissingTranslation">Bojovník z arény</string>
     <string name="achievement_desc_arena_fighter">Win in the Arena for the first time.</string>
+    <string name="achievement_dreamer" tools:ignore="MissingTranslation">&font_cyan;Snílek&font_end;</string>
+    <string name="achievement_desc_dreamer">Poprvé narazit na Snový ostrov.</string>
 
     <string name="title_the_arena_fighter_male">%1$s, the &font_red;Arena Fighter&font_end;</string>
     <string name="title_the_arena_fighter_female">%1$s, the &font_red;Arena Fighter&font_end;</string>
@@ -3955,6 +4025,28 @@
     <string name="spell_almost_kill_desc">Hits the enemy, leaving it at 1 health points if its health was greater than 1, otherwise you kill it.</string>
     <string name="spell_almost_kill_desc_combat">You hit %1$s! %2$s receives &font_red;%3$d &font_end;damage!</string>
     <string name="you_left_the_monster_very_weak">You left %1$s very weak! Increased chances of &font_pet;capturing &font_end;it!</string>
+    <string name="button_points_of_interest">Místa</string>
+    <string name="used_item">Použito: %1$s!</string>
+    <string name="material_type_apple">&font_plant;Jablko&font_end;</string>
+    <string name="tile_content_type_young_boy_not_so_young">Ne tak mladý chlapec</string>
+    <string name="skill_beer_crafter">&font_gold;Výrobce &font_end;&font_cyan;piva&font_end;</string>
+    <string name="skill_elven_magic">&font_mana;Elfí magie&font_end;</string>
+    <string name="skill_vision">&font_mushroom;Vidění&font_end;</string>
+    <string name="skill_beer_crafter_description">Umí vyrobit &font_gold;pivo &font_end;a &font_epic;epické&font_end; &font_gold;pivo&font_end;</string>
+    <string name="skill_elven_magic_description">Máš navíc &font_mana;many &font_end;(&font_cyan;+25&font_end;)</string>
+    <string name="skill_vision_description">Máš v doupěti rozšířený zrak i bez &font_red;pochodně&font_end;.</string>
+    <string name="tile_content_type_black_hole">&font_ash;Černá díra&font_end;</string>
+    <string name="black_hole_no_interaction_message">Je to &font_ash;Černá díra&font_end;, která vypadá, že je připravena pohltit cokoli… Raději na ni nesahej…</string>
+    <string name="black_hole_not_enough_flame">Tvůj &font_red;Plamen &font_end;&asterisk_ascend_color;Vzestupu &font_end;jako by zářil silněji, když se přiblížíš k této &font_ash;Černé díře&font_end;…</string>
+    <string name="black_hole_not_enough_flames">Tvé &font_red;Plameny &font_end;&asterisk_ascend_color;Vzestupu &font_end;jako by zářily silněji, když se přiblížíš k této &font_ash;Černé díře&font_end;…</string>
+    <string name="black_hole_enough_flame">Tvé &font_red;Plameny &font_end;&asterisk_ascend_color;Vzestupu &font_end;jako by zářily silněji, když se přiblížíš k této &font_ash;Černé díře&font_end;…&br;&br;&font_ash;Černá díra &font_end;žádá tvé &font_red;Plameny &font_end;&asterisk_ascend_color;Vzestupu&font_end;… chceš je do ní hodit?</string>
+    <string name="achievement_desc_black_hole">Vhoď všechny své &font_red;Plameny &font_end;&asterisk_ascend_color;Vzestupu &font_end;do &font_ash;Černé díry&font_end;!</string>
+    <string name="title_the_black_hole">%1$s, &font_ash;Černá díra&font_end;</string>
+    <string name="title_the_dreamer">%1$s, &font_cyan;Snílek&font_end;</string>
+    <string name="black_hole_disappears">Černá díra zmizí a s ní i tvé Plameny Vzestupu… ale všimneš si, že se tvé tělo nějak změnilo…</string>
+    <string name="status_black_hole_level">&font_ash;Černá díra &font_end;&font_cyan;úroveň&font_end;&font_white;: &font_end;&font_red;%1$d&font_end;</string>
+    <string name="island_fix_title">Stvořitel</string>
+    <string name="island_fix_message">Pozor, hrdino… V tomto světě a na posledním ostrově, kam jsi cestoval, došlo k chybě, a musel jsem tě teleportovat na tvůj počáteční ostrov, abys nebyl navždy zničen…&br;&br;Tyto chyby jsou staré rány — slabé ozvěny světa ostrovů, který se utopil dávno předtím, než se z jeho trosek zrodil ten tvůj…&br;&br;Odpusť bohům i mně tuto potíž, doufám, že je jinak vše v pořádku!</string>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- SAVE EXPORT / IMPORT                                                                    -->
@@ -3977,6 +4069,35 @@
     <string name="text_import_unsupported_version_message">Tato uložená hra byla exportována z novější verze hry. Aktualizuj prosím Random Adventure Roguelike II a zkus to znovu.</string>
     <string name="text_import_failed_title">Import se nezdařil</string>
     <string name="text_import_failed_message">Uloženou hru se nepodařilo importovat. Tvé pozice nebyly změněny.</string>
+    <string name="text_new_game_name_needed">Nejdřív prosím napiš jméno svého hrdiny.</string>
+    <string name="text_journey_log_copied">Záznam dobrodružství zkopírován!</string>
+    <string name="text_save_progress_preparing">Připravuji…</string>
+    <string name="text_save_progress_packing_islands">Balím ostrovy…</string>
+    <string name="text_save_progress_writing_islands">Zapisuji ostrovy…</string>
+    <string name="text_save_progress_finishing">Dokončuji…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">Odemčeno</string>
+    <string name="a11y_achievement_locked">Zamčeno</string>
+    <string name="a11y_achievement_hidden">Skrytý úspěch</string>
+    <string name="a11y_achievement_row">%1$s. %2$s. %3$s</string>
+    <string name="a11y_unknown">Neznámé</string>
+    <string name="a11y_amount_out_of">%1$d z %2$d</string>
+    <string name="a11y_title_with_amount">%1$s, %2$s</string>
+    <string name="a11y_increase_attack">Zvýšit útok</string>
+    <string name="a11y_increase_defense">Zvýšit obranu</string>
+    <string name="a11y_increase_speed">Zvýšit rychlost</string>
+    <string name="a11y_increase_intelligence">Zvýšit inteligenci</string>
+    <string name="a11y_world_mark_island">Označit %1$s</string>
+    <string name="a11y_shop_sell_all">Prodat vše</string>
+    <string name="a11y_cemetery_remove_action">Odebrat ze hřbitova</string>
+    <string name="a11y_cemetery_info_for">Zobrazit podrobnosti: %1$s</string>
+    <string name="a11y_cemetery_row">%1$d. %2$s</string>
+    <string name="a11y_cemetery_level">Úroveň %1$d</string>
+    <string name="a11y_cemetery_asterisk_level">Dosažena úroveň %1$d</string>
+    <string name="a11y_cemetery_asterisk_main_story">Hlavní příběh dokončen</string>
+    <string name="a11y_cemetery_asterisk_void_master">Pán prázdnoty poražen</string>
+    <string name="a11y_cemetery_asterisk_creator">Potkal Stvořitele</string>
+    <string name="a11y_cemetery_asterisk_ascended">Vzestoupil</string>
 
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->

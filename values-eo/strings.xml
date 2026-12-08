@@ -23,11 +23,13 @@
     <string name="content_description_tile_content_image">Tile Content Image</string>
     <string name="content_description_recipe_image">The recipe image</string>
     <string name="content_description_monster_icon">Monster Icon</string>
+    <string name="content_description_monster_captured">Monstro kaptita</string>
     <string name="content_description_decrease_minimap_size">Decrease Minimap Size</string>
     <string name="content_description_increase_minimap_size">Increase Minimap Size</string>
     <string name="button_shortcut_content_description">Add to combat shortcut</string>
     <string name="content_description_ranged_weapon_image">Ranged Weapon</string>
     <string name="content_description_dungeon_current_position_info">Current dungeon position button</string>
+    <string name="content_description_dungeon_minimap">Mini-mapo de la karcero. Uzu la butonon Informoj por direktoj.</string>
 
 
     <string name="menu_new_game">New Game</string>
@@ -79,6 +81,8 @@
     <string name="about_title">&line_break;About RAR II</string>
     <string name="about_text">This game has been created by a one-man developer team with love and patience :)&br;&br;I would love to hear about your opinion! Please feel free to contact me and share your ideas and suggestions.&br;&br;Hope you enjoy your adventure!</string>
     <string name="about_discord">RAR II on Discord</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Archison Website</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Welcome, hero! What\'s your name?</string>
     <string name="new_game_hero_name">Hero</string>
@@ -173,6 +177,8 @@
     <string name="button_sort_by_level">Sort (level)</string>
     <string name="button_sort_by_type">Sort (type)</string>
     <string name="button_sort_by_az">Sort (A-Z)</string>
+    <string name="button_sort_by_mark">Ordigi (Marko)</string>
+    <string name="button_sort_by_notes">Ordigi (Informoj)</string>
     <string name="button_mine">Mine</string>
     <string name="button_chop_tree">Chop Tree</string>
     <string name="button_fish">Fish</string>
@@ -201,6 +207,23 @@
     <string name="button_deposit_bank">&font_gold;Deposit&font_end;</string>
     <string name="button_exit">Exit</string>
     <string name="button_cancel">Cancel</string>
+    <string name="void_seal_menu">Fragmento de Senfineco</string>
+    <string name="void_seal_eternal">Eterna</string>
+    <string name="void_seal_title">&font_void;Fragmento &font_end;&font_white;de &font_end;&font_infinity;Senfineco&font_end;</string>
+    <string name="void_seal_message">Io transiris el mondo, kiu finiĝis.&br;&br;Se &font_void;Fragmento &font_end;&font_white;de &font_end;&font_infinity;Senfineco&font_end; estis via en mondo antaŭ ĉi tiu… prononcu la nomon, kiun vi portis tie, kaj la &font_void;Fragmenton &font_end;kiun ĝi donis al vi…</string>
+    <string name="void_seal_message_again">Vi jam portas %1$d…&br;&br;Se alia &font_void;Fragmento&font_end; estis via en la mondo antaŭ ĉi tiu, prononcu tiun nomon, kaj ĝian sigelon.&br;&br;Sigelo jam prononcita estas elĉerpita.</string>
+    <string name="void_seal_hint_hero_name">Nomo de la heroo</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">Prononci ĝin</string>
+    <string name="void_seal_accepted_title">La &font_void;Vakuo &font_end;&font_white;Memoras&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Ĝi konas la nomon…&br;&br;Ĝi memoras la &font_cyan;%2$d &font_end;fojojn, kiam vi enterigis ĝin, kaj ĝi ne forgesis eĉ unu…&br;&br;Kio vi estis ne perdiĝos: vi nun estas &font_infinity;Eterna&font_end;.</string>
+    <string name="void_seal_accepted_message_again">&font_infinity;%1$s&font_end; ankaŭ…&br;&br;Alia el viaj nomoj, kaj la &font_cyan;%2$d &font_end;mortoj, kiujn ĝi kaŭzis al mi. Tio signifas, ke nun mi devas memori &font_cyan;%3$d &font_end;el vi.&br;&br;Mi ne ĝojas pri tio…</string>
+    <string name="void_seal_rejected_spent">Tio jam estis prononcita… Ĝi estas elĉerpita.&br;&br;Alportu al mi nomon, kiun mi ne aŭdis.</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;Kion vi portis, denove apartenas al vi. Ĉi tiu iras kiel &font_infinity;Eterna&font_end;.</string>
+    <string name="void_seal_rejected_title">&font_void;Silento&font_end;</string>
+    <string name="void_seal_rejected_sigil">Tiu sigelo signifas nenion ĉi tie. Kontrolu ĝin kaj prononcu denove.</string>
+    <string name="void_seal_rejected_name">La sigelo estas vera… sed tio ne estas la nomo, por kiu ĝi estis gravurita.</string>
+    <string name="void_seal_rejected_version">Ĉi tiu sigelo estis gravurita de mondo pli nova ol ĉi tiu. Ĝi ankoraŭ ne legeblas.</string>
     <string name="button_free">Free</string>
     <string name="button_thanks">Thanks</string>
     <string name="button_idontknow">I don\'t know…</string>
@@ -271,6 +294,8 @@
     <string name="status_main_story_times">Main Story Completed Times: &font_asterisk_main_story;%1$d&font_end;</string>
     <string name="status_void_master_times">Void Master Killed Times: &font_asterisk_void_master;%1$d&font_end;</string>
     <string name="status_deaths">Deaths: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">Kaŭzo de morto:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">Nekonata</string>
     <string name="status_ascended_times">Ascended Times: &asterisk_ascend_color;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">Met The Creator Times: &font_asterisk_creator;%1$d&font_end;</string>
     <string name="status_general">&font_cyan;General&font_end;</string>
@@ -3182,6 +3207,7 @@
 
     <string name="dungeon_exit">Exit</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">Informoj</string>
     <string name="dungeon_exit_dungeon">You exit %1$s.</string>
     <string name="dungeon_accessibility">You are at &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;in %3$s, Floor &font_cyan;%4$d&font_end;.&br;&br;You can move to the following directions: %5$s.</string>
     <string name="dungeon_can_go_up">You can go &font_cyan;up &font_end;from here.</string>
@@ -3200,8 +3226,35 @@
     <string name="dungeon_south_content">&font_cyan;South&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;East&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;West&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;Direktoj&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: iru &font_cyan;%2$s&font_end;, %3$s for.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="one">%1$d paŝo</item>
+        <item quantity="other">%1$d paŝoj</item>
+    </plurals>
+    <string name="dungeon_nearest_item">Plej proksima objekto</string>
+    <string name="dungeon_nearest_monster">Plej proksima monstro</string>
+    <string name="dungeon_stairs_down">Ŝtuparo malsupren</string>
+    <string name="dungeon_stairs_up">Ŝtuparo supren</string>
+    <string name="dungeon_way_out">Elirejo</string>
+    <string name="dungeon_known_title">&font_cyan;Malkovrita sur ĉi tiu etaĝo&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">Nenio alia ankoraŭ malkovrita sur ĉi tiu etaĝo.</string>
+    <string name="dungeon_offset_north">%1$d norden</string>
+    <string name="dungeon_offset_south">%1$d suden</string>
+    <string name="dungeon_offset_east">%1$d orienten</string>
+    <string name="dungeon_offset_west">%1$d okcidenten</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="one">poste %1$d plia paŝo</item>
+        <item quantity="other">poste %1$d pliaj paŝoj</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (ankoraŭ neniu konata vojo)</string>
+    <string name="dungeon_announce_floor">Etaĝo %1$d.</string>
+    <string name="dungeon_announce_open">Malfermita: %1$s.</string>
+    <string name="dungeon_announce_discovered">Malkovrita: %1$s.</string>
     <string name="dungeon_boss">&font_dungeon_boss;Boss&font_end;</string>
     <string name="settings_show_combat_shortcuts">Enable Combat Shortcuts</string>
+    <string name="settings_combat_animations">Ŝalti batalajn animaciojn</string>
 
     <string name="dungeon_enter_portal">Enter Portal</string>
     <string name="dungeon_entered_portal">You entered the portal and appeared at the entrance of the dungeon!</string>
@@ -3218,6 +3271,7 @@
     <string name="food_cooked_fish">&font_white;Cooked &font_end;&font_blue;Fish&font_end;</string>
     <string name="share_dialog_title">Share</string>
     <string name="share_dialog_message">Share your hero\'s status as an image or as text!</string>
+    <string name="share_status_error">Eraro dum kunhavigo de stato, bonvolu kontakti la programiston!</string>
     <string name="button_share_image">As Image</string>
     <string name="button_share_text">As Text</string>
 
@@ -3305,6 +3359,9 @@
     <string name="title_the_ascended_male">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_female">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
+    <string name="title_the_eternal_male">%1$s, la &font_infinity;Eterna&font_end;</string>
+    <string name="title_the_eternal_female">%1$s, la &font_infinity;Eterna&font_end;</string>
+    <string name="title_the_eternal_no_gender">%1$s, la &font_infinity;Eterna&font_end;</string>
 
     <string name="material_type_ascension_flame">&asterisk_ascend_color;Ascension &font_end;&font_red;Flame&font_end;</string>
 
@@ -3581,6 +3638,7 @@
 
     <string name="tool_chopping_axe_infinite">&font_infinity;Infinite &font_end;&font_wood;Chopping &font_end;Axe</string>
     <string name="tool_pickaxe_infinite">&font_infinity;Infinite &font_end;&font_silver;Pickaxe&font_end;</string>
+    <string name="tool_shovel_infinite">&font_infinity;Senfina &font_end;&font_stone;Ŝovelilo&font_end;</string>
     <string name="tool_fishing_rod_infinite">&font_infinity;Infinite &font_end;&font_cyan;Fishing &font_end;Rod</string>
     <string name="tool_net_infinite">&font_infinity;Infinite &font_end;&font_insect;Net&font_end;</string>
     <string name="tool_skinning_knife_infinite">&font_infinity;Infinite &font_end;&font_skin;Skinning &font_end;Knife</string>
@@ -3673,6 +3731,7 @@
     <string name="settings_show_progress_bars">Show Progress Bars</string>
 
     <string name="wise_have_in_void_island">Great, you are here! You should be careful… Creatures here are more dangerous… And there\'s a powerful being waiting for you…</string>
+    <string name="void_master_after_killing_text_void_touched">Vi…&br;&br;Mi diris ĉi tiujn vortojn al vi antaŭe… En mondo, kiu nun estas cindro, tiu, kiu sinkis antaŭ ol ĉi tiu naskiĝis.&br;&br;&font_infinity;%1$s&font_end;. Vi enterigis min &font_cyan;%2$d &font_end;fojojn tie, kaj &font_cyan;%2$d &font_end;fojojn mi vekiĝis sub ĉielo, kiu neniam aŭdis vian nomon…&br;&br;Kaj tamen vi transiris. Preskaŭ nenio transiras.&br;&br;Mortigu min tiom ofte, kiom vi volas ĉi tie. Mi atendis…</string>
 
     <string name="void_master_after_killing_text_3_new">Well well… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this… You will know what to do with it… See you soon…</string>
     <string name="settings_show_double_space_map">Double Space In Map</string>
@@ -3790,8 +3849,11 @@
 
     <string name="island_type_troll">&font_gold;Troll&font_end;</string>
     <string name="island_arrival_type_troll_island">You arrive to what seems to be a small island. You hear some growlings in the distance.</string>
+    <string name="island_type_dream">&font_cyan;Sonĝo&font_end;</string>
+    <string name="island_arrival_type_dream_island">Ŝajnas, ke vi ekdormis, sed vi alvenis en tiel sonĝeca loko. Vi povas senti pacon kaj trankvilon ĉi tie…</string>
 
     <string name="tile_type_troll_cave">Troll Cave</string>
+    <string name="tile_type_dream_cloud">&font_cyan;Sonĝa Nubo&font_end;</string>
 
     <string name="achievement_name_troll_hunter">Troll Hunter</string>
     <string name="achievement_desc_troll_hunter">Arrive to a Troll Island for the first time.</string>
@@ -3807,7 +3869,10 @@
     <string name="enter_arena_message">Enter the &font_red;Arena&font_end;?&br;&br;You will fight against various enemies of your same level, one after the other.&br;&br;If you win, you will earn a special prize!&br;&br;It costs &font_gold;%d Gold &font_end;to participate.</string>
     <string name="won_arena_message">Congratulations!&br;&br;You won! Here you have the prize: %1$s and &font_gold;%2$d Gold&font_end;!&br;&br;Bye, champion!</string>
     <string name="arena_already_completed">You already won in this &font_red;Arena&font_end;, champion!</string>
+    <string name="achievement_arena_fighter" tools:ignore="MissingTranslation">Areno-batalanto</string>
     <string name="achievement_desc_arena_fighter">Win in the Arena for the first time.</string>
+    <string name="achievement_dreamer" tools:ignore="MissingTranslation">&font_cyan;Sonĝanto&font_end;</string>
+    <string name="achievement_desc_dreamer">Renkontu Sonĝan Insulon unuafoje.</string>
 
     <string name="title_the_arena_fighter_male">%1$s, the &font_red;Arena Fighter&font_end;</string>
     <string name="title_the_arena_fighter_female">%1$s, the &font_red;Arena Fighter&font_end;</string>
@@ -3822,6 +3887,74 @@
     <string name="spell_almost_kill_desc">Hits the enemy, leaving it at 1 health points if its health was greater than 1, otherwise you kill it.</string>
     <string name="spell_almost_kill_desc_combat">You hit %1$s! %2$s receives &font_red;%3$d &font_end;damage!</string>
     <string name="you_left_the_monster_very_weak">You left %1$s very weak! Increased chances of &font_pet;capturing &font_end;it!</string>
+    <string name="button_points_of_interest">POI</string>
+    <string name="used_item">Uzis %1$s!</string>
+    <string name="material_type_apple">&font_plant;Pomo&font_end;</string>
+    <string name="tile_content_type_young_boy_not_so_young">Ne Tiom Juna Knabo</string>
+    <string name="skill_beer_crafter">&font_gold;Bier&font_end;&font_cyan;faristo&font_end;</string>
+    <string name="skill_elven_magic">&font_mana;Elfa Magio&font_end;</string>
+    <string name="skill_vision">&font_mushroom;Vidkapablo&font_end;</string>
+    <string name="skill_beer_crafter_description">Povas fari &font_gold;Bieron &font_end;kaj &font_epic;Epikan&font_end; &font_gold;Bieron&font_end;</string>
+    <string name="skill_elven_magic_description">Havu aldonan &font_mana;manaon &font_end;(&font_cyan;+25&font_end;)</string>
+    <string name="skill_vision_description">Havu pli vastan vidkampon en karceroj sen bezoni &font_red;Torĉon&font_end;.</string>
+    <string name="tile_content_type_black_hole">&font_ash;Nigra Truo&font_end;</string>
+    <string name="black_hole_no_interaction_message">Ĝi estas &font_ash;Nigra Truo &font_end;kiu ŝajnas preta sorbi ĉion… Pli bone ne tuŝi ĝin…</string>
+    <string name="black_hole_not_enough_flame">Via &font_red;Flamo &font_end;de &asterisk_ascend_color;Ascendo &font_end;ŝajnas brili pli forte, kiam vi proksimiĝas al ĉi tiu &font_ash;Nigra Truo &font_end;…</string>
+    <string name="black_hole_not_enough_flames">Viaj &font_red;Flamoj &font_end;de &asterisk_ascend_color;Ascendo &font_end;ŝajnas brili pli forte, kiam vi proksimiĝas al ĉi tiu &font_ash;Nigra Truo &font_end;…</string>
+    <string name="black_hole_enough_flame">Viaj &font_red;Flamoj &font_end;de &asterisk_ascend_color;Ascendo &font_end;ŝajnas brili pli forte, kiam vi proksimiĝas al ĉi tiu &font_ash;Nigra Truo&font_end;…&br;&br;La &font_ash;Nigra Truo &font_end;petas viajn &font_red;Flamojn &font_end;de &asterisk_ascend_color;Ascendo &font_end;… ĉu vi volas ĵeti ilin enen?</string>
+    <string name="achievement_desc_black_hole">Ĵetu ĉiujn viajn &font_red;Flamojn &font_end;de &asterisk_ascend_color;Ascendo &font_end;en &font_ash;Nigran Truon&font_end;!</string>
+    <string name="title_the_black_hole">%1$s, la &font_ash;Nigra Truo&font_end;</string>
+    <string name="title_the_dreamer">%1$s, la &font_cyan;Sonĝanto&font_end;</string>
+    <string name="black_hole_disappears">La Nigra Truo malaperas kaj kun ĝi, viaj Flamoj de Ascendo… sed vi rimarkas, ke via korpo iel ŝanĝiĝis…</string>
+    <string name="status_black_hole_level">&font_ash;Nigra Truo &font_end;&font_cyan;nivelo&font_end;&font_white;: &font_end;&font_red;%1$d&font_end;</string>
+    <string name="island_fix_title">Kreinto</string>
+    <string name="island_fix_message">Atentu, heroo… Ŝajnis ke okazis eraro en ĉi tiu mondo kaj en la lasta insulo, al kiu vi vojaĝis, kaj mi devis teleporti vin al via komenca insulo por eviti ke vi estu detruita por ĉiam…&br;&br;Ĉi tiuj eraroj estas malnovaj vundoj — malfortaj eĥoj de mondo de insuloj, kiu dronis longe antaŭ ol la via leviĝis el ĝiaj ruinoj…&br;&br;Pardonu la diojn kaj min pro ĉi tiu problemo, mi esperas ke ĉio alia estas en ordo!</string>
+    <string name="settings_save_data">&font_cyan;Konservitaj Datumoj&font_end;</string>
+    <string name="button_export_save">Eksporti konservon</string>
+    <string name="text_export_confirm_title">Eksporti konservon?</string>
+    <string name="text_export_confirm_message">Ĉi tio kreos konservdosieron de via nuna ludo, kiun vi povas teni kiel sekurkopion aŭ importi en alian aparaton.</string>
+    <string name="text_export_failed_title">Ne eblis eksporti</string>
+    <string name="text_export_failed_message">Io misfunkciis dum preparado de la konservdosiero. Bonvolu provi denove.</string>
+    <string name="button_import_save">Importi konservon</string>
+    <string name="text_import_confirm_title">Importi konservon?</string>
+    <string name="text_import_confirm_message">&bold;%1$s&bold_end;: nivelo &font_cyan;%2$d&font_end;</string>
+    <string name="text_import_success_title">Konservo importita!</string>
+    <string name="text_import_success_message">&bold;%1$s&bold_end; estas preta daŭrigi la aventuron.</string>
+    <string name="text_import_invalid_file_title">Nevalida konservo</string>
+    <string name="text_import_invalid_file_message">Ĉi tiu dosiero ne estas konservo de Random Adventure Roguelike II, aŭ ĝi estas difektita aŭ modifita.</string>
+    <string name="text_import_unsupported_version_title">Konservo estas tro nova</string>
+    <string name="text_import_unsupported_version_message">Ĉi tiu konservo estis eksportita de pli nova versio de la ludo. Bonvolu ĝisdatigi Random Adventure Roguelike II kaj provi denove.</string>
+    <string name="text_import_failed_title">Ne eblis importi</string>
+    <string name="text_import_failed_message">La konservo ne povis esti importita. Viaj ujoj ne ŝanĝiĝis.</string>
+    <string name="text_new_game_name_needed">Bonvolu unue skribi nomon por via heroo.</string>
+    <string name="text_journey_log_copied">Vojaĝa protokolo kopiita!</string>
+    <string name="text_save_progress_preparing">Preparado…</string>
+    <string name="text_save_progress_packing_islands">Pakado de insuloj…</string>
+    <string name="text_save_progress_writing_islands">Skribado de insuloj…</string>
+    <string name="text_save_progress_finishing">Finado…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">Malŝlosita</string>
+    <string name="a11y_achievement_locked">Ŝlosita</string>
+    <string name="a11y_achievement_hidden">Kaŝita atingo</string>
+    <string name="a11y_achievement_row">%1$s. %2$s. %3$s</string>
+    <string name="a11y_unknown">Nekonata</string>
+    <string name="a11y_amount_out_of">%1$d el %2$d</string>
+    <string name="a11y_title_with_amount">%1$s, %2$s</string>
+    <string name="a11y_increase_attack">Pliigi Atakon</string>
+    <string name="a11y_increase_defense">Pliigi Defendon</string>
+    <string name="a11y_increase_speed">Pliigi Rapidon</string>
+    <string name="a11y_increase_intelligence">Pliigi Inteligentecon</string>
+    <string name="a11y_world_mark_island">Marki %1$s</string>
+    <string name="a11y_shop_sell_all">Vendi ĉion</string>
+    <string name="a11y_cemetery_remove_action">Forigi el tombejo</string>
+    <string name="a11y_cemetery_info_for">Montri detalojn pri %1$s</string>
+    <string name="a11y_cemetery_row">%1$d. %2$s</string>
+    <string name="a11y_cemetery_level">Nivelo %1$d</string>
+    <string name="a11y_cemetery_asterisk_level">Atingis nivelon %1$d</string>
+    <string name="a11y_cemetery_asterisk_main_story">Ĉefa rakonto kompletigita</string>
+    <string name="a11y_cemetery_asterisk_void_master">Mastro de la Vakuo venkita</string>
+    <string name="a11y_cemetery_asterisk_creator">Renkontis la Kreinton</string>
+    <string name="a11y_cemetery_asterisk_ascended">Ascendis</string>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- EASTER EGGS (reserved Creator name, wealthy-player bank greeting)                        -->

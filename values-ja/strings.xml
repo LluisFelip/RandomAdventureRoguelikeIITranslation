@@ -138,11 +138,13 @@
     <string name="content_description_tile_content_image">Tile Content Image</string>
     <string name="content_description_recipe_image">The recipe image</string>
     <string name="content_description_monster_icon">Monster Icon</string>
+    <string name="content_description_monster_captured">モンスターを捕獲しました</string>
     <string name="content_description_decrease_minimap_size">Decrease Minimap Size</string>
     <string name="content_description_increase_minimap_size">Increase Minimap Size</string>
     <string name="button_shortcut_content_description">Add to combat shortcut</string>
     <string name="content_description_ranged_weapon_image">Ranged Weapon</string>
     <string name="content_description_dungeon_current_position_info">Current dungeon position button</string>
+    <string name="content_description_dungeon_minimap">ダンジョンのミニマップ。方角は情報ボタンで確認できます。</string>
 
 
     <string name="menu_new_game">New Game</string>
@@ -194,6 +196,8 @@
     <string name="about_title">&line_break;About RAR II</string>
     <string name="about_text">This game has been created by a one-man developer team with love and patience :)&br;&br;I would love to hear about your opinion! Please feel free to contact me and share your ideas and suggestions.&br;&br;Hope you enjoy your adventure!</string>
     <string name="about_discord">RAR II on Discord</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Archison ウェブサイト</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Welcome, hero! What\'s your name?</string>
     <string name="new_game_hero_name">Hero</string>
@@ -288,6 +292,8 @@
     <string name="button_sort_by_level">Sort (level)</string>
     <string name="button_sort_by_type">Sort (type)</string>
     <string name="button_sort_by_az">Sort (A-Z)</string>
+    <string name="button_sort_by_mark">並べ替え (マーク)</string>
+    <string name="button_sort_by_notes">並べ替え (情報)</string>
     <string name="button_mine">Mine</string>
     <string name="button_chop_tree">Chop Tree</string>
     <string name="button_fish">Fish</string>
@@ -316,6 +322,23 @@
     <string name="button_deposit_bank">&font_gold;Deposit&font_end;</string>
     <string name="button_exit">Exit</string>
     <string name="button_cancel">Cancel</string>
+    <string name="void_seal_menu">無限の欠片</string>
+    <string name="void_seal_eternal">永遠なる者</string>
+    <string name="void_seal_title">&font_infinity;無限&font_end;&font_void;の&font_end;&font_white;欠片&font_end;</string>
+    <string name="void_seal_message">終わりを迎えた世界から、何かがやって来た。&br;&br;もしこの世界の前の世界で&font_infinity;無限&font_end;&font_void;の&font_end;&font_white;欠片&font_end;があなたのものだったなら… そこで名乗っていた名前と、それが与えた&font_void;欠片&font_end;を口にせよ…</string>
+    <string name="void_seal_message_again">あなたはすでに%1$d個を持っている…&br;&br;もしこの世界の前の世界で、別の&font_void;欠片&font_end;があなたのものだったなら、その名前と刻印を口にせよ。&br;&br;一度口にした刻印は、失われる。</string>
+    <string name="void_seal_hint_hero_name">英雄の名前</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">唱える</string>
+    <string name="void_seal_accepted_title">&font_void;ヴォイド&font_end;&font_white;は覚えている&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;その名を知っている…&br;&br;あなたがそれを地に葬った&font_cyan;%2$d&font_end;回を、ひとつ残らず覚えている…&br;&br;あなたという存在は失われない。あなたは今、&font_infinity;永遠なる者&font_end;だ。</string>
+    <string name="void_seal_accepted_message_again">&font_infinity;%1$s&font_end;もか…&br;&br;もうひとつの名前、そして私に与えた&font_cyan;%2$d&font_end;回の死。これで私が覚えておくべきあなたは&font_cyan;%3$d&font_end;人になった。&br;&br;楽しくはないな…</string>
+    <string name="void_seal_rejected_spent">それはすでに唱えられた… 失われている。&br;&br;まだ聞いたことのない名前を持ってこい。</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;あなたが携えていたものは、再びあなたのものだ。この者は&font_infinity;永遠なる者&font_end;として歩む。</string>
+    <string name="void_seal_rejected_title">&font_void;沈黙&font_end;</string>
+    <string name="void_seal_rejected_sigil">その刻印はここでは何の意味も持たない。確認して、もう一度唱えよ。</string>
+    <string name="void_seal_rejected_name">刻印は本物だ… だが、それが刻まれた名前ではない。</string>
+    <string name="void_seal_rejected_version">この刻印は、この世界より新しい世界で刻まれたものだ。まだ読み取れない。</string>
     <string name="button_free">Free</string>
     <string name="button_thanks">Thanks</string>
     <string name="button_idontknow">I don\'t know…</string>
@@ -386,6 +409,8 @@
     <string name="status_main_story_times">Main Story Completed Times: &font_asterisk_main_story;%1$d&font_end;</string>
     <string name="status_void_master_times">Void Master Killed Times: &font_asterisk_void_master;%1$d&font_end;</string>
     <string name="status_deaths">Deaths: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">死因:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">不明</string>
     <string name="status_ascended_times">Ascended Times: &asterisk_ascend_color;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">Met The Creator Times: &font_asterisk_creator;%1$d&font_end;</string>
     <string name="status_general">&font_cyan;General&font_end;</string>
@@ -3277,6 +3302,7 @@
 
     <string name="dungeon_exit">Exit</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">情報</string>
     <string name="dungeon_exit_dungeon">You exit %1$s.</string>
     <string name="dungeon_accessibility">You are at &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;in %3$s, Floor &font_cyan;%4$d&font_end;.&br;&br;You can move to the following directions: %5$s.</string>
     <string name="dungeon_can_go_up">You can go &font_cyan;up &font_end;from here.</string>
@@ -3295,8 +3321,33 @@
     <string name="dungeon_south_content">&font_cyan;South&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;East&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;West&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;方角&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: &font_cyan;%2$s&font_end;へ進む。距離は%3$s。</string>
+    <plurals name="dungeon_steps">
+        <item quantity="other">%1$d歩</item>
+    </plurals>
+    <string name="dungeon_nearest_item">最も近いアイテム</string>
+    <string name="dungeon_nearest_monster">最も近いモンスター</string>
+    <string name="dungeon_stairs_down">下り階段</string>
+    <string name="dungeon_stairs_up">上り階段</string>
+    <string name="dungeon_way_out">出口</string>
+    <string name="dungeon_known_title">&font_cyan;このフロアで発見したもの&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s。</string>
+    <string name="dungeon_known_none">このフロアでは、まだ他に何も発見していません。</string>
+    <string name="dungeon_offset_north">北へ%1$d</string>
+    <string name="dungeon_offset_south">南へ%1$d</string>
+    <string name="dungeon_offset_east">東へ%1$d</string>
+    <string name="dungeon_offset_west">西へ%1$d</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="other">さらに%1$d歩</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (まだ道が分かりません)</string>
+    <string name="dungeon_announce_floor">%1$d階。</string>
+    <string name="dungeon_announce_open">開く: %1$s。</string>
+    <string name="dungeon_announce_discovered">発見: %1$s。</string>
     <string name="dungeon_boss">&font_dungeon_boss;Boss&font_end;</string>
     <string name="settings_show_combat_shortcuts">Enable Combat Shortcuts</string>
+    <string name="settings_combat_animations">戦闘アニメーションを有効にする</string>
 
     <string name="dungeon_enter_portal">Enter Portal</string>
     <string name="dungeon_entered_portal">You entered the portal and appeared at the entrance of the dungeon!</string>
@@ -3313,6 +3364,7 @@
     <string name="food_cooked_fish">&font_white;Cooked &font_end;&font_blue;Fish&font_end;</string>
     <string name="share_dialog_title">Share</string>
     <string name="share_dialog_message">Share your hero\'s status as an image or as text!</string>
+    <string name="share_status_error">ステータスの共有中にエラーが発生しました。開発者に連絡してください！</string>
     <string name="button_share_image">As Image</string>
     <string name="button_share_text">As Text</string>
 
@@ -3400,6 +3452,9 @@
     <string name="title_the_ascended_male">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_female">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
+    <string name="title_the_eternal_male">&font_infinity;永遠なる者&font_end; %1$s</string>
+    <string name="title_the_eternal_female">&font_infinity;永遠なる者&font_end; %1$s</string>
+    <string name="title_the_eternal_no_gender">&font_infinity;永遠なる者&font_end; %1$s</string>
 
     <string name="material_type_ascension_flame">&asterisk_ascend_color;Ascension &font_end;&font_red;Flame&font_end;</string>
 
@@ -3686,6 +3741,7 @@
 
     <string name="tool_chopping_axe_infinite">&font_infinity;Infinite &font_end;&font_wood;Chopping &font_end;Axe</string>
     <string name="tool_pickaxe_infinite">&font_infinity;Infinite &font_end;&font_silver;Pickaxe&font_end;</string>
+    <string name="tool_shovel_infinite">&font_infinity;無限の&font_end;&font_stone;ショベル&font_end;</string>
     <string name="tool_fishing_rod_infinite">&font_infinity;Infinite &font_end;&font_cyan;Fishing &font_end;Rod</string>
     <string name="tool_net_infinite">&font_infinity;Infinite &font_end;&font_insect;Net&font_end;</string>
     <string name="tool_skinning_knife_infinite">&font_infinity;Infinite &font_end;&font_skin;Skinning &font_end;Knife</string>
@@ -3778,6 +3834,7 @@
     <string name="settings_show_progress_bars">Show Progress Bars</string>
 
     <string name="wise_have_in_void_island">Great, you are here! You should be careful… Creatures here are more dangerous… And there\'s a powerful being waiting for you…</string>
+    <string name="void_master_after_killing_text_void_touched">お前は…&br;&br;この言葉を、以前にもお前に告げたことがある… 今は灰となった世界、この世界が生まれる前に沈んだ世界でな。&br;&br;&font_infinity;%1$s&font_end;。お前はそこで私を&font_cyan;%2$d&font_end;回葬った。そして私は&font_cyan;%2$d&font_end;回、お前の名を一度も聞いたことのない空の下で目覚めた…&br;&br;それでもお前は渡ってきた。渡ってくるものなど、ほとんどいないというのに。&br;&br;ここでは好きなだけ私を殺すがいい。ずっと待っていた…</string>
 
     <string name="void_master_after_killing_text_3_new">Well well… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this… You will know what to do with it… See you soon…</string>
     <string name="settings_show_double_space_map">Double Space In Map</string>
@@ -3895,8 +3952,11 @@
 
     <string name="island_type_troll">&font_gold;Troll&font_end;</string>
     <string name="island_arrival_type_troll_island">You arrive to what seems to be a small island. You hear some growlings in the distance.</string>
+    <string name="island_type_dream">&font_cyan;夢&font_end;</string>
+    <string name="island_arrival_type_dream_island">眠りに落ちたようですが、とても夢のような場所にたどり着きました。ここには安らぎと静けさが感じられます…</string>
 
     <string name="tile_type_troll_cave">Troll Cave</string>
+    <string name="tile_type_dream_cloud">&font_cyan;夢の雲&font_end;</string>
 
     <string name="achievement_name_troll_hunter">Troll Hunter</string>
     <string name="achievement_desc_troll_hunter">Arrive to a Troll Island for the first time.</string>
@@ -3912,7 +3972,10 @@
     <string name="enter_arena_message">Enter the &font_red;Arena&font_end;?&br;&br;You will fight against various enemies of your same level, one after the other.&br;&br;If you win, you will earn a special prize!&br;&br;It costs &font_gold;%d Gold &font_end;to participate.</string>
     <string name="won_arena_message">Congratulations!&br;&br;You won! Here you have the prize: %1$s and &font_gold;%2$d Gold&font_end;!&br;&br;Bye, champion!</string>
     <string name="arena_already_completed">You already won in this &font_red;Arena&font_end;, champion!</string>
+    <string name="achievement_arena_fighter" tools:ignore="MissingTranslation">アリーナの闘士</string>
     <string name="achievement_desc_arena_fighter">Win in the Arena for the first time.</string>
+    <string name="achievement_dreamer" tools:ignore="MissingTranslation">&font_cyan;夢見る者&font_end;</string>
+    <string name="achievement_desc_dreamer">初めて夢の島に遭遇する。</string>
 
     <string name="title_the_arena_fighter_male">%1$s, the &font_red;Arena Fighter&font_end;</string>
     <string name="title_the_arena_fighter_female">%1$s, the &font_red;Arena Fighter&font_end;</string>
@@ -3927,6 +3990,74 @@
     <string name="spell_almost_kill_desc">Hits the enemy, leaving it at 1 health points if its health was greater than 1, otherwise you kill it.</string>
     <string name="spell_almost_kill_desc_combat">You hit %1$s! %2$s receives &font_red;%3$d &font_end;damage!</string>
     <string name="you_left_the_monster_very_weak">You left %1$s very weak! Increased chances of &font_pet;capturing &font_end;it!</string>
+    <string name="button_points_of_interest">POI</string>
+    <string name="used_item">%1$sを使用しました！</string>
+    <string name="material_type_apple">&font_plant;リンゴ&font_end;</string>
+    <string name="tile_content_type_young_boy_not_so_young">それほど若くない少年</string>
+    <string name="skill_beer_crafter">&font_gold;ビール&font_end;&font_cyan;職人&font_end;</string>
+    <string name="skill_elven_magic">&font_mana;エルフの魔法&font_end;</string>
+    <string name="skill_vision">&font_mushroom;視力&font_end;</string>
+    <string name="skill_beer_crafter_description">&font_gold;ビール&font_end;と&font_epic;エピック&font_end;&font_gold;ビール&font_end;を作れる</string>
+    <string name="skill_elven_magic_description">&font_mana;マナ&font_end;が増加する (&font_cyan;+25&font_end;)</string>
+    <string name="skill_vision_description">&font_red;たいまつ&font_end;がなくても、ダンジョンで遠くまで見渡せる。</string>
+    <string name="tile_content_type_black_hole">&font_ash;ブラックホール&font_end;</string>
+    <string name="black_hole_no_interaction_message">何でも吸い込みそうな&font_ash;ブラックホール&font_end;だ… 触らない方がよさそうだ…</string>
+    <string name="black_hole_not_enough_flame">この&font_ash;ブラックホール&font_end;に近づくと、あなたの&asterisk_ascend_color;昇天&font_end;の&font_red;炎&font_end;がより強く輝くようだ…</string>
+    <string name="black_hole_not_enough_flames">この&font_ash;ブラックホール&font_end;に近づくと、あなたの&asterisk_ascend_color;昇天&font_end;の&font_red;炎&font_end;がより強く輝くようだ…</string>
+    <string name="black_hole_enough_flame">この&font_ash;ブラックホール&font_end;に近づくと、あなたの&asterisk_ascend_color;昇天&font_end;の&font_red;炎&font_end;がより強く輝くようだ…&br;&br;&font_ash;ブラックホール&font_end;があなたの&asterisk_ascend_color;昇天&font_end;の&font_red;炎&font_end;を求めている… 投げ入れますか？</string>
+    <string name="achievement_desc_black_hole">すべての&asterisk_ascend_color;昇天&font_end;の&font_red;炎&font_end;を&font_ash;ブラックホール&font_end;に投げ入れる！</string>
+    <string name="title_the_black_hole">&font_ash;ブラックホール&font_end; %1$s</string>
+    <string name="title_the_dreamer">&font_cyan;夢見る者&font_end; %1$s</string>
+    <string name="black_hole_disappears">ブラックホールは消え、昇天の炎も共に消えた… だが、あなたの体はどこか変わったようだ…</string>
+    <string name="status_black_hole_level">&font_ash;ブラックホール&font_end;&font_cyan;レベル&font_end;&font_white;: &font_end;&font_red;%1$d&font_end;</string>
+    <string name="island_fix_title">創造主</string>
+    <string name="island_fix_message">英雄よ、聞いてくれ… この世界と、あなたが最後に旅した島に不具合があったようだ。あなたが永遠に消えてしまわないよう、最初の島へ転送しなければならなかった…&br;&br;こうした不具合は古い傷跡であり、あなたの世界が残骸から立ち上がるずっと前に沈んだ、島々の世界の微かなこだまだ…&br;&br;この不具合について、神々と私をどうか許してほしい。他は問題ないことを願っている！</string>
+    <string name="settings_save_data">&font_cyan;セーブデータ&font_end;</string>
+    <string name="button_export_save">セーブをエクスポート</string>
+    <string name="text_export_confirm_title">セーブをエクスポートしますか？</string>
+    <string name="text_export_confirm_message">現在のゲームのセーブファイルを作成します。バックアップとして保管したり、別の端末にインポートしたりできます。</string>
+    <string name="text_export_failed_title">エクスポートできません</string>
+    <string name="text_export_failed_message">セーブファイルの準備中に問題が発生しました。もう一度お試しください。</string>
+    <string name="button_import_save">セーブをインポート</string>
+    <string name="text_import_confirm_title">セーブをインポートしますか？</string>
+    <string name="text_import_confirm_message">&bold;%1$s&bold_end;: レベル &font_cyan;%2$d&font_end;</string>
+    <string name="text_import_success_title">セーブをインポートしました！</string>
+    <string name="text_import_success_message">&bold;%1$s&bold_end;は冒険を続ける準備ができました。</string>
+    <string name="text_import_invalid_file_title">無効なセーブ</string>
+    <string name="text_import_invalid_file_message">このファイルはRandom Adventure Roguelike IIのセーブではないか、破損または改変されています。</string>
+    <string name="text_import_unsupported_version_title">セーブが新しすぎます</string>
+    <string name="text_import_unsupported_version_message">このセーブは、より新しいバージョンのゲームからエクスポートされました。Random Adventure Roguelike IIを更新して、もう一度お試しください。</string>
+    <string name="text_import_failed_title">インポートできません</string>
+    <string name="text_import_failed_message">セーブをインポートできませんでした。スロットは変更されていません。</string>
+    <string name="text_new_game_name_needed">先に英雄の名前を入力してください。</string>
+    <string name="text_journey_log_copied">旅の記録をコピーしました！</string>
+    <string name="text_save_progress_preparing">準備中…</string>
+    <string name="text_save_progress_packing_islands">島をまとめています…</string>
+    <string name="text_save_progress_writing_islands">島を書き込んでいます…</string>
+    <string name="text_save_progress_finishing">仕上げ中…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">解除済み</string>
+    <string name="a11y_achievement_locked">未解除</string>
+    <string name="a11y_achievement_hidden">隠し実績</string>
+    <string name="a11y_achievement_row">%1$s。%2$s。%3$s</string>
+    <string name="a11y_unknown">不明</string>
+    <string name="a11y_amount_out_of">%2$d中%1$d</string>
+    <string name="a11y_title_with_amount">%1$s、%2$s</string>
+    <string name="a11y_increase_attack">攻撃を上げる</string>
+    <string name="a11y_increase_defense">防御を上げる</string>
+    <string name="a11y_increase_speed">速度を上げる</string>
+    <string name="a11y_increase_intelligence">知力を上げる</string>
+    <string name="a11y_world_mark_island">%1$sにマークを付ける</string>
+    <string name="a11y_shop_sell_all">すべて売る</string>
+    <string name="a11y_cemetery_remove_action">墓地から削除</string>
+    <string name="a11y_cemetery_info_for">%1$sの詳細を表示</string>
+    <string name="a11y_cemetery_row">%1$d。%2$s</string>
+    <string name="a11y_cemetery_level">レベル%1$d</string>
+    <string name="a11y_cemetery_asterisk_level">レベル%1$dに到達</string>
+    <string name="a11y_cemetery_asterisk_main_story">メインストーリー達成</string>
+    <string name="a11y_cemetery_asterisk_void_master">ヴォイドマスター撃破</string>
+    <string name="a11y_cemetery_asterisk_creator">創造主と遭遇</string>
+    <string name="a11y_cemetery_asterisk_ascended">昇天済み</string>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- EASTER EGGS (reserved Creator name, wealthy-player bank greeting)                        -->

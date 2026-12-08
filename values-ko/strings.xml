@@ -138,11 +138,13 @@
     <string name="content_description_tile_content_image">타일 정보 이미지</string>
     <string name="content_description_recipe_image">레시피 이미지</string>
     <string name="content_description_monster_icon">몬스터 아이콘</string>
+    <string name="content_description_monster_captured">몬스터를 포획했습니다</string>
     <string name="content_description_decrease_minimap_size">미니맵 크기 축소</string>
     <string name="content_description_increase_minimap_size">미니맵 크기 확대</string>
     <string name="button_shortcut_content_description">전투 바로가기로 추가</string>
     <string name="content_description_ranged_weapon_image">원거리 무기</string>
     <string name="content_description_dungeon_current_position_info">현재 던전 위치 버튼</string>
+    <string name="content_description_dungeon_minimap">던전 미니맵. 방향은 정보 버튼으로 확인하세요.</string>
 
 
     <string name="menu_new_game">새로운 게임</string>
@@ -194,6 +196,8 @@
     <string name="about_title">RAR II에&line_break;대하여</string>
     <string name="about_text">이 게임은 1인 개발자가 사랑과 인내심을 가지고 만들었습니다 :)&br;&br;저는 당신의 의견을 듣고 싶습니다! 연제든지 연락하여 아이디어와 제안을 해주세요.&br;&br;당신이 모험을 즐기길 바랍니다!</string>
     <string name="about_discord">RAR II의 디스코드</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Archison 웹사이트</string>
 
     <string name="new_game_welcome_hero_whats_your_name">환영합니다 용사여! 당신의 이름은 무엇인가요?</string>
     <string name="new_game_hero_name">용사</string>
@@ -292,6 +296,8 @@
     <string name="button_sort_by_level">정렬 (레벨순)</string>
     <string name="button_sort_by_type">정렬 (타입별)</string>
     <string name="button_sort_by_az">정렬 (A-Z)</string>
+    <string name="button_sort_by_mark">정렬 (표시)</string>
+    <string name="button_sort_by_notes">정렬 (정보)</string>
     <string name="button_mine">광산</string>
     <string name="button_chop_tree">나무 베기</string>
     <string name="button_fish">낚시</string>
@@ -320,6 +326,23 @@
     <string name="button_deposit_bank">&font_gold;예금&font_end;</string>
     <string name="button_exit">나가기</string>
     <string name="button_cancel">취소</string>
+    <string name="void_seal_menu">무한의 파편</string>
+    <string name="void_seal_eternal">영원한 자</string>
+    <string name="void_seal_title">&font_infinity;무한&font_end;&font_void;의 &font_end;&font_white;파편&font_end;</string>
+    <string name="void_seal_message">끝나버린 세계에서 무언가가 건너왔습니다.&br;&br;이 세계 이전의 세계에서 &font_infinity;무한&font_end;&font_void;의 &font_end;&font_white;파편&font_end;이 당신의 것이었다면… 그곳에서 쓰던 이름과 그것이 당신에게 준 &font_void;파편&font_end;을 말하십시오…</string>
+    <string name="void_seal_message_again">당신은 이미 %1$d개를 가지고 있습니다…&br;&br;이 세계 이전의 세계에서 또 다른 &font_void;파편&font_end;이 당신의 것이었다면, 그 이름과 인장을 말하십시오.&br;&br;이미 말한 인장은 소멸합니다.</string>
+    <string name="void_seal_hint_hero_name">영웅 이름</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">말하기</string>
+    <string name="void_seal_accepted_title">&font_void;Void&font_end;&font_white;는 기억한다&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;그 이름을 알고 있다…&br;&br;네가 그것을 땅에 묻은 &font_cyan;%2$d&font_end;번을, 단 한 번도 잊지 않았다…&br;&br;너의 과거는 사라지지 않을 것이다. 이제 너는 &font_infinity;영원한 자&font_end;다.</string>
+    <string name="void_seal_accepted_message_again">&font_infinity;%1$s&font_end;도 말인가…&br;&br;또 하나의 이름, 그리고 그 이름이 내게 안긴 &font_cyan;%2$d&font_end;번의 죽음. 이제 내가 기억해야 할 너는 &font_cyan;%3$d&font_end;명이 되었군.&br;&br;유쾌하진 않군…</string>
+    <string name="void_seal_rejected_spent">그것은 이미 말해졌다… 소멸했다.&br;&br;내가 아직 듣지 못한 이름을 가져오라.</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;네가 지녔던 것이 다시 네 것이 되었다. 이 자는 &font_infinity;영원한 자&font_end;로서 걸어갈 것이다.</string>
+    <string name="void_seal_rejected_title">&font_void;침묵&font_end;</string>
+    <string name="void_seal_rejected_sigil">그 인장은 이곳에서 아무 의미도 없습니다. 확인하고 다시 말하십시오.</string>
+    <string name="void_seal_rejected_name">인장은 진짜입니다… 하지만 그 인장이 새겨진 이름이 아닙니다.</string>
+    <string name="void_seal_rejected_version">이 인장은 이 세계보다 새로운 세계에서 새겨졌습니다. 아직 읽을 수 없습니다.</string>
     <string name="button_free">무료</string>
     <string name="button_thanks">감사합니다</string>
     <string name="button_idontknow">잘 몰라요…</string>
@@ -390,6 +413,8 @@
     <string name="status_main_story_times">완료한 메인 스토리 수: &font_green;%1$d&font_end;</string>
     <string name="status_void_master_times">공허 지배자 사살 수: &font_green;%1$d&font_end;</string>
     <string name="status_deaths">사망 횟수: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">사망 원인:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">알 수 없음</string>
     <string name="status_ascended_times">오른 횟수: &font_green;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">제작자를 만난 수: &font_green;%1$d&font_end;</string>
     <string name="status_general">일반</string>
@@ -3285,6 +3310,7 @@
 
     <string name="dungeon_exit">Exit</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">정보</string>
     <string name="dungeon_exit_dungeon">You exit %1$s.</string>
     <string name="dungeon_accessibility">You are at &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;in %3$s, Floor &font_cyan;%4$d&font_end;.&br;&br;You can move to the following directions: %5$s.</string>
     <string name="dungeon_can_go_up">You can go &font_cyan;up &font_end;from here.</string>
@@ -3302,8 +3328,33 @@
     <string name="dungeon_south_content">&font_cyan;South&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;East&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;West&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;방향&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: &font_cyan;%2$s&font_end;으로 이동, 거리 %3$s.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="other">%1$d걸음</item>
+    </plurals>
+    <string name="dungeon_nearest_item">가장 가까운 아이템</string>
+    <string name="dungeon_nearest_monster">가장 가까운 몬스터</string>
+    <string name="dungeon_stairs_down">내려가는 계단</string>
+    <string name="dungeon_stairs_up">올라가는 계단</string>
+    <string name="dungeon_way_out">출구</string>
+    <string name="dungeon_known_title">&font_cyan;이 층에서 발견한 것&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">이 층에서 아직 발견한 것이 더 없습니다.</string>
+    <string name="dungeon_offset_north">북쪽 %1$d</string>
+    <string name="dungeon_offset_south">남쪽 %1$d</string>
+    <string name="dungeon_offset_east">동쪽 %1$d</string>
+    <string name="dungeon_offset_west">서쪽 %1$d</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="other">이후 %1$d걸음 더</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (아직 알려진 길 없음)</string>
+    <string name="dungeon_announce_floor">%1$d층.</string>
+    <string name="dungeon_announce_open">열기: %1$s.</string>
+    <string name="dungeon_announce_discovered">발견: %1$s.</string>
     <string name="dungeon_boss">&font_dungeon_boss;Boss&font_end;</string>
     <string name="settings_show_combat_shortcuts">Enable Combat Shortcuts</string>
+    <string name="settings_combat_animations">전투 애니메이션 켜기</string>
 
     <string name="dungeon_enter_portal">Enter Portal</string>
     <string name="dungeon_entered_portal">You entered the portal and appeared at the entrance of the dungeon!</string>
@@ -3321,6 +3372,7 @@
     <string name="food_cooked_fish">&font_white;Cooked &font_end;&font_blue;Fish&font_end;</string>
     <string name="share_dialog_title">Share</string>
     <string name="share_dialog_message">Share your hero\'s status as an image or as text!</string>
+    <string name="share_status_error">상태를 공유하는 중 오류가 발생했습니다. 개발자에게 문의해 주세요!</string>
     <string name="button_share_image">As Image</string>
     <string name="button_share_text">As Text</string>
 
@@ -3407,6 +3459,9 @@
     <string name="title_the_ascended_male">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_female">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
+    <string name="title_the_eternal_male">&font_infinity;영원한 자&font_end; %1$s</string>
+    <string name="title_the_eternal_female">&font_infinity;영원한 자&font_end; %1$s</string>
+    <string name="title_the_eternal_no_gender">&font_infinity;영원한 자&font_end; %1$s</string>
 
     <string name="material_type_ascension_flame">&asterisk_ascend_color;Ascension &font_end;&font_red;Flame&font_end;</string>
 
@@ -3694,6 +3749,7 @@
 
     <string name="tool_chopping_axe_infinite">&font_infinity;Infinite &font_end;&font_wood;Chopping &font_end;Axe</string>
     <string name="tool_pickaxe_infinite">&font_infinity;Infinite &font_end;&font_silver;Pickaxe&font_end;</string>
+    <string name="tool_shovel_infinite">&font_infinity;무한의 &font_end;&font_stone;삽&font_end;</string>
     <string name="tool_fishing_rod_infinite">&font_infinity;Infinite &font_end;&font_cyan;Fishing &font_end;Rod</string>
     <string name="tool_net_infinite">&font_infinity;Infinite &font_end;&font_insect;Net&font_end;</string>
     <string name="tool_skinning_knife_infinite">&font_infinity;Infinite &font_end;&font_skin;Skinning &font_end;Knife</string>
@@ -3786,6 +3842,7 @@
     <string name="settings_show_progress_bars">Show Progress Bars</string>
 
     <string name="wise_have_in_void_island">Great, you are here! You should be careful… Creatures here are more dangerous… And there\'s a powerful being waiting for you…</string>
+    <string name="void_master_after_killing_text_void_touched">너는…&br;&br;이 말을 전에도 네게 한 적이 있지… 지금은 재가 된 세계, 이 세계가 태어나기 전에 가라앉은 세계에서.&br;&br;&font_infinity;%1$s&font_end;. 너는 그곳에서 나를 &font_cyan;%2$d&font_end;번 땅에 묻었고, 나는 &font_cyan;%2$d&font_end;번 네 이름을 들어본 적 없는 하늘 아래에서 깨어났다…&br;&br;그런데도 너는 건너왔군. 건너오는 자는 거의 없는데.&br;&br;여기서는 얼마든지 나를 죽여라. 나는 기다리고 있었다…</string>
 
     <string name="void_master_after_killing_text_3_new">Well well… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this… You will know what to do with it… See you soon…</string>
     <string name="settings_show_double_space_map">Double Space In Map</string>
@@ -3902,8 +3959,11 @@
 
     <string name="island_type_troll">&font_gold;Troll&font_end;</string>
     <string name="island_arrival_type_troll_island">You arrive to what seems to be a small island. You hear some growlings in the distance.</string>
+    <string name="island_type_dream">&font_cyan;꿈&font_end;</string>
+    <string name="island_arrival_type_dream_island">잠이 든 것 같지만, 아주 꿈결 같은 곳에 도착했습니다. 이곳에서 평화와 고요함이 느껴집니다…</string>
 
     <string name="tile_type_troll_cave">Troll Cave</string>
+    <string name="tile_type_dream_cloud">&font_cyan;꿈의 구름&font_end;</string>
 
     <string name="achievement_name_troll_hunter">Troll Hunter</string>
     <string name="achievement_desc_troll_hunter">Arrive to a Troll Island for the first time.</string>
@@ -3919,7 +3979,10 @@
     <string name="enter_arena_message">Enter the &font_red;Arena&font_end;?&br;&br;You will fight against various enemies of your same level, one after the other.&br;&br;If you win, you will earn a special prize!&br;&br;It costs &font_gold;%d Gold &font_end;to participate.</string>
     <string name="won_arena_message">Congratulations!&br;&br;You won! Here you have the prize: %1$s and &font_gold;%2$d Gold&font_end;!&br;&br;Bye, champion!</string>
     <string name="arena_already_completed">You already won in this &font_red;Arena&font_end;, champion!</string>
+    <string name="achievement_arena_fighter" tools:ignore="MissingTranslation">투기장 전사</string>
     <string name="achievement_desc_arena_fighter">Win in the Arena for the first time.</string>
+    <string name="achievement_dreamer" tools:ignore="MissingTranslation">&font_cyan;몽상가&font_end;</string>
+    <string name="achievement_desc_dreamer">처음으로 꿈의 섬을 만나기.</string>
 
     <string name="title_the_arena_fighter_male">%1$s, the &font_red;Arena Fighter&font_end;</string>
     <string name="title_the_arena_fighter_female">%1$s, the &font_red;Arena Fighter&font_end;</string>
@@ -3934,6 +3997,28 @@
     <string name="spell_almost_kill_desc">Hits the enemy, leaving it at 1 health points if its health was greater than 1, otherwise you kill it.</string>
     <string name="spell_almost_kill_desc_combat">You hit %1$s! %2$s receives &font_red;%3$d &font_end;damage!</string>
     <string name="you_left_the_monster_very_weak">You left %1$s very weak! Increased chances of &font_pet;capturing &font_end;it!</string>
+    <string name="button_points_of_interest">POI</string>
+    <string name="used_item">%1$s을(를) 사용했습니다!</string>
+    <string name="material_type_apple">&font_plant;사과&font_end;</string>
+    <string name="tile_content_type_young_boy_not_so_young">그리 어리지 않은 소년</string>
+    <string name="skill_beer_crafter">&font_gold;맥주 &font_end;&font_cyan;제조사&font_end;</string>
+    <string name="skill_elven_magic">&font_mana;엘프 마법&font_end;</string>
+    <string name="skill_vision">&font_mushroom;시야&font_end;</string>
+    <string name="skill_beer_crafter_description">&font_gold;맥주&font_end;와 &font_epic;에픽&font_end; &font_gold;맥주&font_end;를 제작할 수 있습니다</string>
+    <string name="skill_elven_magic_description">추가 &font_mana;마나&font_end;를 얻습니다 (&font_cyan;+25&font_end;)</string>
+    <string name="skill_vision_description">&font_red;횃불&font_end; 없이도 던전에서 시야가 확장됩니다.</string>
+    <string name="tile_content_type_black_hole">&font_ash;블랙홀&font_end;</string>
+    <string name="black_hole_no_interaction_message">무엇이든 빨아들일 준비가 된 듯한 &font_ash;블랙홀&font_end;입니다… 건드리지 않는 편이 좋겠습니다…</string>
+    <string name="black_hole_not_enough_flame">이 &font_ash;블랙홀&font_end;에 다가가자 당신의 &asterisk_ascend_color;승천&font_end; &font_red;불꽃&font_end;이 더 강하게 빛나는 것 같습니다…</string>
+    <string name="black_hole_not_enough_flames">이 &font_ash;블랙홀&font_end;에 다가가자 당신의 &asterisk_ascend_color;승천&font_end; &font_red;불꽃&font_end;이 더 강하게 빛나는 것 같습니다…</string>
+    <string name="black_hole_enough_flame">이 &font_ash;블랙홀&font_end;에 다가가자 당신의 &asterisk_ascend_color;승천&font_end; &font_red;불꽃&font_end;이 더 강하게 빛나는 것 같습니다…&br;&br;&font_ash;블랙홀&font_end;이 당신의 &asterisk_ascend_color;승천&font_end; &font_red;불꽃&font_end;을 원하고 있습니다… 안으로 던지시겠습니까?</string>
+    <string name="achievement_desc_black_hole">모든 &asterisk_ascend_color;승천&font_end; &font_red;불꽃&font_end;을 &font_ash;블랙홀&font_end;에 던져 넣기!</string>
+    <string name="title_the_black_hole">&font_ash;블랙홀&font_end; %1$s</string>
+    <string name="title_the_dreamer">&font_cyan;몽상가&font_end; %1$s</string>
+    <string name="black_hole_disappears">블랙홀이 사라지고 당신의 승천 불꽃도 함께 사라졌습니다… 하지만 몸이 어딘가 달라진 것이 느껴집니다…</string>
+    <string name="status_black_hole_level">&font_ash;블랙홀&font_end; &font_cyan;레벨&font_end;&font_white;: &font_end;&font_red;%1$d&font_end;</string>
+    <string name="island_fix_title">제작자</string>
+    <string name="island_fix_message">영웅이여, 주목하라… 이 세계와 그대가 마지막으로 여행한 섬에 결함이 있었던 모양이다. 그대가 영원히 소멸하지 않도록 처음 섬으로 전송해야 했다…&br;&br;이런 결함은 오래된 상처이며, 그대의 세계가 잔해 위에 일어서기 훨씬 전에 가라앉은 섬들의 세계가 남긴 희미한 메아리다…&br;&br;이 문제에 대해 신들과 나를 용서해 주기를. 나머지는 모두 괜찮기를 바란다!</string>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- SAVE EXPORT / IMPORT                                                                    -->
@@ -3956,6 +4041,35 @@
     <string name="text_import_unsupported_version_message">이 저장 파일은 더 최신 버전에서 내보낸 것입니다. Random Adventure Roguelike II를 업데이트한 후 다시 시도해 주세요.</string>
     <string name="text_import_failed_title">가져오기 실패</string>
     <string name="text_import_failed_message">저장 파일을 가져오지 못했습니다. 슬롯은 변경되지 않았습니다.</string>
+    <string name="text_new_game_name_needed">먼저 영웅의 이름을 입력해 주세요.</string>
+    <string name="text_journey_log_copied">여정 기록을 복사했습니다!</string>
+    <string name="text_save_progress_preparing">준비 중…</string>
+    <string name="text_save_progress_packing_islands">섬을 묶는 중…</string>
+    <string name="text_save_progress_writing_islands">섬을 기록하는 중…</string>
+    <string name="text_save_progress_finishing">마무리 중…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">달성함</string>
+    <string name="a11y_achievement_locked">잠김</string>
+    <string name="a11y_achievement_hidden">숨겨진 업적</string>
+    <string name="a11y_achievement_row">%1$s. %2$s. %3$s</string>
+    <string name="a11y_unknown">알 수 없음</string>
+    <string name="a11y_amount_out_of">%2$d 중 %1$d</string>
+    <string name="a11y_title_with_amount">%1$s, %2$s</string>
+    <string name="a11y_increase_attack">공격 증가</string>
+    <string name="a11y_increase_defense">방어 증가</string>
+    <string name="a11y_increase_speed">속도 증가</string>
+    <string name="a11y_increase_intelligence">지능 증가</string>
+    <string name="a11y_world_mark_island">%1$s 표시하기</string>
+    <string name="a11y_shop_sell_all">모두 판매</string>
+    <string name="a11y_cemetery_remove_action">묘지에서 삭제</string>
+    <string name="a11y_cemetery_info_for">%1$s 상세 정보 보기</string>
+    <string name="a11y_cemetery_row">%1$d. %2$s</string>
+    <string name="a11y_cemetery_level">레벨 %1$d</string>
+    <string name="a11y_cemetery_asterisk_level">레벨 %1$d 달성</string>
+    <string name="a11y_cemetery_asterisk_main_story">메인 스토리 완료</string>
+    <string name="a11y_cemetery_asterisk_void_master">공허 지배자 처치</string>
+    <string name="a11y_cemetery_asterisk_creator">제작자를 만남</string>
+    <string name="a11y_cemetery_asterisk_ascended">승천함</string>
 
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->

@@ -176,6 +176,8 @@
     <string name="about_title">&line_break;Krótko o RAR II</string>
     <string name="about_text">Ta gra ma jednego twórcę, który włożył w nią sporo cierpliwości i serca :)&br;&br;Z przyjemnością wysłucham twojej opinii! Masz pomysł, znalazłeś błąd? Pisz śmiało! &br;&br;Czerp przyjemność z twoich przygód!</string>
     <string name="about_discord">RAR II na Discordzie</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Strona Archison</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Witaj bohaterze! Jakie twe imię?</string>
     <string name="new_game_hero_name">Bohater</string>
@@ -275,6 +277,8 @@
     <string name="button_sort_by_level">Sortuj (poziom)</string>
     <string name="button_sort_by_type">Sortuj (typ)</string>
     <string name="button_sort_by_az">Sortuj (A-Z)</string>
+    <string name="button_sort_by_mark">Sortuj (znacznik)</string>
+    <string name="button_sort_by_notes">Sortuj (info)</string>
     <string name="button_mine">Wydobywaj</string>
     <string name="button_chop_tree">Rąb</string>
     <string name="button_fish">Ryba</string>
@@ -303,6 +307,23 @@
     <string name="button_deposit_bank">&font_gold;Zdeponuj&font_end;</string>
     <string name="button_exit">Wyjdź</string>
     <string name="button_cancel">Anuluj</string>
+    <string name="void_seal_menu">Fragment Nieskończoności</string>
+    <string name="void_seal_eternal">Wieczny</string>
+    <string name="void_seal_title">&font_void;Fragment&font_end;&font_white; &font_end;&font_infinity;Nieskończoności&font_end;</string>
+    <string name="void_seal_message">Coś przeszło ze świata, który dobiegł końca.&br;&br;Jeśli &font_void;Fragment&font_end;&font_white; &font_end;&font_infinity;Nieskończoności&font_end; był twój w świecie przed tym… wypowiedz imię, które tam nosiłeś, oraz &font_void;Fragment&font_end;, który ci dało…</string>
+    <string name="void_seal_message_again">Nosisz już %1$d…&br;&br;Jeśli inny &font_void;Fragment&font_end; był twój w świecie przed tym, wypowiedz to imię i jego pieczęć.&br;&br;Pieczęć już wypowiedziana jest zużyta.</string>
+    <string name="void_seal_hint_hero_name">Imię bohatera</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">Wypowiedz</string>
+    <string name="void_seal_accepted_title">&font_void;Pustka &font_end;&font_white;pamięta&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Zna to imię…&br;&br;Pamięta &font_cyan;%2$d &font_end;razy, gdy złożyłeś ją w ziemi, i nie zapomniała żadnego z nich…&br;&br;To, kim byłeś, nie przepadnie: jesteś teraz &font_infinity;Wieczny&font_end;.</string>
+    <string name="void_seal_accepted_message_again">&font_infinity;%1$s&font_end; również…&br;&br;Kolejne z twoich imion i &font_cyan;%2$d &font_end;śmierci, które mi zadało. Teraz muszę pamiętać już &font_cyan;%3$d &font_end;ciebie.&br;&br;Nie sprawia mi to radości…</string>
+    <string name="void_seal_rejected_spent">To już zostało wypowiedziane… Jest zużyte.&br;&br;Przynieś mi imię, którego jeszcze nie słyszałem.</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;To, co nosiłeś, znów jest twoje. Ten oto kroczy jako &font_infinity;Wieczny&font_end;.</string>
+    <string name="void_seal_rejected_title">&font_void;Cisza&font_end;</string>
+    <string name="void_seal_rejected_sigil">Ta pieczęć nic tu nie znaczy. Sprawdź ją i wypowiedz ponownie.</string>
+    <string name="void_seal_rejected_name">Pieczęć jest prawdziwa… ale to nie jest imię, dla którego ją wykuto.</string>
+    <string name="void_seal_rejected_version">Ta pieczęć powstała w świecie nowszym niż ten. Nie można jej jeszcze odczytać.</string>
     <string name="button_free">Uwolnij</string>
     <string name="button_thanks">Dzięki</string>
     <string name="button_idontknow">Nie wiem…</string>
@@ -373,6 +394,8 @@
     <string name="status_main_story_times">Ilość ukończeń głównego wątku: &font_green;%1$d&font_end;</string>
     <string name="status_void_master_times">Ilość zabić Pana Pustki: &font_green;%1$d&font_end;</string>
     <string name="status_deaths">Zgony: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">Przyczyna śmierci:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">Nieznana</string>
     <string name="status_ascended_times">Ilość Wstąpień: &font_green;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">Ilość spotkań ze Stwórcą: &font_green;%1$d&font_end;</string>
     <string name="status_general">&font_cyan;Ogólne&font_end;</string>
@@ -1365,7 +1388,9 @@
     <string name="content_description_tile_content_image">Tile Content Image</string>
     <string name="content_description_recipe_image">The recipe image</string>
     <string name="content_description_monster_icon">Monster Icon</string>
+    <string name="content_description_monster_captured">Potwór schwytany</string>
     <string name="content_description_dungeon_current_position_info">Current dungeon position button</string>
+    <string name="content_description_dungeon_minimap">Minimapa lochu. Użyj przycisku Info, aby poznać kierunki.</string>
 
     <string name="crafting_title">&font_cyan;Wytwarzanie&font_end;</string>
     <string name="crafting_title_with_recipe">&font_cyan;Wytwarzanie &font_end;[%1$s]</string>
@@ -3296,6 +3321,7 @@
 
     <string name="dungeon_exit">Exit</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">Info</string>
     <string name="dungeon_exit_dungeon">You exit %1$s.</string>
     <string name="dungeon_accessibility">You are at &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;in %3$s, Floor &font_cyan;%4$d&font_end;.&br;&br;You can move to the following directions: %5$s.</string>
     <string name="dungeon_can_go_up">You can go &font_cyan;up &font_end;from here.</string>
@@ -3314,8 +3340,39 @@
     <string name="dungeon_south_content">&font_cyan;South&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;East&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;West&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;Kierunki&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: idź &font_cyan;%2$s&font_end;, odległość: %3$s.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="one">%1$d krok</item>
+        <item quantity="few">%1$d kroki</item>
+        <item quantity="many">%1$d kroków</item>
+        <item quantity="other">%1$d kroku</item>
+    </plurals>
+    <string name="dungeon_nearest_item">Najbliższy przedmiot</string>
+    <string name="dungeon_nearest_monster">Najbliższy potwór</string>
+    <string name="dungeon_stairs_down">Schody w dół</string>
+    <string name="dungeon_stairs_up">Schody w górę</string>
+    <string name="dungeon_way_out">Wyjście</string>
+    <string name="dungeon_known_title">&font_cyan;Odkryte na tym piętrze&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">Na tym piętrze nie odkryto jeszcze nic więcej.</string>
+    <string name="dungeon_offset_north">%1$d na północ</string>
+    <string name="dungeon_offset_south">%1$d na południe</string>
+    <string name="dungeon_offset_east">%1$d na wschód</string>
+    <string name="dungeon_offset_west">%1$d na zachód</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="one">potem jeszcze %1$d krok</item>
+        <item quantity="few">potem jeszcze %1$d kroki</item>
+        <item quantity="many">potem jeszcze %1$d kroków</item>
+        <item quantity="other">potem jeszcze %1$d kroku</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (brak znanej ścieżki)</string>
+    <string name="dungeon_announce_floor">Piętro %1$d.</string>
+    <string name="dungeon_announce_open">Otwarto: %1$s.</string>
+    <string name="dungeon_announce_discovered">Odkryto: %1$s.</string>
     <string name="dungeon_boss">&font_dungeon_boss;Boss&font_end;</string>
     <string name="settings_show_combat_shortcuts">Enable Combat Shortcuts</string>
+    <string name="settings_combat_animations">Włącz animacje walki</string>
 
     <string name="dungeon_enter_portal">Enter Portal</string>
     <string name="dungeon_entered_portal">You entered the portal and appeared at the entrance of the dungeon!</string>
@@ -3332,6 +3389,7 @@
     <string name="food_cooked_fish">&font_white;Cooked &font_end;&font_blue;Fish&font_end;</string>
     <string name="share_dialog_title">Share</string>
     <string name="share_dialog_message">Share your hero\'s status as an image or as text!</string>
+    <string name="share_status_error">Błąd podczas udostępniania statusu, skontaktuj się z twórcą gry!</string>
     <string name="button_share_image">As Image</string>
     <string name="button_share_text">As Text</string>
 
@@ -3419,6 +3477,9 @@
     <string name="title_the_ascended_male">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_female">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
+    <string name="title_the_eternal_male">%1$s, &font_infinity;Wieczny&font_end;</string>
+    <string name="title_the_eternal_female">%1$s, &font_infinity;Wieczna&font_end;</string>
+    <string name="title_the_eternal_no_gender">%1$s, &font_infinity;Wieczny&font_end;</string>
 
     <string name="material_type_ascension_flame">&asterisk_ascend_color;Ascension &font_end;&font_red;Flame&font_end;</string>
 
@@ -3705,6 +3766,7 @@
 
     <string name="tool_chopping_axe_infinite">&font_infinity;Infinite &font_end;&font_wood;Chopping &font_end;Axe</string>
     <string name="tool_pickaxe_infinite">&font_infinity;Infinite &font_end;&font_silver;Pickaxe&font_end;</string>
+    <string name="tool_shovel_infinite">&font_infinity;Nieskończona &font_end;&font_stone;Łopata&font_end;</string>
     <string name="tool_fishing_rod_infinite">&font_infinity;Infinite &font_end;&font_cyan;Fishing &font_end;Rod</string>
     <string name="tool_net_infinite">&font_infinity;Infinite &font_end;&font_insect;Net&font_end;</string>
     <string name="tool_skinning_knife_infinite">&font_infinity;Infinite &font_end;&font_skin;Skinning &font_end;Knife</string>
@@ -3797,6 +3859,7 @@
     <string name="settings_show_progress_bars">Show Progress Bars</string>
 
     <string name="wise_have_in_void_island">Great, you are here! You should be careful… Creatures here are more dangerous… And there\'s a powerful being waiting for you…</string>
+    <string name="void_master_after_killing_text_void_touched">Ty…&br;&br;Wypowiedziałem już te słowa do ciebie… W świecie, który jest teraz popiołem, tym, który zatonął, nim narodził się ten.&br;&br;&font_infinity;%1$s&font_end;. Złożyłeś mnie tam w ziemi &font_cyan;%2$d &font_end;razy i &font_cyan;%2$d &font_end;razy budziłem się pod niebem, które nigdy nie słyszało twojego imienia…&br;&br;A mimo to przeszedłeś. Prawie nic nie przechodzi.&br;&br;Zabijaj mnie tutaj, jak często chcesz. Czekałem…</string>
 
     <string name="void_master_after_killing_text_3_new">Well well… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this… You will know what to do with it… See you soon…</string>
     <string name="settings_show_double_space_map">Double Space In Map</string>
@@ -3914,8 +3977,11 @@
 
     <string name="island_type_troll">&font_gold;Troll&font_end;</string>
     <string name="island_arrival_type_troll_island">You arrive to what seems to be a small island. You hear some growlings in the distance.</string>
+    <string name="island_type_dream">&font_cyan;Sen&font_end;</string>
+    <string name="island_arrival_type_dream_island">Wygląda na to, że zasnąłeś, ale trafiłeś do niezwykle sennego miejsca. Czujesz tu spokój i ukojenie…</string>
 
     <string name="tile_type_troll_cave">Troll Cave</string>
+    <string name="tile_type_dream_cloud">&font_cyan;Chmura Snu&font_end;</string>
 
     <string name="achievement_name_troll_hunter">Troll Hunter</string>
     <string name="achievement_desc_troll_hunter">Arrive to a Troll Island for the first time.</string>
@@ -3931,7 +3997,10 @@
     <string name="enter_arena_message">Enter the &font_red;Arena&font_end;?&br;&br;You will fight against various enemies of your same level, one after the other.&br;&br;If you win, you will earn a special prize!&br;&br;It costs &font_gold;%d Gold &font_end;to participate.</string>
     <string name="won_arena_message">Congratulations!&br;&br;You won! Here you have the prize: %1$s and &font_gold;%2$d Gold&font_end;!&br;&br;Bye, champion!</string>
     <string name="arena_already_completed">You already won in this &font_red;Arena&font_end;, champion!</string>
+    <string name="achievement_arena_fighter" tools:ignore="MissingTranslation">Wojownik Areny</string>
     <string name="achievement_desc_arena_fighter">Win in the Arena for the first time.</string>
+    <string name="achievement_dreamer" tools:ignore="MissingTranslation">&font_cyan;Marzyciel&font_end;</string>
+    <string name="achievement_desc_dreamer">Odwiedź Wyspę Snu po raz pierwszy.</string>
 
     <string name="title_the_arena_fighter_male">%1$s, the &font_red;Arena Fighter&font_end;</string>
     <string name="title_the_arena_fighter_female">%1$s, the &font_red;Arena Fighter&font_end;</string>
@@ -3946,6 +4015,28 @@
     <string name="spell_almost_kill_desc">Hits the enemy, leaving it at 1 health points if its health was greater than 1, otherwise you kill it.</string>
     <string name="spell_almost_kill_desc_combat">You hit %1$s! %2$s receives &font_red;%3$d &font_end;damage!</string>
     <string name="you_left_the_monster_very_weak">You left %1$s very weak! Increased chances of &font_pet;capturing &font_end;it!</string>
+    <string name="button_points_of_interest">POI</string>
+    <string name="used_item">Użyto %1$s!</string>
+    <string name="material_type_apple">&font_plant;Jabłko&font_end;</string>
+    <string name="tile_content_type_young_boy_not_so_young">Niezbyt młody chłopiec</string>
+    <string name="skill_beer_crafter">&font_gold;Piwo&font_end;&font_cyan;war&font_end;</string>
+    <string name="skill_elven_magic">&font_mana;Elfia magia&font_end;</string>
+    <string name="skill_vision">&font_mushroom;Wzrok&font_end;</string>
+    <string name="skill_beer_crafter_description">Potrafi warzyć &font_gold;Piwo &font_end;i &font_epic;Epickie&font_end; &font_gold;Piwo&font_end;</string>
+    <string name="skill_elven_magic_description">Posiada dodatkową &font_mana;manę &font_end;(&font_cyan;+25&font_end;)</string>
+    <string name="skill_vision_description">Posiada szerszy zasięg wzroku w lochach bez potrzeby użycia &font_red;Pochodni&font_end;.</string>
+    <string name="tile_content_type_black_hole">&font_ash;Czarna Dziura&font_end;</string>
+    <string name="black_hole_no_interaction_message">To &font_ash;Czarna Dziura&font_end;, która wygląda, jakby była gotowa wchłonąć wszystko… Lepiej jej nie dotykać…</string>
+    <string name="black_hole_not_enough_flame">Twój &font_red;Płomień &font_end;&asterisk_ascend_color;Wstąpienia &font_end;zdaje się świecić mocniej, gdy zbliżasz się do tej &font_ash;Czarnej Dziury&font_end;…</string>
+    <string name="black_hole_not_enough_flames">Twoje &font_red;Płomienie &font_end;&asterisk_ascend_color;Wstąpienia &font_end;zdają się świecić mocniej, gdy zbliżasz się do tej &font_ash;Czarnej Dziury&font_end;…</string>
+    <string name="black_hole_enough_flame">Twoje &font_red;Płomienie &font_end;&asterisk_ascend_color;Wstąpienia &font_end;zdają się świecić mocniej, gdy zbliżasz się do tej &font_ash;Czarnej Dziury&font_end;…&br;&br;&font_ash;Czarna Dziura &font_end;domaga się twoich &font_red;Płomieni &font_end;&asterisk_ascend_color;Wstąpienia&font_end;… czy chcesz je w nią wrzucić?</string>
+    <string name="achievement_desc_black_hole">Wrzuć wszystkie swoje &font_red;Płomienie &font_end;&asterisk_ascend_color;Wstąpienia &font_end;do &font_ash;Czarnej Dziury&font_end;!</string>
+    <string name="title_the_black_hole">%1$s, &font_ash;Czarna Dziura&font_end;</string>
+    <string name="title_the_dreamer">%1$s, &font_cyan;Marzyciel&font_end;</string>
+    <string name="black_hole_disappears">Czarna Dziura znika, a wraz z nią twoje Płomienie Wstąpienia… ale zauważasz, że twoje ciało w jakiś sposób się zmieniło…</string>
+    <string name="status_black_hole_level">&font_ash;Czarna Dziura &font_end;&font_cyan;poziom&font_end;&font_white;: &font_end;&font_red;%1$d&font_end;</string>
+    <string name="island_fix_title">Stwórca</string>
+    <string name="island_fix_message">Uwaga, bohaterze… W tym świecie i na ostatniej wyspie, do której podróżowałeś, wystąpiła usterka, więc musiałem teleportować cię na twoją wyspę początkową, byś nie został zniszczony na zawsze…&br;&br;Te usterki to stare rany — słabe echa świata wysp, który utonął na długo, nim twój powstał z jego szczątków…&br;&br;Wybacz bogom i mnie ten kłopot, mam nadzieję, że reszta jest w porządku!</string>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- SAVE EXPORT / IMPORT                                                                    -->
@@ -3968,6 +4059,35 @@
     <string name="text_import_unsupported_version_message">Ten zapis został wyeksportowany z nowszej wersji gry. Zaktualizuj Random Adventure Roguelike II i spróbuj ponownie.</string>
     <string name="text_import_failed_title">Nie udało się zaimportować</string>
     <string name="text_import_failed_message">Nie udało się zaimportować zapisu. Twoje sloty nie zostały zmienione.</string>
+    <string name="text_new_game_name_needed">Najpierw wpisz imię swojego bohatera.</string>
+    <string name="text_journey_log_copied">Dziennik podróży skopiowany!</string>
+    <string name="text_save_progress_preparing">Przygotowywanie…</string>
+    <string name="text_save_progress_packing_islands">Pakowanie wysp…</string>
+    <string name="text_save_progress_writing_islands">Zapisywanie wysp…</string>
+    <string name="text_save_progress_finishing">Kończenie…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">Odblokowane</string>
+    <string name="a11y_achievement_locked">Zablokowane</string>
+    <string name="a11y_achievement_hidden">Ukryte osiągnięcie</string>
+    <string name="a11y_achievement_row">%1$s. %2$s. %3$s</string>
+    <string name="a11y_unknown">Nieznane</string>
+    <string name="a11y_amount_out_of">%1$d z %2$d</string>
+    <string name="a11y_title_with_amount">%1$s, %2$s</string>
+    <string name="a11y_increase_attack">Zwiększ atak</string>
+    <string name="a11y_increase_defense">Zwiększ obronę</string>
+    <string name="a11y_increase_speed">Zwiększ szybkość</string>
+    <string name="a11y_increase_intelligence">Zwiększ intelekt</string>
+    <string name="a11y_world_mark_island">Oznacz %1$s</string>
+    <string name="a11y_shop_sell_all">Sprzedaj wszystko</string>
+    <string name="a11y_cemetery_remove_action">Usuń z cmentarza</string>
+    <string name="a11y_cemetery_info_for">Pokaż szczegóły: %1$s</string>
+    <string name="a11y_cemetery_row">%1$d. %2$s</string>
+    <string name="a11y_cemetery_level">Poziom %1$d</string>
+    <string name="a11y_cemetery_asterisk_level">Osiągnięto poziom %1$d</string>
+    <string name="a11y_cemetery_asterisk_main_story">Ukończono główną fabułę</string>
+    <string name="a11y_cemetery_asterisk_void_master">Pokonano Pana Pustki</string>
+    <string name="a11y_cemetery_asterisk_creator">Spotkano Stwórcę</string>
+    <string name="a11y_cemetery_asterisk_ascended">Wstąpiono</string>
 
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->

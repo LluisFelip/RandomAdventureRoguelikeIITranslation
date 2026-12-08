@@ -79,11 +79,13 @@
     <string name="content_description_tile_content_image">Tile Content Image</string>
     <string name="content_description_recipe_image">The recipe image</string>
     <string name="content_description_monster_icon">Monster Icon</string>
+    <string name="content_description_monster_captured">تم أسر الوحش</string>
     <string name="content_description_decrease_minimap_size">Decrease Minimap Size</string>
     <string name="content_description_increase_minimap_size">Increase Minimap Size</string>
     <string name="button_shortcut_content_description">Add to combat shortcut</string>
     <string name="content_description_ranged_weapon_image">Ranged Weapon</string>
     <string name="content_description_dungeon_current_position_info">Current dungeon position button</string>
+    <string name="content_description_dungeon_minimap">الخريطة المصغرة للزنزانة. استخدم زر المعلومات لمعرفة الاتجاهات.</string>
 
 
     <string name="menu_new_game">New Game</string>
@@ -135,6 +137,8 @@
     <string name="about_title">&line_break;About RAR II</string>
     <string name="about_text">This game has been created by a one-man developer team with love and patience :)&br;&br;I would love to hear about your opinion! Please feel free to contact me and share your ideas and suggestions.&br;&br;Hope you enjoy your adventure!</string>
     <string name="about_discord">RAR II on Discord</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Archison Website</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Welcome, hero! What\'s your name?</string>
     <string name="new_game_hero_name">Hero</string>
@@ -229,6 +233,8 @@
     <string name="button_sort_by_level">Sort (level)</string>
     <string name="button_sort_by_type">Sort (type)</string>
     <string name="button_sort_by_az">Sort (A-Z)</string>
+    <string name="button_sort_by_mark">ترتيب (العلامة)</string>
+    <string name="button_sort_by_notes">ترتيب (المعلومات)</string>
     <string name="button_mine">Mine</string>
     <string name="button_chop_tree">Chop Tree</string>
     <string name="button_fish">Fish</string>
@@ -257,6 +263,23 @@
     <string name="button_deposit_bank">&font_gold;Deposit&font_end;</string>
     <string name="button_exit">Exit</string>
     <string name="button_cancel">Cancel</string>
+    <string name="void_seal_menu">شظية اللانهاية</string>
+    <string name="void_seal_eternal">الخالد</string>
+    <string name="void_seal_title">&font_void;شظية &font_end;&font_white;من &font_end;&font_infinity;اللانهاية&font_end;</string>
+    <string name="void_seal_message">شيء ما عبر من عالم انتهى.&br;&br;إن كانت &font_void;شظية &font_end;&font_white;من &font_end;&font_infinity;اللانهاية&font_end; لك في عالم سبق هذا العالم… فانطق بالاسم الذي حملته هناك، و&font_void;الشظية &font_end;التي منحك إياها…</string>
+    <string name="void_seal_message_again">أنت تحمل بالفعل %1$d…&br;&br;إن كانت &font_void;شظية&font_end; أخرى لك في العالم السابق، فانطق ذلك الاسم، وختمه.&br;&br;الختم الذي نُطق به من قبل يُستهلك.</string>
+    <string name="void_seal_hint_hero_name">اسم البطل</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">انطق به</string>
+    <string name="void_seal_accepted_title">&font_void;العدم &font_end;&font_white;يتذكر&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;إنه يعرف هذا الاسم…&br;&br;إنه يتذكر &font_cyan;%2$d &font_end;مرة دفنته فيها في الأرض، ولم ينسَ واحدة منها…&br;&br;ما كنت عليه لن يضيع: أنت الآن &font_infinity;خالد&font_end;.</string>
+    <string name="void_seal_accepted_message_again">&font_infinity;%1$s&font_end; أيضًا…&br;&br;اسم آخر من أسمائك، و&font_cyan;%2$d &font_end;موتة أنزلتها بي. هذا يعني أن عليّ الآن أن أتذكر &font_cyan;%3$d &font_end;منك.&br;&br;لا يعجبني ذلك…</string>
+    <string name="void_seal_rejected_spent">لقد نُطق بهذا من قبل… لقد استُنفد.&br;&br;أحضر لي اسمًا لم أسمعه.</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;ما حملته عاد إليك. هذا يسير الآن بصفة &font_infinity;الخالد&font_end;.</string>
+    <string name="void_seal_rejected_title">&font_void;صمت&font_end;</string>
+    <string name="void_seal_rejected_sigil">هذا الختم لا يعني شيئًا هنا. تحقق منه وانطق مجددًا.</string>
+    <string name="void_seal_rejected_name">الختم صحيح… لكن هذا ليس الاسم الذي نُقش من أجله.</string>
+    <string name="void_seal_rejected_version">نُقش هذا الختم في عالم أحدث من هذا العالم. لا يمكن قراءته بعد.</string>
     <string name="button_free">Free</string>
     <string name="button_thanks">Thanks</string>
     <string name="button_idontknow">I don\'t know…</string>
@@ -304,6 +327,7 @@
     <string name="inventory_damaged_by">Damaged by %1$s!</string>
     <string name="inventory_pickup_gold">Picked up &font_gold;%1$,d&font_end; gold!</string>
     <string name="inventory_required_level_x">&italic;Required Level: &font_cyan;%1$d&font_end;&italic_end;</string>
+    <string name="inventory_tree_drop">سقط %1$s من &font_coconut;الشجرة&font_end;!</string>
     <string name="inventory_palm_tree_drop">A %1$s has fallen from the &font_coconut;Palm Tree&font_end;!</string>
     <string name="inventory_equipment_title_with_level">&font_wood;Equipment &font_end;[&font_wood;µ&font_end;: &font_cyan;%1$d&font_end;]</string>
     <string name="inventory_equipment_empty">(empty)</string>
@@ -327,6 +351,8 @@
     <string name="status_main_story_times">Main Story Completed Times: &font_asterisk_main_story;%1$d&font_end;</string>
     <string name="status_void_master_times">Void Master Killed Times: &font_asterisk_void_master;%1$d&font_end;</string>
     <string name="status_deaths">Deaths: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">سبب الوفاة:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">غير معروف</string>
     <string name="status_ascended_times">Ascended Times: &asterisk_ascend_color;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">Met The Creator Times: &font_asterisk_creator;%1$d&font_end;</string>
     <string name="status_general">&font_cyan;General&font_end;</string>
@@ -1685,6 +1711,7 @@
     <string name="iron_bucket_drank_mana">You drank from the &font_mana;Mana&font_end; &font_iron;Bucket &font_end;and restored all your &font_mana;mana&font_end;.</string>
 
     <string name="bank_welcome_message" tools:ignore="PluralsCandidate">Welcome to the %1$s!&br;&br;We keep your &font_gold;Gold &font_end;safe here.&br;&br;You currently have &font_gold;%2$,d Gold &font_end;in the %3$s.&br;</string>
+    <string name="bank_welcome_message_rich" tools:ignore="PluralsCandidate">أهلًا بك في %1$s…&br;&br;يا إلهي… &font_gold;%2$,d ذهب&font_end;؟! أهم… أعني أن المكان آمن تمامًا هنا، بالطبع.&br;&br;بطل بـ… إمكانياتك… مرحَّب به دائمًا في %3$s. *الصرّاف يرمق حقيبتك بعينيه*&br;</string>
     <string name="bank_deposit_message" tools:ignore="PluralsCandidate">How much do you want to &font_gold;deposit&font_end;?&br;&br;You currently have &font_gold;%1$,d gold&font_end;.</string>
     <string name="bank_withdraw_message" tools:ignore="PluralsCandidate">How much do you want to &font_gold;withdraw&font_end;?&br;&br;You currently have &font_gold;%1$,d gold &font_end;in the %2$s.</string>
     <string name="bank_deposit">(Deposit)</string>
@@ -3249,6 +3276,7 @@
 
     <string name="dungeon_exit">Exit</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">معلومات</string>
     <string name="dungeon_exit_dungeon">You exit %1$s.</string>
     <string name="dungeon_accessibility">You are at &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;in %3$s, Floor &font_cyan;%4$d&font_end;.&br;&br;You can move to the following directions: %5$s.</string>
     <string name="dungeon_can_go_up">You can go &font_cyan;up &font_end;from here.</string>
@@ -3267,8 +3295,43 @@
     <string name="dungeon_south_content">&font_cyan;South&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;East&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;West&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;الاتجاهات&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: اذهب &font_cyan;%2$s&font_end;، على بعد %3$s.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="zero">%1$d خطوة</item>
+        <item quantity="one">خطوة واحدة (%1$d)</item>
+        <item quantity="two">خطوتان (%1$d)</item>
+        <item quantity="few">%1$d خطوات</item>
+        <item quantity="many">%1$d خطوة</item>
+        <item quantity="other">%1$d خطوة</item>
+    </plurals>
+    <string name="dungeon_nearest_item">أقرب غرض</string>
+    <string name="dungeon_nearest_monster">أقرب وحش</string>
+    <string name="dungeon_stairs_down">الدرج للأسفل</string>
+    <string name="dungeon_stairs_up">الدرج للأعلى</string>
+    <string name="dungeon_way_out">المخرج</string>
+    <string name="dungeon_known_title">&font_cyan;ما تم اكتشافه في هذا الطابق&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">لم يُكتشف شيء آخر في هذا الطابق بعد.</string>
+    <string name="dungeon_offset_north">%1$d شمالًا</string>
+    <string name="dungeon_offset_south">%1$d جنوبًا</string>
+    <string name="dungeon_offset_east">%1$d شرقًا</string>
+    <string name="dungeon_offset_west">%1$d غربًا</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="zero">ثم %1$d خطوة إضافية</item>
+        <item quantity="one">ثم خطوة إضافية واحدة (%1$d)</item>
+        <item quantity="two">ثم خطوتان إضافيتان (%1$d)</item>
+        <item quantity="few">ثم %1$d خطوات إضافية</item>
+        <item quantity="many">ثم %1$d خطوة إضافية</item>
+        <item quantity="other">ثم %1$d خطوة إضافية</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (لا يوجد طريق معروف بعد)</string>
+    <string name="dungeon_announce_floor">الطابق %1$d.</string>
+    <string name="dungeon_announce_open">مفتوح: %1$s.</string>
+    <string name="dungeon_announce_discovered">تم اكتشاف: %1$s.</string>
     <string name="dungeon_boss">&font_dungeon_boss;Boss&font_end;</string>
     <string name="settings_show_combat_shortcuts">Enable Combat Shortcuts</string>
+    <string name="settings_combat_animations">تفعيل حركات القتال</string>
 
     <string name="dungeon_enter_portal">Enter Portal</string>
     <string name="dungeon_entered_portal">You entered the portal and appeared at the entrance of the dungeon!</string>
@@ -3285,6 +3348,7 @@
     <string name="food_cooked_fish">&font_white;Cooked &font_end;&font_blue;Fish&font_end;</string>
     <string name="share_dialog_title">Share</string>
     <string name="share_dialog_message">Share your hero\'s status as an image or as text!</string>
+    <string name="share_status_error">حدث خطأ أثناء مشاركة الحالة، يرجى التواصل مع المطور!</string>
     <string name="button_share_image">As Image</string>
     <string name="button_share_text">As Text</string>
 
@@ -3339,6 +3403,7 @@
     <string name="creator_pre_combat_message_1">You know… It\’s not easy to be &font_asterisk_creator;The Creator&font_end;… Always coding, adding greater challenges, fixing bugs, answering emails, chatting in discord, reddit, the web, etc…</string>
     <string name="creator_pre_combat_message_2">And all of it for what? Tell me, why am I supposed to do this? I can\'t stand the pressure anymore…!</string>
     <string name="creator_pre_combat_message_3">GET READY TO DIE! Mmmmmwwwwahahahahahahaha!</string>
+    <string name="text_creator_name_not_allowed">لا يمكن أن يوجد إلا &font_asterisk_creator;خالق&font_end; واحد…</string>
 
     <string name="void_master_after_killing_text_4">Well well… You are wearing a complete set of the &font_void;Void&font_end;… Here you are, you will know what to do with it…</string>
 
@@ -3372,6 +3437,9 @@
     <string name="title_the_ascended_male">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_female">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
+    <string name="title_the_eternal_male">%1$s، &font_infinity;الخالد&font_end;</string>
+    <string name="title_the_eternal_female">%1$s، &font_infinity;الخالدة&font_end;</string>
+    <string name="title_the_eternal_no_gender">%1$s، &font_infinity;الخالد&font_end;</string>
 
     <string name="material_type_ascension_flame">&asterisk_ascend_color;Ascension &font_end;&font_red;Flame&font_end;</string>
 
@@ -3741,6 +3809,7 @@
     <string name="settings_show_progress_bars">Show Progress Bars</string>
 
     <string name="wise_have_in_void_island">Great, you are here! You should be careful… Creatures here are more dangerous… And there\'s a powerful being waiting for you…</string>
+    <string name="void_master_after_killing_text_void_touched">أنت…&br;&br;لقد قلت هذه الكلمات لك من قبل… في عالم صار رمادًا الآن، العالم الذي غرق قبل أن يولد هذا العالم.&br;&br;&font_infinity;%1$s&font_end;. لقد دفنتني في الأرض &font_cyan;%2$d &font_end;مرة هناك، و&font_cyan;%2$d &font_end;مرة استيقظت تحت سماء لم تسمع باسمك قط…&br;&br;ومع ذلك عبرت. بالكاد يعبر شيء.&br;&br;اقتلني كما تشاء هنا. لقد كنت أنتظر…</string>
 
     <string name="void_master_after_killing_text_3_new">Well well… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this… You will know what to do with it… See you soon…</string>
     <string name="settings_show_double_space_map">Double Space In Map</string>
@@ -3858,8 +3927,11 @@
 
     <string name="island_type_troll">&font_gold;Troll&font_end;</string>
     <string name="island_arrival_type_troll_island">You arrive to what seems to be a small island. You hear some growlings in the distance.</string>
+    <string name="island_type_dream">&font_cyan;حلم&font_end;</string>
+    <string name="island_arrival_type_dream_island">يبدو أنك غفوت، لكنك وصلت إلى مكان حالم كهذا. يمكنك أن تشعر بالسلام والسكينة هنا…</string>
 
     <string name="tile_type_troll_cave">Troll Cave</string>
+    <string name="tile_type_dream_cloud">&font_cyan;سحابة الأحلام&font_end;</string>
 
     <string name="achievement_name_troll_hunter">Troll Hunter</string>
     <string name="achievement_desc_troll_hunter">Arrive to a Troll Island for the first time.</string>
@@ -3875,7 +3947,10 @@
     <string name="enter_arena_message">Enter the &font_red;Arena&font_end;?&br;&br;You will fight against various enemies of your same level, one after the other.&br;&br;If you win, you will earn a special prize!&br;&br;It costs &font_gold;%d Gold &font_end;to participate.</string>
     <string name="won_arena_message">Congratulations!&br;&br;You won! Here you have the prize: %1$s and &font_gold;%2$d Gold&font_end;!&br;&br;Bye, champion!</string>
     <string name="arena_already_completed">You already won in this &font_red;Arena&font_end;, champion!</string>
+    <string name="achievement_arena_fighter" tools:ignore="MissingTranslation">مقاتل الحلبة</string>
     <string name="achievement_desc_arena_fighter">Win in the Arena for the first time.</string>
+    <string name="achievement_dreamer" tools:ignore="MissingTranslation">&font_cyan;الحالم&font_end;</string>
+    <string name="achievement_desc_dreamer">اعثر على جزيرة الأحلام للمرة الأولى.</string>
 
     <string name="title_the_arena_fighter_male">%1$s, the &font_red;Arena Fighter&font_end;</string>
     <string name="title_the_arena_fighter_female">%1$s, the &font_red;Arena Fighter&font_end;</string>
@@ -3894,5 +3969,71 @@
     <!-- New Strings -->
     <string name="button_points_of_interest">POI</string>
     <string name="used_item">Used %1$s!</string>
+    <string name="material_type_apple">&font_plant;تفاحة&font_end;</string>
+    <string name="tile_content_type_young_boy_not_so_young">فتى ليس صغيرًا جدًا</string>
+    <string name="skill_beer_crafter">&font_gold;صانع &font_end;&font_cyan;الجعة&font_end;</string>
+    <string name="skill_elven_magic">&font_mana;سحر الجان&font_end;</string>
+    <string name="skill_vision">&font_mushroom;الرؤية&font_end;</string>
+    <string name="skill_beer_crafter_description">يمكنه صنع &font_gold;الجعة &font_end;و&font_gold;الجعة &font_end;&font_epic;الملحمية&font_end;</string>
+    <string name="skill_elven_magic_description">يمنحك &font_mana;مانا &font_end;إضافية (&font_cyan;+25&font_end;)</string>
+    <string name="skill_vision_description">تمنحك بصرًا أبعد في الزنزانات دون الحاجة إلى &font_red;مشعل&font_end;.</string>
+    <string name="tile_content_type_black_hole">&font_ash;الثقب الأسود&font_end;</string>
+    <string name="black_hole_no_interaction_message">إنه &font_ash;ثقب أسود &font_end;يبدو مستعدًا لابتلاع أي شيء… من الأفضل ألا تلمسه…</string>
+    <string name="black_hole_not_enough_flame">يبدو أن &font_red;لهب &font_end;&asterisk_ascend_color;الصعود &font_end;لديك يلمع أقوى كلما اقتربت من هذا &font_ash;الثقب الأسود &font_end;…</string>
+    <string name="black_hole_not_enough_flames">يبدو أن &font_red;ألسنة لهب &font_end;&asterisk_ascend_color;الصعود &font_end;لديك تلمع أقوى كلما اقتربت من هذا &font_ash;الثقب الأسود &font_end;…</string>
+    <string name="black_hole_enough_flame">يبدو أن &font_red;ألسنة لهب &font_end;&asterisk_ascend_color;الصعود &font_end;لديك تلمع أقوى كلما اقتربت من هذا &font_ash;الثقب الأسود&font_end;…&br;&br;&font_ash;الثقب الأسود &font_end;يطلب &font_red;ألسنة لهب &font_end;&asterisk_ascend_color;الصعود &font_end;خاصتك… هل تريد إلقاءها فيه؟</string>
+    <string name="achievement_desc_black_hole">ألقِ كل &font_red;ألسنة لهب &font_end;&asterisk_ascend_color;الصعود &font_end;في &font_ash;ثقب أسود&font_end;!</string>
+    <string name="title_the_black_hole">%1$s، &font_ash;الثقب الأسود&font_end;</string>
+    <string name="title_the_dreamer">%1$s، &font_cyan;الحالم&font_end;</string>
+    <string name="black_hole_disappears">يختفي الثقب الأسود ومعه ألسنة لهب الصعود الخاصة بك… لكنك تلاحظ أن جسدك قد تغيّر بطريقة ما…</string>
+    <string name="status_black_hole_level">&font_ash;الثقب الأسود &font_end;&font_cyan;المستوى&font_end;&font_white;: &font_end;&font_red;%1$d&font_end;</string>
+    <string name="island_fix_title">الخالق</string>
+    <string name="island_fix_message">انتبه أيها البطل… يبدو أن خللًا حدث في هذا العالم وفي آخر جزيرة سافرت إليها، واضطررت إلى نقلك إلى جزيرتك الأولى كي لا تُدمَّر إلى الأبد…&br;&br;هذه الأخطاء جراح قديمة — أصداء خافتة لعالم من الجزر غرق قبل وقت طويل من ارتفاع عالمك من حطامه…&br;&br;سامح الآلهة وسامحني على هذه المشكلة، آمل أن يكون كل شيء آخر على ما يرام!</string>
+    <string name="settings_save_data">&font_cyan;بيانات الحفظ&font_end;</string>
+    <string name="button_export_save">تصدير الحفظ</string>
+    <string name="text_export_confirm_title">تصدير الحفظ؟</string>
+    <string name="text_export_confirm_message">سيؤدي هذا إلى إنشاء ملف حفظ للعبتك الحالية يمكنك الاحتفاظ به كنسخة احتياطية أو استيراده على جهاز آخر.</string>
+    <string name="text_export_failed_title">تعذر التصدير</string>
+    <string name="text_export_failed_message">حدث خطأ أثناء تجهيز ملف الحفظ. يرجى المحاولة مرة أخرى.</string>
+    <string name="button_import_save">استيراد الحفظ</string>
+    <string name="text_import_confirm_title">استيراد الحفظ؟</string>
+    <string name="text_import_confirm_message">&bold;%1$s&bold_end;: المستوى &font_cyan;%2$d&font_end;</string>
+    <string name="text_import_success_title">تم استيراد الحفظ!</string>
+    <string name="text_import_success_message">&bold;%1$s&bold_end; جاهز لمواصلة المغامرة.</string>
+    <string name="text_import_invalid_file_title">حفظ غير صالح</string>
+    <string name="text_import_invalid_file_message">هذا الملف ليس ملف حفظ للعبة Random Adventure Roguelike II، أو أنه تالف أو معدَّل.</string>
+    <string name="text_import_unsupported_version_title">الحفظ أحدث من اللازم</string>
+    <string name="text_import_unsupported_version_message">تم تصدير هذا الحفظ من إصدار أحدث من اللعبة. يرجى تحديث Random Adventure Roguelike II والمحاولة مرة أخرى.</string>
+    <string name="text_import_failed_title">تعذر الاستيراد</string>
+    <string name="text_import_failed_message">تعذر استيراد الحفظ. لم يتم تغيير خانات الحفظ لديك.</string>
+    <string name="text_new_game_name_needed">يرجى كتابة اسم لبطلك أولًا.</string>
+    <string name="text_journey_log_copied">تم نسخ سجل الرحلة!</string>
+    <string name="text_save_progress_preparing">جارٍ التجهيز…</string>
+    <string name="text_save_progress_packing_islands">جارٍ حزم الجزر…</string>
+    <string name="text_save_progress_writing_islands">جارٍ كتابة الجزر…</string>
+    <string name="text_save_progress_finishing">جارٍ الإنهاء…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">مفتوح</string>
+    <string name="a11y_achievement_locked">مقفل</string>
+    <string name="a11y_achievement_hidden">إنجاز مخفي</string>
+    <string name="a11y_achievement_row">%1$s. %2$s. %3$s</string>
+    <string name="a11y_unknown">غير معروف</string>
+    <string name="a11y_amount_out_of">%1$d من %2$d</string>
+    <string name="a11y_title_with_amount">%1$s، %2$s</string>
+    <string name="a11y_increase_attack">زيادة الهجوم</string>
+    <string name="a11y_increase_defense">زيادة الدفاع</string>
+    <string name="a11y_increase_speed">زيادة السرعة</string>
+    <string name="a11y_increase_intelligence">زيادة الذكاء</string>
+    <string name="a11y_world_mark_island">تحديد %1$s</string>
+    <string name="a11y_shop_sell_all">بيع الكل</string>
+    <string name="a11y_cemetery_remove_action">إزالة من المقبرة</string>
+    <string name="a11y_cemetery_info_for">عرض تفاصيل %1$s</string>
+    <string name="a11y_cemetery_row">%1$d. %2$s</string>
+    <string name="a11y_cemetery_level">المستوى %1$d</string>
+    <string name="a11y_cemetery_asterisk_level">بلغ المستوى %1$d</string>
+    <string name="a11y_cemetery_asterisk_main_story">أكمل القصة الرئيسية</string>
+    <string name="a11y_cemetery_asterisk_void_master">هزم سيد العدم</string>
+    <string name="a11y_cemetery_asterisk_creator">قابل الخالق</string>
+    <string name="a11y_cemetery_asterisk_ascended">صعد</string>
 
 </resources>

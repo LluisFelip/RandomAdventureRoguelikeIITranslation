@@ -23,11 +23,13 @@
     <string name="content_description_tile_content_image">Feldinhaltsbild</string>
     <string name="content_description_recipe_image">Anleitungsbild</string>
     <string name="content_description_monster_icon">Monster Symbol</string>
+    <string name="content_description_monster_captured">Monster gefangen</string>
     <string name="content_description_decrease_minimap_size">Minimapgröße verringern</string>
     <string name="content_description_increase_minimap_size">Minimapgröße erhöhen</string>
     <string name="button_shortcut_content_description">Kampfshortcut hinzufügen</string>
     <string name="content_description_ranged_weapon_image">Fernkampfwaffe</string>
     <string name="content_description_dungeon_current_position_info">Momentane Dungeon Position</string>
+    <string name="content_description_dungeon_minimap">Dungeon-Minikarte. Nutze die Info-Schaltfläche für Wegbeschreibungen.</string>
 
 
     <string name="menu_new_game">Neues Spiel</string>
@@ -79,6 +81,8 @@
     <string name="about_title">&line_break;Über RAR II</string>
     <string name="about_text">Dieses Spiel wurde von einem einzelnen Entwickler mit viel Geduld und Liebe erschaffen :)&br;&br;Ich würde mich über deine Meinung freuen! Du kannst mir auch direkt Ideen und Vorschläge schicken.&br;&br;Genieße dein Abenteuer!</string>
     <string name="about_discord">RAR II auf Discord</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Archison Webseite</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Willkommen Held. Wie lautet euer Name?</string>
     <string name="new_game_hero_name">Held</string>
@@ -175,6 +179,8 @@
     <string name="button_sort_by_level">Sortieren (level)</string>
     <string name="button_sort_by_type">Sortieren (Typ)</string>
     <string name="button_sort_by_az">Sortieren (A-Z)</string>
+    <string name="button_sort_by_mark">Sortieren (Markierung)</string>
+    <string name="button_sort_by_notes">Sortieren (Info)</string>
     <string name="button_mine">Abbauen</string>
     <string name="button_chop_tree">Baum fällen</string>
     <string name="button_fish">Angeln</string>
@@ -203,6 +209,23 @@
     <string name="button_deposit_bank">&font_gold;Einzahlen&font_end;</string>
     <string name="button_exit">Verlassen</string>
     <string name="button_cancel">Abbrechen</string>
+    <string name="void_seal_menu">Fragment der Unendlichkeit</string>
+    <string name="void_seal_eternal">Ewig</string>
+    <string name="void_seal_title">&font_void;Fragment &font_end;&font_white;der &font_end;&font_infinity;Unendlichkeit&font_end;</string>
+    <string name="void_seal_message">Etwas ist aus einer Welt herübergekommen, die geendet hat.&br;&br;Wenn ein &font_void;Fragment &font_end;&font_white;der &font_end;&font_infinity;Unendlichkeit&font_end; in einer Welt vor dieser dein war… sprich den Namen, den du dort getragen hast, und das &font_void;Fragment&font_end;, das es dir gab…</string>
+    <string name="void_seal_message_again">Du trägst bereits %1$d…&br;&br;Wenn ein weiteres &font_void;Fragment&font_end; in der Welt vor dieser dein war, sprich diesen Namen und sein Siegel.&br;&br;Ein bereits gesprochenes Siegel ist verbraucht.</string>
+    <string name="void_seal_hint_hero_name">Name des Helden</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">Sprich es aus</string>
+    <string name="void_seal_accepted_title">Die &font_void;Void &font_end;&font_white;erinnert sich&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Sie kennt den Namen…&br;&br;Sie erinnert sich an die &font_cyan;%2$d &font_end;Male, die du sie in die Erde gebracht hast, und keines davon hat sie vergessen…&br;&br;Was du warst, geht nicht verloren: Du bist jetzt &font_infinity;Ewig&font_end;.</string>
+    <string name="void_seal_accepted_message_again">&font_infinity;%1$s&font_end; ebenfalls…&br;&br;Ein weiterer deiner Namen und die &font_cyan;%2$d &font_end;Tode, die er mir gebracht hat. Nun muss ich mich an &font_cyan;%3$d &font_end;von dir erinnern.&br;&br;Es gefällt mir nicht…</string>
+    <string name="void_seal_rejected_spent">Das wurde bereits gesprochen… Es ist verbraucht.&br;&br;Bring mir einen Namen, den ich noch nicht gehört habe.</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;Was du getragen hast, gehört wieder dir. Dieser hier wandelt als &font_infinity;Ewiger&font_end;.</string>
+    <string name="void_seal_rejected_title">&font_void;Stille&font_end;</string>
+    <string name="void_seal_rejected_sigil">Dieses Siegel bedeutet hier nichts. Prüfe es und sprich erneut.</string>
+    <string name="void_seal_rejected_name">Das Siegel ist echt… aber das ist nicht der Name, für den es geschnitten wurde.</string>
+    <string name="void_seal_rejected_version">Dieses Siegel stammt aus einer Welt, die neuer ist als diese. Es kann noch nicht gelesen werden.</string>
     <string name="button_free">Freilassen</string>
     <string name="button_thanks">Danke</string>
     <string name="button_idontknow">Ich weiß es nicht…</string>
@@ -273,6 +296,8 @@
     <string name="status_main_story_times">Male die Hauptgeschichte abgeschlossen: &font_asterisk_main_story;%1$d&font_end;</string>
     <string name="status_void_master_times">Male den Leere Meister besiegt: &font_asterisk_void_master;%1$d&font_end;</string>
     <string name="status_deaths">Tode: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">Todesursache:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">Unbekannt</string>
     <string name="status_ascended_times">Male Aufgestiegen: &asterisk_ascend_color;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">Male den Erschaffer getroffen: &font_asterisk_creator;%1$d&font_end;</string>
     <string name="status_general">&font_cyan;Generelles&font_end;</string>
@@ -3257,6 +3282,7 @@
 
     <string name="dungeon_exit">Exit</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">Info</string>
     <string name="dungeon_exit_dungeon">You exit %1$s.</string>
     <string name="dungeon_accessibility">You are at &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;in %3$s, Floor &font_cyan;%4$d&font_end;.&br;&br;You can move to the following directions: %5$s.</string>
     <string name="dungeon_can_go_up">You can go &font_cyan;up &font_end;from here.</string>
@@ -3275,8 +3301,35 @@
     <string name="dungeon_south_content">&font_cyan;South&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;East&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;West&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;Wegbeschreibung&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: &font_cyan;%2$s&font_end; gehen, %3$s entfernt.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="one">%1$d Schritt</item>
+        <item quantity="other">%1$d Schritte</item>
+    </plurals>
+    <string name="dungeon_nearest_item">Nächster Gegenstand</string>
+    <string name="dungeon_nearest_monster">Nächstes Monster</string>
+    <string name="dungeon_stairs_down">Treppe nach unten</string>
+    <string name="dungeon_stairs_up">Treppe nach oben</string>
+    <string name="dungeon_way_out">Ausgang</string>
+    <string name="dungeon_known_title">&font_cyan;Auf dieser Ebene entdeckt&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">Auf dieser Ebene wurde noch nichts weiter entdeckt.</string>
+    <string name="dungeon_offset_north">%1$d nach Norden</string>
+    <string name="dungeon_offset_south">%1$d nach Süden</string>
+    <string name="dungeon_offset_east">%1$d nach Osten</string>
+    <string name="dungeon_offset_west">%1$d nach Westen</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="one">dann noch %1$d Schritt</item>
+        <item quantity="other">dann noch %1$d Schritte</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (noch kein bekannter Weg)</string>
+    <string name="dungeon_announce_floor">Ebene %1$d.</string>
+    <string name="dungeon_announce_open">Geöffnet: %1$s.</string>
+    <string name="dungeon_announce_discovered">Entdeckt: %1$s.</string>
     <string name="dungeon_boss">&font_dungeon_boss;Boss&font_end;</string>
     <string name="settings_show_combat_shortcuts">Enable Combat Shortcuts</string>
+    <string name="settings_combat_animations">Kampfanimationen aktivieren</string>
 
     <string name="dungeon_enter_portal">Enter Portal</string>
     <string name="dungeon_entered_portal">You entered the portal and appeared at the entrance of the dungeon!</string>
@@ -3293,6 +3346,7 @@
     <string name="food_cooked_fish">&font_white;Cooked &font_end;&font_blue;Fish&font_end;</string>
     <string name="share_dialog_title">Share</string>
     <string name="share_dialog_message">Share your hero\'s status as an image or as text!</string>
+    <string name="share_status_error">Fehler beim Teilen des Status, bitte kontaktiere den Entwickler!</string>
     <string name="button_share_image">As Image</string>
     <string name="button_share_text">As Text</string>
 
@@ -3380,6 +3434,9 @@
     <string name="title_the_ascended_male">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_female">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
+    <string name="title_the_eternal_male">%1$s, der &font_infinity;Ewige&font_end;</string>
+    <string name="title_the_eternal_female">%1$s, die &font_infinity;Ewige&font_end;</string>
+    <string name="title_the_eternal_no_gender">%1$s, der/die &font_infinity;Ewige&font_end;</string>
 
     <string name="material_type_ascension_flame">&asterisk_ascend_color;Ascension &font_end;&font_red;Flame&font_end;</string>
 
@@ -3656,6 +3713,7 @@
 
     <string name="tool_chopping_axe_infinite">&font_infinity;Infinite &font_end;&font_wood;Chopping &font_end;Axe</string>
     <string name="tool_pickaxe_infinite">&font_infinity;Infinite &font_end;&font_silver;Pickaxe&font_end;</string>
+    <string name="tool_shovel_infinite">&font_infinity;Unendliche &font_end;&font_stone;Schaufel&font_end;</string>
     <string name="tool_fishing_rod_infinite">&font_infinity;Infinite &font_end;&font_cyan;Fishing &font_end;Rod</string>
     <string name="tool_net_infinite">&font_infinity;Infinite &font_end;&font_insect;Net&font_end;</string>
     <string name="tool_skinning_knife_infinite">&font_infinity;Infinite &font_end;&font_skin;Skinning &font_end;Knife</string>
@@ -3748,6 +3806,7 @@
     <string name="settings_show_progress_bars">Show Progress Bars</string>
 
     <string name="wise_have_in_void_island">Great, you are here! You should be careful… Creatures here are more dangerous… And there\'s a powerful being waiting for you…</string>
+    <string name="void_master_after_killing_text_void_touched">Du…&br;&br;Ich habe diese Worte schon einmal zu dir gesprochen… In einer Welt, die jetzt Asche ist, jener, die versank, bevor diese geboren wurde.&br;&br;&font_infinity;%1$s&font_end;. Du hast mich dort &font_cyan;%2$d &font_end;Mal in die Erde gebracht, und &font_cyan;%2$d &font_end;Mal erwachte ich unter einem Himmel, der deinen Namen nie gehört hatte…&br;&br;Und doch bist du herübergekommen. Fast nichts kommt herüber.&br;&br;Töte mich hier, so oft du willst. Ich habe gewartet…</string>
 
     <string name="void_master_after_killing_text_3_new">Well well… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this… You will know what to do with it… See you soon…</string>
     <string name="settings_show_double_space_map">Double Space In Map</string>
@@ -3864,8 +3923,11 @@
 
     <string name="island_type_troll">&font_gold;Troll&font_end;</string>
     <string name="island_arrival_type_troll_island">You arrive to what seems to be a small island. You hear some growlings in the distance.</string>
+    <string name="island_type_dream">&font_cyan;Traum&font_end;</string>
+    <string name="island_arrival_type_dream_island">Es scheint, als wärst du eingeschlafen, doch du bist an einem wahrhaft verträumten Ort angekommen. Du spürst hier Frieden und Ruhe…</string>
 
     <string name="tile_type_troll_cave">Troll Cave</string>
+    <string name="tile_type_dream_cloud">&font_cyan;Traumwolke&font_end;</string>
 
     <string name="achievement_name_troll_hunter">Troll Hunter</string>
     <string name="achievement_desc_troll_hunter">Arrive to a Troll Island for the first time.</string>
@@ -3881,7 +3943,10 @@
     <string name="enter_arena_message">Enter the &font_red;Arena&font_end;?&br;&br;You will fight against various enemies of your same level, one after the other.&br;&br;If you win, you will earn a special prize!&br;&br;It costs &font_gold;%d Gold &font_end;to participate.</string>
     <string name="won_arena_message">Congratulations!&br;&br;You won! Here you have the prize: %1$s and &font_gold;%2$d Gold&font_end;!&br;&br;Bye, champion!</string>
     <string name="arena_already_completed">You already won in this &font_red;Arena&font_end;, champion!</string>
+    <string name="achievement_arena_fighter" tools:ignore="MissingTranslation">Arenakämpfer</string>
     <string name="achievement_desc_arena_fighter">Win in the Arena for the first time.</string>
+    <string name="achievement_dreamer" tools:ignore="MissingTranslation">&font_cyan;Träumer&font_end;</string>
+    <string name="achievement_desc_dreamer">Begegne zum ersten Mal einer Trauminsel.</string>
 
     <string name="title_the_arena_fighter_male">%1$s, the &font_red;Arena Fighter&font_end;</string>
     <string name="title_the_arena_fighter_female">%1$s, the &font_red;Arena Fighter&font_end;</string>
@@ -3896,6 +3961,28 @@
     <string name="spell_almost_kill_desc">Hits the enemy, leaving it at 1 health points if its health was greater than 1, otherwise you kill it.</string>
     <string name="spell_almost_kill_desc_combat">You hit %1$s! %2$s receives &font_red;%3$d &font_end;damage!</string>
     <string name="you_left_the_monster_very_weak">You left %1$s very weak! Increased chances of &font_pet;capturing &font_end;it!</string>
+    <string name="button_points_of_interest">POI</string>
+    <string name="used_item">%1$s benutzt!</string>
+    <string name="material_type_apple">&font_plant;Apfel&font_end;</string>
+    <string name="tile_content_type_young_boy_not_so_young">Gar nicht so junger Junge</string>
+    <string name="skill_beer_crafter">&font_gold;Bier&font_end;&font_cyan;brauer&font_end;</string>
+    <string name="skill_elven_magic">&font_mana;Elfenmagie&font_end;</string>
+    <string name="skill_vision">&font_mushroom;Sicht&font_end;</string>
+    <string name="skill_beer_crafter_description">Kann &font_gold;Bier &font_end;und &font_epic;episches&font_end; &font_gold;Bier&font_end; herstellen</string>
+    <string name="skill_elven_magic_description">Hat zusätzliches &font_mana;Mana &font_end;(&font_cyan;+25&font_end;)</string>
+    <string name="skill_vision_description">Hat erweiterte Sicht in Dungeons, ohne eine &font_red;Fackel&font_end; zu benötigen.</string>
+    <string name="tile_content_type_black_hole">&font_ash;Schwarzes Loch&font_end;</string>
+    <string name="black_hole_no_interaction_message">Es ist ein &font_ash;Schwarzes Loch&font_end;, das bereit scheint, alles zu verschlingen… Besser, du fasst es nicht an…</string>
+    <string name="black_hole_not_enough_flame">Deine &asterisk_ascend_color;Aufstiegs&font_end;&font_red;flamme &font_end;scheint stärker zu leuchten, wenn du dich diesem &font_ash;Schwarzen Loch &font_end;näherst…</string>
+    <string name="black_hole_not_enough_flames">Deine &asterisk_ascend_color;Aufstiegs&font_end;&font_red;flammen &font_end;scheinen stärker zu leuchten, wenn du dich diesem &font_ash;Schwarzen Loch &font_end;näherst…</string>
+    <string name="black_hole_enough_flame">Deine &asterisk_ascend_color;Aufstiegs&font_end;&font_red;flammen &font_end;scheinen stärker zu leuchten, wenn du dich diesem &font_ash;Schwarzen Loch&font_end; näherst…&br;&br;Das &font_ash;Schwarze Loch &font_end;verlangt nach deinen &asterisk_ascend_color;Aufstiegs&font_end;&font_red;flammen&font_end;… Möchtest du sie hineinwerfen?</string>
+    <string name="achievement_desc_black_hole">Wirf alle deine &asterisk_ascend_color;Aufstiegs&font_end;&font_red;flammen &font_end;in ein &font_ash;Schwarzes Loch&font_end;!</string>
+    <string name="title_the_black_hole">%1$s, das &font_ash;Schwarze Loch&font_end;</string>
+    <string name="title_the_dreamer">%1$s, der &font_cyan;Träumer&font_end;</string>
+    <string name="black_hole_disappears">Das Schwarze Loch verschwindet und mit ihm deine Aufstiegsflammen… doch du bemerkst, dass sich dein Körper irgendwie verändert hat…</string>
+    <string name="status_black_hole_level">&font_ash;Schwarzes Loch &font_end;&font_cyan;Level&font_end;&font_white;: &font_end;&font_red;%1$d&font_end;</string>
+    <string name="island_fix_title">Schöpfer</string>
+    <string name="island_fix_message">Achtung, Held… In dieser Welt und auf der letzten Insel, zu der du gereist bist, schien es einen Fehler zu geben, und ich musste dich auf deine Anfangsinsel teleportieren, damit du nicht für immer zerstört wirst…&br;&br;Diese Fehler sind alte Wunden — schwache Echos einer Welt aus Inseln, die lange versank, bevor deine aus ihren Trümmern emporstieg…&br;&br;Verzeih den Göttern und mir dieses Problem, ich hoffe, alles andere ist in Ordnung!</string>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- SAVE EXPORT / IMPORT                                                                    -->
@@ -3918,6 +4005,35 @@
     <string name="text_import_unsupported_version_message">Dieser Spielstand wurde aus einer neueren Version des Spiels exportiert. Bitte aktualisiere Random Adventure Roguelike II und versuche es erneut.</string>
     <string name="text_import_failed_title">Import fehlgeschlagen</string>
     <string name="text_import_failed_message">Der Spielstand konnte nicht importiert werden. Deine Slots wurden nicht verändert.</string>
+    <string name="text_new_game_name_needed">Bitte gib zuerst einen Namen für deinen Helden ein.</string>
+    <string name="text_journey_log_copied">Reiseprotokoll kopiert!</string>
+    <string name="text_save_progress_preparing">Wird vorbereitet…</string>
+    <string name="text_save_progress_packing_islands">Inseln werden gepackt…</string>
+    <string name="text_save_progress_writing_islands">Inseln werden geschrieben…</string>
+    <string name="text_save_progress_finishing">Wird abgeschlossen…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">Freigeschaltet</string>
+    <string name="a11y_achievement_locked">Gesperrt</string>
+    <string name="a11y_achievement_hidden">Verborgener Erfolg</string>
+    <string name="a11y_achievement_row">%1$s. %2$s. %3$s</string>
+    <string name="a11y_unknown">Unbekannt</string>
+    <string name="a11y_amount_out_of">%1$d von %2$d</string>
+    <string name="a11y_title_with_amount">%1$s, %2$s</string>
+    <string name="a11y_increase_attack">Angriff erhöhen</string>
+    <string name="a11y_increase_defense">Verteidigung erhöhen</string>
+    <string name="a11y_increase_speed">Geschwindigkeit erhöhen</string>
+    <string name="a11y_increase_intelligence">Intelligenz erhöhen</string>
+    <string name="a11y_world_mark_island">%1$s markieren</string>
+    <string name="a11y_shop_sell_all">Alles verkaufen</string>
+    <string name="a11y_cemetery_remove_action">Vom Friedhof entfernen</string>
+    <string name="a11y_cemetery_info_for">Details zu %1$s anzeigen</string>
+    <string name="a11y_cemetery_row">%1$d. %2$s</string>
+    <string name="a11y_cemetery_level">Level %1$d</string>
+    <string name="a11y_cemetery_asterisk_level">Level %1$d erreicht</string>
+    <string name="a11y_cemetery_asterisk_main_story">Hauptgeschichte abgeschlossen</string>
+    <string name="a11y_cemetery_asterisk_void_master">Leere Meister besiegt</string>
+    <string name="a11y_cemetery_asterisk_creator">Den Erschaffer getroffen</string>
+    <string name="a11y_cemetery_asterisk_ascended">Aufgestiegen</string>
 
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->

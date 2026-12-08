@@ -75,6 +75,7 @@
     <string name="button_shortcut_content_description">Thêm vào phím tắt chiến đấu</string>
     <string name="content_description_ranged_weapon_image">Vũ khí Tầm xa</string>
     <string name="content_description_dungeon_current_position_info">Nút vị trí hầm ngục hiện tại</string>
+    <string name="content_description_dungeon_minimap">Bản đồ mini hầm ngục. Dùng nút Thông tin để xem chỉ đường.</string>
 
 
     <string name="menu_new_game">Chơi Mới</string>
@@ -127,6 +128,8 @@
     <string name="about_title">&line_break;Về RAR II</string>
     <string name="about_text">Trò chơi này được tạo ra bởi một nhà phát triển độc lập với tất cả tình yêu và sự kiên nhẫn :)&br;&br;Tôi rất muốn nghe ý kiến của bạn! Xin đừng ngần ngại liên hệ và chia sẻ ý tưởng cũng như góp ý của bạn.&br;&br;Chúc bạn có một cuộc phiêu lưu vui vẻ!</string>
     <string name="about_discord">RAR II trên Discord</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Trang web Archison</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Chào mừng, hỡi người hùng! Tên của bạn là gì?</string>
     <string name="new_game_hero_name">Anh hùng</string>
@@ -250,6 +253,23 @@
     <string name="button_deposit_bank">&font_gold;Gửi tiền&font_end;</string>
     <string name="button_exit">Thoát</string>
     <string name="button_cancel">Hủy</string>
+    <string name="void_seal_menu">Mảnh Vô Cực</string>
+    <string name="void_seal_eternal">Vĩnh Hằng</string>
+    <string name="void_seal_title">&font_void;Mảnh &font_end;&font_white;của &font_end;&font_infinity;Vô Cực&font_end;</string>
+    <string name="void_seal_message">Có thứ gì đó đã băng qua từ một thế giới đã tàn lụi.&br;&br;Nếu một &font_void;Mảnh &font_end;&font_white;của &font_end;&font_infinity;Vô Cực&font_end; từng thuộc về ngươi trong thế giới trước thế giới này… hãy xướng lên cái tên ngươi từng mang ở đó, và &font_void;Mảnh &font_end;mà nó đã ban cho ngươi…</string>
+    <string name="void_seal_message_again">Ngươi đã mang %1$d…&br;&br;Nếu còn một &font_void;Mảnh&font_end; khác từng thuộc về ngươi trong thế giới trước, hãy xướng lên cái tên đó và dấu ấn của nó.&br;&br;Dấu ấn đã xướng lên rồi thì không còn giá trị.</string>
+    <string name="void_seal_hint_hero_name">Tên anh hùng</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">Xướng lên</string>
+    <string name="void_seal_accepted_title">&font_void;Hư Không &font_end;&font_white;Ghi Nhớ&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Nó biết cái tên này…&br;&br;Nó nhớ &font_cyan;%2$d &font_end;lần ngươi chôn nó xuống đất, và không quên một lần nào…&br;&br;Những gì ngươi từng là sẽ không mất đi: giờ đây ngươi là &font_infinity;Vĩnh Hằng&font_end;.</string>
+    <string name="void_seal_accepted_message_again">&font_infinity;%1$s&font_end; nữa sao…&br;&br;Thêm một cái tên của ngươi, và &font_cyan;%2$d &font_end;cái chết ngươi đã gieo cho ta. Vậy là giờ ta phải nhớ &font_cyan;%3$d &font_end;con người của ngươi.&br;&br;Ta không thích điều đó…</string>
+    <string name="void_seal_rejected_spent">Cái tên đó đã được xướng lên rồi… Nó đã cạn.&br;&br;Hãy mang đến cho ta một cái tên ta chưa từng nghe.</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;Những gì ngươi từng mang lại thuộc về ngươi. Kẻ này bước đi với danh &font_infinity;Vĩnh Hằng&font_end;.</string>
+    <string name="void_seal_rejected_title">&font_void;Im Lặng&font_end;</string>
+    <string name="void_seal_rejected_sigil">Dấu ấn đó chẳng có nghĩa gì ở đây. Hãy kiểm tra lại rồi xướng lại.</string>
+    <string name="void_seal_rejected_name">Dấu ấn là thật… nhưng đó không phải cái tên mà nó được khắc cho.</string>
+    <string name="void_seal_rejected_version">Dấu ấn này được khắc bởi một thế giới mới hơn thế giới này. Chưa thể đọc được.</string>
     <string name="button_free">Giải thoát</string>
     <string name="button_thanks">Cảm ơn</string>
     <string name="button_idontknow">Tôi không biết…</string>
@@ -320,6 +340,8 @@
     <string name="status_main_story_times">Số lần hoàn thành Cốt truyện chính: &font_asterisk_main_story;%1$d&font_end;</string>
     <string name="status_void_master_times">Số lần tiêu diệt Bậc Thầy Hư Vô: &font_asterisk_void_master;%1$d&font_end;</string>
     <string name="status_deaths">Số lần chết: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">Nguyên nhân tử vong:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">Không rõ</string>
     <string name="status_ascended_times">Số lần Thăng Thiên: &asterisk_ascend_color;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">Số lần gặp Đấng Sáng Tạo: &font_asterisk_creator;%1$d&font_end;</string>
     <string name="status_general">&font_cyan;Tổng quan&font_end;</string>
@@ -2512,7 +2534,7 @@
     <string name="achievement_name_bomberman">Kẻ đặt bom</string>
     <string name="achievement_name_dont_touch_this">Đừng chạm vào</string>
     <string name="achievement_name_my_treasure">Báu vật của ta</string>
-    <string name="achievement_name_mimic">Mimic</string>
+    <string name="achievement_name_mimic">Kẻ giả dạng</string>
     <string name="achievement_name_curiousity_killed_the_cat">Tò mò hại thân</string>
     <string name="achievement_name_dissimulate">Che giấu</string>
     <string name="achievement_name_mainstory_no_permadeath">Khởi đầu của Gà con</string>
@@ -3288,6 +3310,7 @@
 
     <string name="dungeon_exit">Lối ra</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">Thông tin</string>
     <string name="dungeon_exit_dungeon">Bạn thoát khỏi %1$s.</string>
     <string name="dungeon_accessibility">Bạn đang ở &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;trong %3$s, Tầng &font_cyan;%4$d&font_end;.&br;&br;Bạn có thể di chuyển theo các hướng sau: %5$s.</string>
     <string name="dungeon_can_go_up">Bạn có thể đi &font_cyan;lên &font_end;từ đây.</string>
@@ -3306,8 +3329,33 @@
     <string name="dungeon_south_content">Phía &font_cyan;Nam&font_end;: %1$s</string>
     <string name="dungeon_east_content">Phía &font_cyan;Đông&font_end;: %1$s</string>
     <string name="dungeon_west_content">Phía &font_cyan;Tây&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;Chỉ đường&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: đi &font_cyan;%2$s&font_end;, cách %3$s.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="other">%1$d bước</item>
+    </plurals>
+    <string name="dungeon_nearest_item">Vật phẩm gần nhất</string>
+    <string name="dungeon_nearest_monster">Quái vật gần nhất</string>
+    <string name="dungeon_stairs_down">Cầu thang xuống</string>
+    <string name="dungeon_stairs_up">Cầu thang lên</string>
+    <string name="dungeon_way_out">Lối ra</string>
+    <string name="dungeon_known_title">&font_cyan;Đã khám phá ở tầng này&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">Chưa khám phá thêm gì ở tầng này.</string>
+    <string name="dungeon_offset_north">%1$d về phía bắc</string>
+    <string name="dungeon_offset_south">%1$d về phía nam</string>
+    <string name="dungeon_offset_east">%1$d về phía đông</string>
+    <string name="dungeon_offset_west">%1$d về phía tây</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="other">rồi thêm %1$d bước</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (chưa biết đường đi)</string>
+    <string name="dungeon_announce_floor">Tầng %1$d.</string>
+    <string name="dungeon_announce_open">Mở: %1$s.</string>
+    <string name="dungeon_announce_discovered">Đã khám phá: %1$s.</string>
     <string name="dungeon_boss">Trùm &font_dungeon_boss;&font_end;</string>
     <string name="settings_show_combat_shortcuts">Bật Lối tắt Chiến đấu</string>
+    <string name="settings_combat_animations">Bật Hiệu ứng Chiến đấu</string>
 
     <string name="dungeon_enter_portal">Vào Cổng dịch chuyển</string>
     <string name="dungeon_entered_portal">Bạn đã vào cổng dịch chuyển và xuất hiện ở lối vào hầm ngục!</string>
@@ -3324,6 +3372,7 @@
     <string name="food_cooked_fish">Cá &font_blue;&font_end; &font_white;Nấu chín&font_end;</string>
     <string name="share_dialog_title">Chia sẻ</string>
     <string name="share_dialog_message">Chia sẻ trạng thái anh hùng của bạn dưới dạng hình ảnh hoặc văn bản!</string>
+    <string name="share_status_error">Lỗi khi chia sẻ trạng thái, vui lòng liên hệ nhà phát triển!</string>
     <string name="button_share_image">Dạng Ảnh</string>
     <string name="button_share_text">Dạng Chữ</string>
 
@@ -3415,6 +3464,9 @@
     <string name="title_the_ascended_male">%1$s, &asterisk_ascend_color;Đấng Thăng Thiên&font_end;</string>
     <string name="title_the_ascended_female">%1$s, &asterisk_ascend_color;Nữ Thần Thăng Thiên&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, &asterisk_ascend_color;Đấng Thăng Thiên&font_end;</string>
+    <string name="title_the_eternal_male">%1$s, kẻ &font_infinity;Vĩnh Hằng&font_end;</string>
+    <string name="title_the_eternal_female">%1$s, kẻ &font_infinity;Vĩnh Hằng&font_end;</string>
+    <string name="title_the_eternal_no_gender">%1$s, kẻ &font_infinity;Vĩnh Hằng&font_end;</string>
 
     <string name="material_type_ascension_flame">Ngọn lửa &font_red;&font_end;&asterisk_ascend_color;Thăng Thiên&font_end;</string>
 
@@ -3805,6 +3857,7 @@
     <string name="settings_show_progress_bars">Hiển thị Thanh Tiến trình</string>
 
     <string name="wise_have_in_void_island">Tuyệt vời, ngươi đã ở đây! Ngươi nên cẩn thận… Sinh vật ở đây nguy hiểm hơn… Và có một thực thể hùng mạnh đang chờ đợi ngươi…</string>
+    <string name="void_master_after_killing_text_void_touched">Ngươi…&br;&br;Ta đã nói những lời này với ngươi trước đây… Trong một thế giới nay đã hóa tro tàn, thế giới đã chìm trước khi thế giới này ra đời.&br;&br;&font_infinity;%1$s&font_end;. Ngươi đã chôn ta xuống đất &font_cyan;%2$d &font_end;lần ở đó, và &font_cyan;%2$d &font_end;lần ta thức dậy dưới một bầu trời chưa từng nghe tên ngươi…&br;&br;Vậy mà ngươi vẫn băng qua. Hầu như chẳng có gì băng qua được.&br;&br;Cứ giết ta bao nhiêu lần tùy ngươi ở đây. Ta đã chờ đợi…</string>
 
     <string name="void_master_after_killing_text_3_new">Chà chà… Ngươi đang mặc một bộ đồ &font_void;Hư không&font_end;
         hoàn chỉnh… Đây, cầm lấy thứ này… Ngươi sẽ biết phải làm gì với nó… Hẹn sớm gặp lại…</string>
@@ -3876,7 +3929,7 @@
     <string name="gold_to_base_stats_speed">Tăng &font_speed;Tốc độ &font_end; [&font_speed;%2$d&font_end;] &br;(&font_gold;%1$,d &font_end;&font_gold;vàng&font_end;)</string>
     <string name="gold_to_base_stats_intelligence">Tăng &font_mana;Trí tuệ &font_end; [&font_mana;%2$d&font_end;] &br;(&font_gold;%1$,d &font_end;&font_gold;vàng&font_end;)</string>
 
-    <string name="grave_scott">I love you, Mom. I always will. You are eternal.&br;Charlene Samuel 1939–2015 &br;#Foreverlove&br;</string>
+    <string name="grave_scott">Mẹ ơi, con yêu mẹ. Con sẽ luôn yêu mẹ. Mẹ là vĩnh cửu.&br;Charlene Samuel 1939–2015 &br;#Foreverlove&br;</string>
     <string name="grave_bearer">26.2.1946 – 5.9.2020&br;17.3.1942 – 3.3.2012&br;</string>
 
     <string name="grave_other">Đây là một ngôi mộ cổ…</string>
@@ -4013,6 +4066,35 @@
     <string name="text_import_unsupported_version_message">Bản lưu này được xuất từ phiên bản game mới hơn. Vui lòng cập nhật Random Adventure Roguelike II và thử lại.</string>
     <string name="text_import_failed_title">Không thể nhập</string>
     <string name="text_import_failed_message">Không thể nhập bản lưu. Các ô của bạn không bị thay đổi.</string>
+    <string name="text_new_game_name_needed">Vui lòng đặt tên cho anh hùng của bạn trước.</string>
+    <string name="text_journey_log_copied">Đã sao chép nhật ký hành trình!</string>
+    <string name="text_save_progress_preparing">Đang chuẩn bị…</string>
+    <string name="text_save_progress_packing_islands">Đang đóng gói các đảo…</string>
+    <string name="text_save_progress_writing_islands">Đang ghi các đảo…</string>
+    <string name="text_save_progress_finishing">Đang hoàn tất…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">Đã mở khóa</string>
+    <string name="a11y_achievement_locked">Chưa mở khóa</string>
+    <string name="a11y_achievement_hidden">Thành tựu ẩn</string>
+    <string name="a11y_achievement_row">%1$s. %2$s. %3$s</string>
+    <string name="a11y_unknown">Không rõ</string>
+    <string name="a11y_amount_out_of">%1$d trên %2$d</string>
+    <string name="a11y_title_with_amount">%1$s, %2$s</string>
+    <string name="a11y_increase_attack">Tăng Tấn công</string>
+    <string name="a11y_increase_defense">Tăng Phòng thủ</string>
+    <string name="a11y_increase_speed">Tăng Tốc độ</string>
+    <string name="a11y_increase_intelligence">Tăng Trí tuệ</string>
+    <string name="a11y_world_mark_island">Đánh dấu %1$s</string>
+    <string name="a11y_shop_sell_all">Bán tất cả</string>
+    <string name="a11y_cemetery_remove_action">Xóa khỏi nghĩa trang</string>
+    <string name="a11y_cemetery_info_for">Xem chi tiết của %1$s</string>
+    <string name="a11y_cemetery_row">%1$d. %2$s</string>
+    <string name="a11y_cemetery_level">Cấp %1$d</string>
+    <string name="a11y_cemetery_asterisk_level">Đạt cấp %1$d</string>
+    <string name="a11y_cemetery_asterisk_main_story">Đã hoàn thành cốt truyện chính</string>
+    <string name="a11y_cemetery_asterisk_void_master">Đã đánh bại Bậc Thầy Hư Vô</string>
+    <string name="a11y_cemetery_asterisk_creator">Đã gặp Đấng Sáng Tạo</string>
+    <string name="a11y_cemetery_asterisk_ascended">Đã Thăng Thiên</string>
 
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->

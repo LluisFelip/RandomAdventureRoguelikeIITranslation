@@ -22,11 +22,13 @@
     <string name="content_description_tile_content_image">Karo İçeriği Resmi</string>
     <string name="content_description_recipe_image">Tarif resmi</string>
     <string name="content_description_monster_icon">Canavar İkonu</string>
+    <string name="content_description_monster_captured">Canavar yakalandı</string>
     <string name="content_description_decrease_minimap_size">Mini harita boyutunu azalt</string>
     <string name="content_description_increase_minimap_size">Mini harita boyutunu artır</string>
     <string name="button_shortcut_content_description">Savaş kısayoluna ekle</string>
     <string name="content_description_ranged_weapon_image">Menzilli Silah</string>
     <string name="content_description_dungeon_current_position_info">Mevcut zindan konumu düğmesi</string>
+    <string name="content_description_dungeon_minimap">Zindan mini haritası. Yönler için Bilgi düğmesini kullan.</string>
 
 
     <string name="menu_new_game">Yeni Oyun</string>
@@ -78,6 +80,8 @@
     <string name="about_title">&line_break;RAR II Hakkında</string>
     <string name="about_text">Bu oyun tek kişilik bir geliştirici takımı tarafından sevgi ve sabırla oluşturulmuştur :)&br;&br;Görüşlerini duymak isterim! Lütfen benimle iletişime geçmekten çekinme ve fikir ve önerilerini paylaş.&br;&br;Umarım macerandan zevk alırsın!</string>
     <string name="about_discord">Discord\'da RAR II</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Archison Web Sitesi</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Hoşgeldin, kahraman! Adın ne?</string>
     <string name="new_game_hero_name">Kahraman</string>
@@ -169,7 +173,7 @@
     <string name="button_quaff">İç</string>
     <string name="button_shake">Salla</string>
     <string name="button_equip">Kuşan</string>
-    <string name="button_cast">Cast</string>
+    <string name="button_cast">Büyü Yap</string>
     <string name="button_remove">Sil</string>
     <string name="button_info">b</string>
     <string name="button_minus">-</string>
@@ -178,6 +182,8 @@
     <string name="button_sort_by_level">Sırala (seviye)</string>
     <string name="button_sort_by_type">Sırala (tip)</string>
     <string name="button_sort_by_az">Sırala (A-Z)</string>
+    <string name="button_sort_by_mark">Sırala (İşaret)</string>
+    <string name="button_sort_by_notes">Sırala (Bilgi)</string>
     <string name="button_mine">Kaz</string>
     <string name="button_chop_tree">Ağaç Kes</string>
     <string name="button_fish">Balık Tut</string>
@@ -206,6 +212,23 @@
     <string name="button_deposit_bank">&font_gold;Yatır&font_end;</string>
     <string name="button_exit">Çık</string>
     <string name="button_cancel">İptal Et</string>
+    <string name="void_seal_menu">Sonsuzluk Parçası</string>
+    <string name="void_seal_eternal">Ebedi</string>
+    <string name="void_seal_title">&font_void;Sonsuzluk &font_end;&font_infinity;Parçası&font_end;</string>
+    <string name="void_seal_message">Sona ermiş bir dünyadan bir şey geçip geldi.&br;&br;Bu dünyadan önceki bir dünyada bir &font_void;Sonsuzluk &font_end;&font_infinity;Parçası&font_end; senindiyse… orada taşıdığın adı söyle, bir de sana verdiği &font_void;Parçayı&font_end;…</string>
+    <string name="void_seal_message_again">Zaten %1$d tane taşıyorsun…&br;&br;Bu dünyadan önceki dünyada başka bir &font_void;Parça&font_end; senindiyse, o adı ve mührünü söyle.&br;&br;Bir kez söylenmiş mühür tükenir.</string>
+    <string name="void_seal_hint_hero_name">Kahraman adı</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">Söyle</string>
+    <string name="void_seal_accepted_title">&font_void;Hiçlik &font_end;&font_white;Hatırlıyor&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Bu adı biliyor…&br;&br;Onu &font_cyan;%2$d &font_end;kez toprağa gömdüğünü hatırlıyor ve hiçbirini unutmadı…&br;&br;Eskiden ne olduysan kaybolmayacak: artık &font_infinity;Ebedi&font_end;sin.</string>
+    <string name="void_seal_accepted_message_again">&font_infinity;%1$s&font_end; de…&br;&br;Adlarından bir tane daha ve bana verdiği &font_cyan;%2$d &font_end;ölüm. Demek ki şimdi senden &font_cyan;%3$d &font_end;tane hatırlamam gerekiyor.&br;&br;Bundan hoşlanmıyorum…</string>
+    <string name="void_seal_rejected_spent">Bu zaten söylenmiş… Tükendi.&br;&br;Bana duymadığım bir ad getir.</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;Taşıdığın şey yine senin. Bu kişi artık &font_infinity;Ebedi&font_end; olarak yürüyor.</string>
+    <string name="void_seal_rejected_title">&font_void;Sessizlik&font_end;</string>
+    <string name="void_seal_rejected_sigil">Bu mühür burada hiçbir şey ifade etmiyor. Kontrol et ve tekrar söyle.</string>
+    <string name="void_seal_rejected_name">Mühür gerçek… ama bu, onun için kazındığı ad değil.</string>
+    <string name="void_seal_rejected_version">Bu mühür, bundan daha yeni bir dünya tarafından kazınmış. Henüz okunamıyor.</string>
     <string name="button_free">Özgür Bırak</string>
     <string name="button_thanks">Teşekkürler</string>
     <string name="button_idontknow">Bilmiyorum…</string>
@@ -276,6 +299,8 @@
     <string name="status_main_story_times">Ana Hikayenin Tamamlanma Sayısı: &font_asterisk_main_story;%1$d&font_end;</string>
     <string name="status_void_master_times">Hiçlik Ustası Öldürme Sayısı: &font_asterisk_void_master;%1$d&font_end;</string>
     <string name="status_deaths">Ölümler: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">Ölüm Nedeni:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">Bilinmiyor</string>
     <string name="status_ascended_times">Yükselme Sayın: &asterisk_ascend_color;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">Yaratıcıyla Tanıştığın Sayı: &font_asterisk_creator;%1$d&font_end;</string>
     <string name="status_general">&font_cyan;Genel&font_end;</string>
@@ -454,12 +479,12 @@
     <string name="item_info_equipment_intelligence">Zeka: &font_mana;%1$d&font_end;</string>
     <string name="item_info_iron_bucket_empty">Suyla veya başka bir sıvıyla doldur…</string>
     <string name="item_info_iron_bucket_water">Bir &font_attack;Kamp Ateşini &font_end; söndürmek için fırlatabilirsin ya da savaştayken bir &font_red;canavara &font_end;fırlat!</string>
-    <string name="item_info_purifying_seed">Plant this and water it with a &font_water;Water&font_end; &font_iron;Bucket &font_end;to make it grow into a &font_purifying;Purifying&font_end; &font_wood;Tree&font_end;.&br;&br;A &font_purifying;Purifying&font_end; &font_wood;Tree &font_end;prevents monsters from &italic;respawning &italic_end;on the island.</string>
+    <string name="item_info_purifying_seed">Bunu ek ve bir &font_water;Su &font_end;&font_iron;Kovası &font_end;ile sula; büyüyerek bir &font_purifying;Arındırıcı &font_end;&font_wood;Ağaç &font_end;olsun.&br;&br;&font_purifying;Arındırıcı &font_end;&font_wood;Ağaç&font_end;, canavarların adada &italic;yeniden doğmasını &italic_end;engeller.</string>
     <string name="item_info_iron_bucket_lava">Savaş esnasında bunu bir &font_red;canavara &font_end;fırlat!</string>
     <string name="item_info_iron_bucket_mana">Bütün &font_mana;mananı&font_end; yenilemek için iç.</string>
     <string name="item_info_a_letter_for_the_king">Üzerinde bir &font_gold;Kraliyet Mührü &font_end;var, bunu &font_gold;Krala&font_end;
         getirmelisin.</string>
-    <string name="item_royal">&font_gold;Royal&font_end;</string>
+    <string name="item_royal">&font_gold;Kraliyet&font_end;</string>
 
     <string name="materialsource_exhausted">%1$s tükendi…</string>
     <string name="materialsource_rock">Kaya</string>
@@ -541,7 +566,7 @@
     <string name="tile_type_tyrant_quarters">Tyrant Bölgesi</string>
     <string name="tile_type_oasis">Vaha</string>
     <string name="tile_type_pyramid">Piramit</string>
-    <string name="tile_type_frozen_cave">Frozen Cave</string>
+    <string name="tile_type_frozen_cave">Donmuş Mağara</string>
     <string name="tile_type_city">Şehir</string>
     <string name="tile_type_town">Kasaba</string>
     <string name="tile_type_village">Köy</string>
@@ -555,10 +580,10 @@
     <string name="islandtype_high_mountains">Yüksek Dağlar</string>
     <string name="islandtype_undead">Yaşayan Ölü</string>
     <string name="islandtype_plant">Bitki</string>
-    <string name="islandtype_fey">Fey</string>
+    <string name="islandtype_fey">Peri</string>
     <string name="islandtype_beast">Canavar</string>
-    <string name="islandtype_aberration">Aberration</string>
-    <string name="islandtype_ooze">Ooze</string>
+    <string name="islandtype_aberration">Sapkın</string>
+    <string name="islandtype_ooze">Balçık</string>
     <string name="islandtype_swarm">Böcek Sürüsü</string>
     <string name="islandtype_elemental">Elemental</string>
     <string name="islandtype_construct">Robotsu</string>
@@ -808,7 +833,7 @@
     <string name="villager_text_hello_18" tools:ignore="UnusedResources">Nasılsın, kahraman?</string>
     <string name="villager_text_hello_19" tools:ignore="UnusedResources">Mmm…</string>
     <string name="villager_text_hello_20" tools:ignore="UnusedResources">Pse…</string>
-    <string name="villager_text_hello_21" tools:ignore="UnusedResources">Wow!</string>
+    <string name="villager_text_hello_21" tools:ignore="UnusedResources">Vay!</string>
     <string name="villager_text_hello_22" tools:ignore="UnusedResources">Oh!</string>
     <string name="villager_text_hello_23" tools:ignore="UnusedResources">Eh!</string>
     <string name="villager_text_hello_24" tools:ignore="UnusedResources">Hey!</string>
@@ -1358,12 +1383,12 @@
     <string name="weapon_skill_sword_absorbing_cut_name">&font_skill_attack;Emici Kesim&font_end;</string>
     <string name="weapon_skill_sword_absorbing_cut_desc">Düşmandan sağlık emersin.</string>
     <string name="weapon_skill_sword_absorbing_cut_attack">Düşmandan sağlık emdin!</string>
-    <string name="weapon_skill_sword_fast_slash_name">&font_skill_attack;Fast Slash&font_end;</string>
+    <string name="weapon_skill_sword_fast_slash_name">&font_skill_attack;Hızlı Kesik&font_end;</string>
     <string name="weapon_skill_sword_fast_slash_desc">Düşman saldıramadan sen saldırırsın. Her zaman ilk saldırır.</string>
     <string name="weapon_skill_sword_fast_slash_attack">Düşmanı hızlıca kestin!</string>
     <string name="weapon_skill_sword_counter_strike_name">&font_skill_attack;Karşı Saldırı&font_end;</string>
     <string name="weapon_skill_sword_counter_strike_desc">Daha çok hasar vermek için düşmanın saldırmasını bekler.</string>
-    <string name="weapon_skill_sword_counter_strike_attack">You strike the enemy!</string>
+    <string name="weapon_skill_sword_counter_strike_attack">Düşmana vuruyorsun!</string>
     <string name="weapon_skill_sword_sharp_cut_name">&font_skill_attack;Keskin Kesim&font_end;</string>
     <string name="weapon_skill_sword_sharp_cut_desc">Çok keskin bir kesik açmak için saldırır.</string>
     <string name="weapon_skill_sword_sharp_cut_attack">Düşmanı kestin!</string>
@@ -1377,38 +1402,38 @@
     <string name="weapon_skill_dagger_bite_desc">Bir engerek gibi bıçakla ısırır.</string>
     <string name="weapon_skill_dagger_bite_attack">Bıçakla düşmanı ısırdın!</string>
     <string name="weapon_skill_dagger_double_strike_name">&font_skill_attack;Çifte Saldırı&font_end;</string>
-    <string name="weapon_skill_dagger_double_strike_desc">Strikes the enemy two times.</string>
-    <string name="weapon_skill_dagger_double_strike_attack">You strike the enemy two times!</string>
-    <string name="weapon_skill_dagger_backstab_name">&font_skill_attack;Backstab&font_end;</string>
-    <string name="weapon_skill_dagger_backstab_desc">Moves fast to the back of the enemy and backstabs it.</string>
-    <string name="weapon_skill_dagger_backstab_attack">You backstab the enemy!</string>
-    <string name="weapon_skill_dagger_wolf_fang_name">&font_skill_attack;Wolf Fang&font_end;</string>
-    <string name="weapon_skill_dagger_wolf_fang_desc">Strikes the enemy with a dagger like a wolf fang.</string>
-    <string name="weapon_skill_dagger_wolf_fang_attack">You strike the enemy with the dagger like a wolf fang!</string>
-    <string name="weapon_skill_dagger_precision_cut_name">&font_skill_attack;Precision Cut&font_end;</string>
-    <string name="weapon_skill_dagger_precision_cut_desc">Cuts the enemy with precision.</string>
-    <string name="weapon_skill_dagger_precision_cut_attack">You cut the enemy with precision!</string>
-    <string name="weapon_skill_dagger_fast_slice_name">&font_skill_attack;Fast Slice&font_end;</string>
-    <string name="weapon_skill_dagger_fast_slice_desc">Slices the enemy. Always attacks first.</string>
-    <string name="weapon_skill_dagger_fast_slice_attack">You slice the enemy!</string>
-    <string name="weapon_skill_dagger_mana_release_name">&font_skill_attack;Mana Release&font_end;</string>
-    <string name="weapon_skill_dagger_mana_release_desc">Channels mana to the dagger and strikes the enemy.</string>
-    <string name="weapon_skill_dagger_mana_release_attack">You channel mana to the dagger and strike the enemy!</string>
-    <string name="weapon_skill_dagger_assassination_name">&font_skill_attack;Assassination&font_end;</string>
-    <string name="weapon_skill_dagger_assassination_desc">Cuts the enemy in multiple directions.</string>
-    <string name="weapon_skill_dagger_assassination_attack">You cut the enemy in multiple directions!</string>
-    <string name="weapon_skill_dagger_lightning_double_strike_name">&font_skill_attack;Lightning Double Strike&font_end;</string>
-    <string name="weapon_skill_dagger_lightning_double_strike_desc">Strongly strikes the enemy two times.</string>
-    <string name="weapon_skill_dagger_lightning_double_strike_attack">You strongly strike the enemy two times!</string>
+    <string name="weapon_skill_dagger_double_strike_desc">Düşmana iki kez vurur.</string>
+    <string name="weapon_skill_dagger_double_strike_attack">Düşmana iki kez vuruyorsun!</string>
+    <string name="weapon_skill_dagger_backstab_name">&font_skill_attack;Sırtından Bıçaklama&font_end;</string>
+    <string name="weapon_skill_dagger_backstab_desc">Hızla düşmanın arkasına geçer ve onu sırtından bıçaklar.</string>
+    <string name="weapon_skill_dagger_backstab_attack">Düşmanı sırtından bıçaklıyorsun!</string>
+    <string name="weapon_skill_dagger_wolf_fang_name">&font_skill_attack;Kurt Dişi&font_end;</string>
+    <string name="weapon_skill_dagger_wolf_fang_desc">Düşmana hançerle bir kurt dişi gibi vurur.</string>
+    <string name="weapon_skill_dagger_wolf_fang_attack">Düşmana hançerle bir kurt dişi gibi vuruyorsun!</string>
+    <string name="weapon_skill_dagger_precision_cut_name">&font_skill_attack;Hassas Kesik&font_end;</string>
+    <string name="weapon_skill_dagger_precision_cut_desc">Düşmanı hassasiyetle keser.</string>
+    <string name="weapon_skill_dagger_precision_cut_attack">Düşmanı hassasiyetle kesiyorsun!</string>
+    <string name="weapon_skill_dagger_fast_slice_name">&font_skill_attack;Hızlı Dilim&font_end;</string>
+    <string name="weapon_skill_dagger_fast_slice_desc">Düşmanı dilimler. Her zaman ilk saldırır.</string>
+    <string name="weapon_skill_dagger_fast_slice_attack">Düşmanı dilimliyorsun!</string>
+    <string name="weapon_skill_dagger_mana_release_name">&font_skill_attack;Mana Salınımı&font_end;</string>
+    <string name="weapon_skill_dagger_mana_release_desc">Hançere mana aktarır ve düşmana vurur.</string>
+    <string name="weapon_skill_dagger_mana_release_attack">Hançere mana aktarıp düşmana vuruyorsun!</string>
+    <string name="weapon_skill_dagger_assassination_name">&font_skill_attack;Suikast&font_end;</string>
+    <string name="weapon_skill_dagger_assassination_desc">Düşmanı birçok yönden keser.</string>
+    <string name="weapon_skill_dagger_assassination_attack">Düşmanı birçok yönden kesiyorsun!</string>
+    <string name="weapon_skill_dagger_lightning_double_strike_name">&font_skill_attack;Yıldırım Çift Vuruş&font_end;</string>
+    <string name="weapon_skill_dagger_lightning_double_strike_desc">Düşmana iki kez şiddetle vurur.</string>
+    <string name="weapon_skill_dagger_lightning_double_strike_attack">Düşmana iki kez şiddetle vuruyorsun!</string>
     <string name="weapon_skill_dagger_ultimate_cut_name">&font_skill_attack;Devasa Kesik&font_end;</string>
     <string name="weapon_skill_dagger_ultimate_cut_desc">Kuvvetlice düşmanı keser.</string>
     <string name="weapon_skill_dagger_ultimate_cut_attack">Kuvvetlice düşmanı kestin!</string>
     <string name="weapon_skill_spear_thrust_name">&font_skill_attack;İtiş&font_end;</string>
     <string name="weapon_skill_spear_thrust_desc">Düşmanı iter.</string>
     <string name="weapon_skill_spear_thrust_attack">Düşmanı ittin!</string>
-    <string name="weapon_skill_spear_leg_sweep_name">&font_skill_attack;Leg Sweep&font_end;</string>
-    <string name="weapon_skill_spear_leg_sweep_desc">Sweeps the enemy.</string>
-    <string name="weapon_skill_spear_leg_sweep_attack">You sweep the enemy!</string>
+    <string name="weapon_skill_spear_leg_sweep_name">&font_skill_attack;Bacak Süpürme&font_end;</string>
+    <string name="weapon_skill_spear_leg_sweep_desc">Düşmanı süpürür.</string>
+    <string name="weapon_skill_spear_leg_sweep_attack">Düşmanı süpürüyorsun!</string>
     <string name="weapon_skill_spear_double_thrust_name">&font_skill_attack;Çifte İtiş&font_end;</string>
     <string name="weapon_skill_spear_double_thrust_desc">Düşmanı iki kez iter.</string>
     <string name="weapon_skill_spear_double_thrust_attack">Düşmanı iki kez ittin!</string>
@@ -1418,12 +1443,12 @@
     <string name="weapon_skill_spear_impulsive_thrust_name">&font_skill_attack;Dürtüsel İtiş&font_end;</string>
     <string name="weapon_skill_spear_impulsive_thrust_desc">Düşmanı dürtüyle iter.</string>
     <string name="weapon_skill_spear_impulsive_thrust_attack">Düşmanı dürtüyle ittin!</string>
-    <string name="weapon_skill_spear_fast_sweep_name">&font_skill_attack;Fast Sweep&font_end;</string>
-    <string name="weapon_skill_spear_fast_sweep_desc">Fastly sweeps the enemy. Always attacks first.</string>
-    <string name="weapon_skill_spear_fast_sweep_attack">You fast sweep the enemy very fast!</string>
-    <string name="weapon_skill_spear_slow_swipe_name">&font_skill_attack;Slow Swipe&font_end;</string>
-    <string name="weapon_skill_spear_slow_swipe_desc">Slowly swipes the enemy. Always attacks second.</string>
-    <string name="weapon_skill_spear_slow_swipe_attack">You slowly swipe the enemy!</string>
+    <string name="weapon_skill_spear_fast_sweep_name">&font_skill_attack;Hızlı Süpürme&font_end;</string>
+    <string name="weapon_skill_spear_fast_sweep_desc">Düşmanı hızla süpürür. Her zaman ilk saldırır.</string>
+    <string name="weapon_skill_spear_fast_sweep_attack">Düşmanı çok hızlı süpürüyorsun!</string>
+    <string name="weapon_skill_spear_slow_swipe_name">&font_skill_attack;Yavaş Savuruş&font_end;</string>
+    <string name="weapon_skill_spear_slow_swipe_desc">Düşmana yavaşça savurur. Her zaman ikinci saldırır.</string>
+    <string name="weapon_skill_spear_slow_swipe_attack">Düşmana yavaşça savuruyorsun!</string>
     <string name="weapon_skill_spear_sonic_thrust_name">&font_skill_attack;Sonik İtiş&font_end;</string>
     <string name="weapon_skill_spear_sonic_thrust_desc">Düşmanı sonik hızıyla iter. Her zaman ilk saldırır.</string>
     <string name="weapon_skill_spear_sonic_thrust_attack">Düşmanı sonik hızıyla ittin!</string>
@@ -1436,9 +1461,9 @@
     <string name="weapon_skill_axe_smash_name">&font_skill_attack;Eziş&font_end;</string>
     <string name="weapon_skill_axe_smash_desc">Düşmanı ezer.</string>
     <string name="weapon_skill_axe_smash_attack">Düşmanı ezdin!</string>
-    <string name="weapon_skill_axe_horizontal_swipe_name">&font_skill_attack;Horizontal Swipe&font_end;</string>
-    <string name="weapon_skill_axe_horizontal_swipe_desc">Swipes the enemy horizontally.</string>
-    <string name="weapon_skill_axe_horizontal_swipe_attack">You swipe the enemy horizontally!</string>
+    <string name="weapon_skill_axe_horizontal_swipe_name">&font_skill_attack;Yatay Savuruş&font_end;</string>
+    <string name="weapon_skill_axe_horizontal_swipe_desc">Düşmana yatay olarak savurur.</string>
+    <string name="weapon_skill_axe_horizontal_swipe_attack">Düşmana yatay olarak savuruyorsun!</string>
     <string name="weapon_skill_axe_fast_slash_name">&font_skill_attack;Hızlı Kesik&font_end;</string>
     <string name="weapon_skill_axe_fast_slash_desc">Düşmanı keser. Her zaman ilk saldırır.</string>
     <string name="weapon_skill_axe_fast_slash_attack">Düşmanı kestin!</string>
@@ -1448,18 +1473,18 @@
     <string name="weapon_skill_axe_berserk_name">&font_skill_attack;Çılgın&font_end;</string>
     <string name="weapon_skill_axe_berserk_desc">Düşmana çılgına dönmüşçesine vurursun.</string>
     <string name="weapon_skill_axe_berserk_attack">Düşmana çılgınca vurdun!</string>
-    <string name="weapon_skill_axe_axe_stomp_name">&font_skill_attack;Fast Sweep&font_end;</string>
-    <string name="weapon_skill_axe_axe_stomp_desc">Sweeps the enemy. Always attacks first.</string>
-    <string name="weapon_skill_axe_axe_stomp_attack">You fast sweep the enemy very fast!</string>
+    <string name="weapon_skill_axe_axe_stomp_name">&font_skill_attack;Hızlı Süpürme&font_end;</string>
+    <string name="weapon_skill_axe_axe_stomp_desc">Düşmanı süpürür. Her zaman ilk saldırır.</string>
+    <string name="weapon_skill_axe_axe_stomp_attack">Düşmanı çok hızlı süpürüyorsun!</string>
     <string name="weapon_skill_axe_life_hit_name">&font_skill_attack;Can Vuruşu&font_end;</string>
     <string name="weapon_skill_axe_life_hit_desc">Düşmana vurur. Düşmandan sağlık emer!</string>
     <string name="weapon_skill_axe_life_hit_attack">Düşmandan sağlık emdin!</string>
     <string name="weapon_skill_axe_counter_smash_name">&font_skill_attack;Karşı Eziş&font_end;</string>
     <string name="weapon_skill_axe_counter_smash_desc">Düşmanı ezer. her zaman ikinci saldırır.</string>
     <string name="weapon_skill_axe_counter_smash_attack">Düşmanı ezdin!</string>
-    <string name="weapon_skill_axe_magical_sweep_name">&font_skill_attack;Magical Sweep&font_end;</string>
-    <string name="weapon_skill_axe_magical_sweep_desc">Channels the axe with mana and sweeps the enemy.</string>
-    <string name="weapon_skill_axe_magical_sweep_attack">You channel the axe with mana and sweep the enemy!</string>
+    <string name="weapon_skill_axe_magical_sweep_name">&font_skill_attack;Büyülü Süpürme&font_end;</string>
+    <string name="weapon_skill_axe_magical_sweep_desc">Baltaya mana aktarır ve düşmanı süpürür.</string>
+    <string name="weapon_skill_axe_magical_sweep_attack">Baltaya mana aktarıp düşmanı süpürüyorsun!</string>
     <string name="weapon_skill_axe_ultimate_smash_name">&font_skill_attack;Nihai Eziş&font_end;</string>
     <string name="weapon_skill_axe_ultimate_smash_desc">Güçlüce düşmanı ezer.</string>
     <string name="weapon_skill_axe_ultimate_smash_attack">Düşmanı güçlüce ezdin!</string>
@@ -1607,7 +1632,7 @@
     <string name="tile_content_type_gate_to_heaven">Cennete Kapı</string>
     <string name="tile_content_type_chest">Sandık</string>
     <string name="tile_content_type_professional">Profesyonel</string>
-    <string name="tile_content_type_pet_collar">&font_pet;Pet&font_end; &font_cyan;Collar&font_end;</string>
+    <string name="tile_content_type_pet_collar">&font_pet;Evcil Hayvan &font_end;&font_cyan;Tasması&font_end;</string>
     <string name="tile_content_type_merchant_master">Tüccar Ustası</string>
     <string name="tile_content_type_magic_stone">&font_mana;Büyülü&font_end; &font_bronze;Taş&font_end;</string>
     <string name="tile_content_type_bomb">Bomba</string>
@@ -1762,7 +1787,7 @@
     <string name="blacksmith_message">Merhaba! Herhangi bir "&font_green;\*&font_end;" ekipmanı geliştirmeye ihtiyacın var mı?&br;&br;Ya da ekipman parçala?&br;&br;Eğer ihtiyacın varsa cevherlerinden külçeler de yapabilirim.&br;&br;Sadece ne istediğini söyle ve elimden gelenin en iyisini yapayım! Elimden her iş gelir!&br;&br;Unutma, Kuşanılan veya wielded eşyalarda çalışamam.</string>
     <string name="blacksmith_no_equipment_message">Üzgünüm, ama geliştirebileceğim herhangi bir ekipmanın yok…</string>
     <string name="blacksmith_no_equipment_message_scrap">Üzgünüm ama parçalayabileceğim herhangi bir ekipmanın yok…</string>
-    <string name="blacksmith_cost" tools:ignore="PluralsCandidate">&font_gold;%1$,d Gold&font_end;</string>
+    <string name="blacksmith_cost" tools:ignore="PluralsCandidate">&font_gold;%1$,d Altın&font_end;</string>
     <string name="blacksmith_improved_equipment_to_level">%1$s geliştirildi!</string>
     <string name="blacksmith_title">&font_iron;Demirci&font_end;</string>
     <string name="blacksmith_scrapped_equipment">%1$s parçalayıp %2$s elde ettin!</string>
@@ -2375,7 +2400,7 @@
     <string name="monster_action_attack">saldır</string>
     <string name="monster_action_tentacle">dokunaç</string>
     <string name="monster_action_tentacles">dokunaçlar</string>
-    <string name="monster_action_tendril">tendril</string>
+    <string name="monster_action_tendril">filiz</string>
     <string name="monster_action_bite">ısır</string>
     <string name="monster_action_claw">pençe</string>
     <string name="monster_action_claws">pençeler</string>
@@ -2385,8 +2410,8 @@
     <string name="monster_action_bone_club">kemik sopa</string>
     <string name="monster_action_talon">pençe</string>
     <string name="monster_action_talons">pençeler</string>
-    <string name="monster_action_ram">ram</string>
-    <string name="monster_action_rams">rams</string>
+    <string name="monster_action_ram">koç</string>
+    <string name="monster_action_rams">koçlar</string>
     <string name="monster_action_fist">yumruk</string>
     <string name="monster_action_rotting_fist">çürüyen yumruk</string>
     <string name="monster_action_sting">sok</string>
@@ -2406,7 +2431,7 @@
     <string name="monster_action_shorsword">kısa kılıç</string>
     <string name="monster_action_longsword">uzun kılıç</string>
     <string name="monster_action_greatsword">büyük kılıç</string>
-    <string name="monster_action_glaive">glaive</string>
+    <string name="monster_action_glaive">pala</string>
     <string name="monster_action_spear">mızrak</string>
     <string name="monster_action_dagger">bıçak</string>
     <string name="monster_action_sling">sapan ile vur</string>
@@ -2419,7 +2444,7 @@
     <string name="monster_action_gore">kan pıhtısı</string>
     <string name="monster_action_beard">sakal</string>
     <string name="monster_action_web">ağ</string>
-    <string name="monster_action_morningstar">morningstar</string>
+    <string name="monster_action_morningstar">gürz</string>
     <string name="monster_action_mace">topuz</string>
     <string name="monster_action_spiked_shield">dikenli kalkan</string>
     <string name="monster_action_shield_bash">kalkan darbesi</string>
@@ -2455,7 +2480,7 @@
     <string name="monster_action_war_pick">savaş kazması</string>
     <string name="monster_action_hurl_flame">fırlatma alevi</string>
     <string name="monster_action_poisoned_dart">zehirli dart</string>
-    <string name="monster_action_quarterstaff">quarterstaff</string>
+    <string name="monster_action_quarterstaff">asa</string>
     <string name="monster_action_smother">boğ</string>
     <string name="monster_action_shock">şok et</string>
     <string name="monster_action_rake">tırmık</string>
@@ -2484,7 +2509,7 @@
     <string name="achievement_name_employee_of_the_month">Ayın elemanı</string>
     <string name="achievement_name_full_equip">Tam Teçhizat</string>
     <string name="achievement_name_traveller">Gezgin</string>
-    <string name="achievement_name_willy_fog">Willy fog</string>
+    <string name="achievement_name_willy_fog">Willy Fog</string>
     <string name="achievement_name_explorer">Kaşif</string>
     <string name="achievement_name_completionist">Tamamlayıcı</string>
     <string name="achievement_name_isnt_it_cute">Şirin değil mi?</string>
@@ -2526,10 +2551,10 @@
     <string name="achievement_name_my_treasure">Benim Hazinem</string>
     <string name="achievement_name_mimic">Taklitçi</string>
     <string name="achievement_name_curiousity_killed_the_cat">Merak kediyi öldürdü</string>
-    <string name="achievement_name_dissimulate">Dissimulate</string>
-    <string name="achievement_name_mainstory_no_permadeath">New Chicken Beginnings</string>
+    <string name="achievement_name_dissimulate">Gizlenme</string>
+    <string name="achievement_name_mainstory_no_permadeath">Yeni Tavuk Başlangıçları</string>
     <string name="achievement_name_mainstory_permadeath">Başardın!</string>
-    <string name="achievement_name_encyclokiller">Encyclokiller</string>
+    <string name="achievement_name_encyclokiller">Encyclo Katil</string>
     <string name="achievement_name_capture_tyrant">Tyrant Ustası</string>
     <string name="achievement_name_capture_devil">Şeytan Ustası</string>
     <string name="achievement_name_capture_corrupted_god">Yozlaşmış Tanrı Ustası</string>
@@ -3271,7 +3296,7 @@
     <string name="combat_shortcut_pet_attack">Evcil Hayvan Saldırısı</string>
     <string name="shortcut_pet_attack">Evcil Hayvan Saldırısı</string>
 
-    <string name="food_trail_mix">&font_nut;Trail Mix&font_end;</string>
+    <string name="food_trail_mix">&font_nut;Kuruyemiş Karışımı&font_end;</string>
 
     <string name="island_discovered">Ada Keşfedildi</string>
 
@@ -3289,7 +3314,7 @@
     <string name="island_arrival_type_desert">Bir ada keşfettin. Kum ve güneş etrafta gördüğün başlıca şeyler.</string>
     <string name="island_arrival_type_tundra">Bir ada keşfettin. Buz ve soğuk sıcaklık, bu yeri keşfetmenin iyi bir fikir olup olmadığını merak ettiriyor.</string>
     <string name="island_arrival_type_taiga">Bir ada keşfettin. Buz ve soğuk sıcaklık, bu yeri keşfetmenin iyi bir fikir olup olmadığını merak ettiriyor.</string>
-    <string name="island_arrival_type_mesa">You discover an island which seems to be a flat-topped hill bounded from all sides by steep escarpments.</string>
+    <string name="island_arrival_type_mesa">Her yanı dik yamaçlarla çevrili, tepesi düz bir tepeye benzeyen bir ada keşfediyorsun.</string>
     <string name="island_arrival_type_beach">Bir takımada gibi görünen şeye varıyorsun. Bu yerin tüm sırlarını keşfetmek istiyorsan çok yüzmek zorunda kalacaksın.</string>
     <string name="island_arrival_type_lake">Bir çeşit göl ve bol bitki örtüsü içeren bir ada keşfettin.</string>
     <string name="island_arrival_type_barrens">Çeşitli biyomlara sahip bir ada keşfettin.</string>
@@ -3341,6 +3366,7 @@
 
     <string name="dungeon_exit">Çık</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">Bilgi</string>
     <string name="dungeon_exit_dungeon">%1$s\'den çıktın.</string>
     <string name="dungeon_accessibility">%3$s\'de &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;,&font_cyan;%4$d&font_end;. kattasın.&br;&br;Şu yönlere gidebilirsin: %5$s.</string>
     <string name="dungeon_can_go_up">Buradan &font_cyan;yukarı &font_end;çıkabilirsin.</string>
@@ -3359,8 +3385,35 @@
     <string name="dungeon_south_content">&font_cyan;Güney&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;Doğu&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;Batı&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;Yönler&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: &font_cyan;%2$s&font_end; yönünde, %3$s uzaklıkta.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="one">%1$d adım</item>
+        <item quantity="other">%1$d adım</item>
+    </plurals>
+    <string name="dungeon_nearest_item">En yakın eşya</string>
+    <string name="dungeon_nearest_monster">En yakın canavar</string>
+    <string name="dungeon_stairs_down">Aşağı merdiven</string>
+    <string name="dungeon_stairs_up">Yukarı merdiven</string>
+    <string name="dungeon_way_out">Çıkış</string>
+    <string name="dungeon_known_title">&font_cyan;Bu katta keşfedilenler&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">Bu katta henüz başka bir şey keşfedilmedi.</string>
+    <string name="dungeon_offset_north">%1$d kuzey</string>
+    <string name="dungeon_offset_south">%1$d güney</string>
+    <string name="dungeon_offset_east">%1$d doğu</string>
+    <string name="dungeon_offset_west">%1$d batı</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="one">sonra %1$d adım daha</item>
+        <item quantity="other">sonra %1$d adım daha</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (bilinen yol henüz yok)</string>
+    <string name="dungeon_announce_floor">Kat %1$d.</string>
+    <string name="dungeon_announce_open">Açık: %1$s.</string>
+    <string name="dungeon_announce_discovered">Keşfedildi: %1$s.</string>
     <string name="dungeon_boss">&font_dungeon_boss;Patron&font_end;</string>
     <string name="settings_show_combat_shortcuts">Savaş Kısayollarını Etkinleştir</string>
+    <string name="settings_combat_animations">Savaş Animasyonlarını Etkinleştir</string>
 
     <string name="dungeon_enter_portal">Portala Gir</string>
     <string name="dungeon_entered_portal">Portala girdin ve zindanın girişinde belirdin!</string>
@@ -3377,6 +3430,7 @@
     <string name="food_cooked_fish">&font_blue;Balık&font_end; &font_white;Pişirdin&font_end;</string>
     <string name="share_dialog_title">Paylaş</string>
     <string name="share_dialog_message">Kahramanının durumunu bir resim ya da yazı olarak paylaş!</string>
+    <string name="share_status_error">Durum paylaşılırken hata oluştu, lütfen geliştiriciyle iletişime geç!</string>
     <string name="button_share_image">Resim Olarak</string>
     <string name="button_share_text">Yazı Olarak</string>
 
@@ -3388,9 +3442,9 @@
     <string name="pyramid_interact">Etkileşimde Bulun</string>
     <string name="pyramid_opened">Piramit &font_beetle_talisman;Böcek Tılsımını &font_end;özümsüyor ve açılıyor!</string>
 
-    <string name="material_type_jade">&font_jade;Jade&font_end;</string>
+    <string name="material_type_jade">&font_jade;Yeşim&font_end;</string>
     <string name="material_type_quartz">&font_quartz;Kuvars&font_end;</string>
-    <string name="material_type_jasper">&font_jasper;Jasper&font_end;</string>
+    <string name="material_type_jasper">&font_jasper;Jaspis&font_end;</string>
     <string name="material_type_sodalite">&font_sodalite;Sodalit&font_end;</string>
     <string name="material_type_onyx">&font_onyx;Damarlı Akik&font_end;</string>
     <string name="material_type_serpentine">&font_serpentine;Yılan Taşı&font_end;</string>
@@ -3470,6 +3524,9 @@
     <string name="title_the_ascended_male">%1$s, &asterisk_ascend_color;Yükseliş Adamı&font_end;</string>
     <string name="title_the_ascended_female">%1$s, &asterisk_ascend_color;Yükseliş Kadını&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, &asterisk_ascend_color;Yükselmiş Varlık&font_end;</string>
+    <string name="title_the_eternal_male">%1$s, &font_infinity;Ebedi&font_end;</string>
+    <string name="title_the_eternal_female">%1$s, &font_infinity;Ebedi&font_end;</string>
+    <string name="title_the_eternal_no_gender">%1$s, &font_infinity;Ebedi&font_end;</string>
 
     <string name="material_type_ascension_flame">&asterisk_ascend_color;Yükseliş &font_end;&font_red;Alevi&font_end;</string>
 
@@ -3625,7 +3682,7 @@
     <string name="quest_quit">\'%s\'den çıktın…</string>
     <string name="tool_doesnt_need_to_be_repaired">Bu aletin tamire ihtiyacı yok!</string>
 
-    <string name="merchant_quest_quit_description">&font_gold;%1$s&font_end; at &font_cyan;%2$d&font_end;, &font_cyan;%3$d &font_end;has asked you to bring &font_cyan;%4$d &font_end;%5$s.</string>
+    <string name="merchant_quest_quit_description">&font_gold;%1$s&font_end;, &font_cyan;%2$d&font_end;, &font_cyan;%3$d &font_end;konumunda senden &font_cyan;%4$d &font_end;adet %5$s getirmeni istedi.</string>
 
     <string name="content_description_arrow_to_unfold">Bunu açmak için oka tıkla</string>
     <string name="settings_show_hero_icon">Kahraman İkonunu Göster</string>
@@ -3772,6 +3829,7 @@
 
     <string name="tool_chopping_axe_infinite">&font_infinity;Sonsuz &font_end;&font_wood;Ağaç Kesme &font_end;Baltası</string>
     <string name="tool_pickaxe_infinite">&font_infinity;Sonsuz &font_end;&font_silver;Kazma&font_end;</string>
+    <string name="tool_shovel_infinite">&font_infinity;Sonsuz &font_end;&font_stone;Kürek&font_end;</string>
     <string name="tool_fishing_rod_infinite">&font_infinity;Sonsuz &font_end;&font_cyan;Olta&font_end;</string>
     <string name="tool_net_infinite">&font_infinity;Sonsuz &font_end;&font_insect;Ağ&font_end;</string>
     <string name="tool_skinning_knife_infinite">&font_infinity;Sonsuz &font_end;&font_skin;Deri Yüzme &font_end;Bıçağı</string>
@@ -3872,6 +3930,7 @@
     <string name="settings_show_progress_bars">İlerleme Çubuklarını Göster</string>
 
     <string name="wise_have_in_void_island">Harika, buradasın! Dikkatli olmalısın… Buradaki yaratıklar daha tehlikeli… Ve seni bekleyen güçlü bir varlık var…</string>
+    <string name="void_master_after_killing_text_void_touched">Sen…&br;&br;Bu sözleri sana daha önce söyledim… Şimdi kül olmuş bir dünyada, bundan önce doğmadan batan dünyada.&br;&br;&font_infinity;%1$s&font_end;. Orada beni &font_cyan;%2$d &font_end;kez toprağa gömdün ve &font_cyan;%2$d &font_end;kez adını hiç duymamış bir gökyüzünün altında uyandım…&br;&br;Ve yine de geçtin. Neredeyse hiçbir şey geçemez.&br;&br;Burada beni istediğin kadar öldür. Bekliyordum…</string>
 
     <string name="void_master_after_killing_text_3_new">Pekala pekala… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this… You will know what to do with it… See you soon…</string>
     <string name="settings_show_double_space_map">Haritada Çift Alan</string>
@@ -3894,7 +3953,7 @@
     <string name="your_active_pet_is_not_dead">Aktif &font_pet;Evcil Hayvanın &font_end;ölü değil…</string>
 
 
-    <string name="tile_content_type_rubber_chicken">&font_legendary;Rubber &font_end;&font_animal;Chicken&font_end;</string>
+    <string name="tile_content_type_rubber_chicken">&font_legendary;Lastik &font_end;&font_animal;Tavuk&font_end;</string>
 
 
     <string name="dead_reason_by_cactus">Bir &font_cactus;Kaktüs&font_end; alırken öldün!</string>
@@ -3913,69 +3972,69 @@
 
 
     <!-- NEW STRINGS -->
-    <string name="dropped_ammo_auto_looted_toast">You looted some of the used &font_wood;ammo&font_end;!</string>
-    <string name="settings_auto_loot_ammo_enabled">Combat auto loot ammo enabled</string>
-    <string name="dungeon_completed">(Completed)</string>
+    <string name="dropped_ammo_auto_looted_toast">Kullanılmış &font_wood;mermilerin &font_end;bir kısmını topladın!</string>
+    <string name="settings_auto_loot_ammo_enabled">Savaşta mermileri otomatik toplama açık</string>
+    <string name="dungeon_completed">(Tamamlandı)</string>
 
-    <string name="animal_newt">Newt</string>
-    <string name="animal_parrot">Parrot</string>
-    <string name="animal_dragonfly">Dragonfly</string>
+    <string name="animal_newt">Semender</string>
+    <string name="animal_parrot">Papağan</string>
+    <string name="animal_dragonfly">Yusufçuk</string>
     <string name="animal_quetzalcoatlus">Quetzalcoatlus</string>
     <string name="animal_koala">Koala</string>
     <string name="animal_smilodon">Smilodon</string>
 
-    <string name="food_kalamari_kebab">&font_pet;Kalamari &font_end;&font_wood;Kebab&font_end;</string>
-    <string name="food_impaled_insects">&font_wood;Impaled &font_end;&font_insect;Insects&font_end;</string>
-    <string name="food_sushi">&font_blue;Sushi&font_end;</string>
-    <string name="food_stone_soup">&font_stone;Stone &font_end;&font_white;Soup&font_end;</string>
-    <string name="food_jello">&font_red;Jello&font_end;</string>
+    <string name="food_kalamari_kebab">&font_pet;Kalamar &font_end;&font_wood;Kebabı&font_end;</string>
+    <string name="food_impaled_insects">&font_wood;Şişe Geçirilmiş &font_end;&font_insect;Böcekler&font_end;</string>
+    <string name="food_sushi">&font_blue;Suşi&font_end;</string>
+    <string name="food_stone_soup">&font_stone;Taş &font_end;&font_white;Çorbası&font_end;</string>
+    <string name="food_jello">&font_red;Jöle&font_end;</string>
 
-    <string name="material_type_gelatine">&font_dark_red;Gelatine&font_end;</string>
+    <string name="material_type_gelatine">&font_dark_red;Jelatin&font_end;</string>
 
-    <string name="you_cant_go">You can\'t go</string>
-    <string name="cant_use_this_here">Can\'t use this here…</string>
+    <string name="you_cant_go">Oraya gidemezsin</string>
+    <string name="cant_use_this_here">Bunu burada kullanamazsın…</string>
 
-    <string name="tile_content_type_jewelry">&font_pink;Jewelry&font_end;</string>
-    <string name="tile_content_type_grave">&font_stone;Grave&font_end;</string>
+    <string name="tile_content_type_jewelry">&font_pink;Mücevher&font_end;</string>
+    <string name="tile_content_type_grave">&font_stone;Mezar&font_end;</string>
 
-    <string name="tile_content_type_trainer">&font_epic;Trainer&font_end;</string>
+    <string name="tile_content_type_trainer">&font_epic;Antrenör&font_end;</string>
     <string name="trainer_message">Welcome! I can train you if you pay me good &font_gold;gold&font_end;… Get stronger with my lessons!</string>
-    <string name="gold_to_base_stats_attack">Increase &font_attack;Attack &font_end; [&font_attack;%2$d&font_end;] &br;(&font_gold;%1$,d &font_end;&font_gold;gold&font_end;)</string>
+    <string name="gold_to_base_stats_attack">&font_attack;Saldırıyı &font_end;Artır [&font_attack;%2$d&font_end;] &br;(&font_gold;%1$,d &font_end;&font_gold;altın&font_end;)</string>
     <string name="gold_to_base_stats_defense">Increase &font_defense;Defense &font_end;
         [&font_defense;%2$d&font_end;] &br;(&font_gold;%1$,d &font_end;&font_gold;gold&font_end;)</string>
-    <string name="gold_to_base_stats_speed">Increase &font_speed;Speed &font_end; [&font_speed;%2$d&font_end;] &br;(&font_gold;%1$,d &font_end;&font_gold;gold&font_end;)</string>
-    <string name="gold_to_base_stats_intelligence">Increase &font_mana;Intelligence &font_end; [&font_mana;%2$d&font_end;] &br;(&font_gold;%1$,d &font_end;&font_gold;gold&font_end;)</string>
+    <string name="gold_to_base_stats_speed">&font_speed;Hızı &font_end;Artır [&font_speed;%2$d&font_end;] &br;(&font_gold;%1$,d &font_end;&font_gold;altın&font_end;)</string>
+    <string name="gold_to_base_stats_intelligence">&font_mana;Zekayı &font_end;Artır [&font_mana;%2$d&font_end;] &br;(&font_gold;%1$,d &font_end;&font_gold;altın&font_end;)</string>
 
     <!-- DO NOT TRANSLATE -->
-    <string name="grave_scott">I love you, Mom. I always will. You are eternal.&br;Charlene Samuel 1939–2015 &br;#Foreverlove&br;</string>
+    <string name="grave_scott">Seni seviyorum anne. Hep seveceğim. Sen ebedisin.&br;Charlene Samuel 1939–2015 &br;#Foreverlove&br;</string>
     <string name="grave_bearer">26.2.1946 – 5.9.2020&br;17.3.1942 – 3.3.2012&br;</string>
 
     <!-- TRANSLATE -->
-    <string name="grave_other">It\'s an old grave…</string>
+    <string name="grave_other">Eski bir mezar…</string>
 
-    <string name="tool_shovel">&font_stone;Shovel&font_end;</string>
-    <string name="tool_action_shovel">&font_stone;Digging&font_end;</string>
-    <string name="item_info_tool_shovel">Use this to &font_stone;Dig &font_end;on a &font_gold;Treasure &font_end;&font_wood;Spot&font_end;, on a &font_stone;Grave &font_end;and also to &font_stone;Dig &font_end;walls on &font_stone;Dungeons&font_end;.</string>
-    <string name="skill_digger">&font_stone;Digger&font_end;</string>
-    <string name="skill_digger_description">The higher this skill, the better chances of successfully digging.</string>
+    <string name="tool_shovel">&font_stone;Kürek&font_end;</string>
+    <string name="tool_action_shovel">&font_stone;Kazma İşlemi&font_end;</string>
+    <string name="item_info_tool_shovel">Bunu bir &font_gold;Hazine &font_end;&font_wood;Noktasını&font_end;, bir &font_stone;Mezarı &font_end;&font_stone;kazmak &font_end;ve ayrıca &font_stone;Zindanlardaki &font_end;duvarları &font_stone;kazmak &font_end;için kullan.</string>
+    <string name="skill_digger">&font_stone;Kazıcı&font_end;</string>
+    <string name="skill_digger_description">Bu beceri ne kadar yüksek olursa, başarıyla kazma ihtimali o kadar artar.</string>
 
-    <string name="materialsource_treasure_spot">&font_gold;Treasure &font_end;&font_wood;Spot&font_end;</string>
-    <string name="button_dig">Dig</string>
-    <string name="tile_content_type_treasure_map">&font_gold;Treasure &font_end;&font_wood;Map&font_end;</string>
-    <string name="item_info_treasure_map">Use this magical &font_gold;Treasure &font_end;&font_wood;Map &font_end;to know the location of a &font_gold;Treasure &font_end;&font_wood;Spot &font_end;in the current island.</string>
-    <string name="treasure_map_marks_coordinates">The &font_gold;Treasure &font_end;&font_wood;Map &font_end;displays an &font_wood;X &font_end;in %s!</string>
-    <string name="treasure_map_treasure_not_found">The &font_gold;Treasure &font_end;&font_wood;Map &font_end;didn\'t find any &font_gold;Treasure &font_end;&font_wood;Spot&font_end;…</string>
-    <string name="dig_dialog_title">Dig</string>
-    <string name="dig_dialog_message">Use your %s to Dig this wall?</string>
+    <string name="materialsource_treasure_spot">&font_gold;Hazine &font_end;&font_wood;Noktası&font_end;</string>
+    <string name="button_dig">Kaz</string>
+    <string name="tile_content_type_treasure_map">&font_gold;Hazine &font_end;&font_wood;Haritası&font_end;</string>
+    <string name="item_info_treasure_map">Bu büyülü &font_gold;Hazine &font_end;&font_wood;Haritasını &font_end;kullanarak mevcut adadaki bir &font_gold;Hazine &font_end;&font_wood;Noktasının &font_end;yerini öğren.</string>
+    <string name="treasure_map_marks_coordinates">&font_gold;Hazine &font_end;&font_wood;Haritası &font_end;%s konumunda bir &font_wood;X &font_end;gösteriyor!</string>
+    <string name="treasure_map_treasure_not_found">&font_gold;Hazine &font_end;&font_wood;Haritası &font_end;hiçbir &font_gold;Hazine &font_end;&font_wood;Noktası &font_end;bulamadı…</string>
+    <string name="dig_dialog_title">Kaz</string>
+    <string name="dig_dialog_message">Bu duvarı kazmak için %s kullanılsın mı?</string>
 
-    <string name="monster_tag_diamond">&font_cyan;*&font_end;&font_diamond;Diamonded&font_end;&font_cyan;*&font_end;</string>
-    <string name="monster_tag_gold">&font_cyan;*&font_end;&font_gold;Golden&font_end;&font_cyan;*&font_end;</string>
-    <string name="monster_tag_silver">&font_cyan;*&font_end;&font_silver;Silvered&font_end;&font_cyan;*&font_end;</string>
+    <string name="monster_tag_diamond">&font_cyan;*&font_end;&font_diamond;Elmaslı&font_end;&font_cyan;*&font_end;</string>
+    <string name="monster_tag_gold">&font_cyan;*&font_end;&font_gold;Altın&font_end;&font_cyan;*&font_end;</string>
+    <string name="monster_tag_silver">&font_cyan;*&font_end;&font_silver;Gümüş&font_end;&font_cyan;*&font_end;</string>
 
-    <string name="status_royal_rank">Royal Rank: &font_gold;%1$d&font_end;</string>
+    <string name="status_royal_rank">Kraliyet Rütbesi: &font_gold;%1$d&font_end;</string>
 
-    <string name="tile_content_type_obelisk">&font_gold;Obelisk&font_end;</string>
-    <string name="tile_content_type_troll_portal">&font_green;Troll &font_end;&font_portal;Portal&font_end;</string>
+    <string name="tile_content_type_obelisk">&font_gold;Dikilitaş&font_end;</string>
+    <string name="tile_content_type_troll_portal">&font_green;Trol &font_end;&font_portal;Portalı&font_end;</string>
 
     <string name="obelisk_text_1">1. jlinwg f xfm</string>
     <string name="obelisk_text_2">2. jwzxfjwy jyfrnyqz</string>
@@ -3988,44 +4047,72 @@
     <string name="obelisk_text_9">9. xswzy sjajx</string>
     <string name="obelisk_text_10">10. jmy pjjx,</string>
 
-    <string name="troll_island_dialog_title">&font_gold;Troll &font_end;&font_cyan;Island &font_end;&font_portal;Portal &font_end;</string>
-    <string name="troll_island_dialog_message">A strange &font_portal;Portal &font_end;has appeared! Do you want to enter?</string>
-    <string name="troll_island_dialog_portal_disappear">The &font_gold;Troll &font_end;&font_cyan;Island &font_end;&font_portal;Portal &font_end;disappears…</string>
+    <string name="troll_island_dialog_title">&font_gold;Trol &font_end;&font_cyan;Adası &font_end;&font_portal;Portalı &font_end;</string>
+    <string name="troll_island_dialog_message">Garip bir &font_portal;Portal &font_end;belirdi! Girmek istiyor musun?</string>
+    <string name="troll_island_dialog_portal_disappear">&font_gold;Trol &font_end;&font_cyan;Adası &font_end;&font_portal;Portalı &font_end;kayboluyor…</string>
 
-    <string name="island_type_troll">&font_gold;Troll&font_end;</string>
-    <string name="island_arrival_type_troll_island">You arrive to what seems to be a small island. You hear some growlings in the distance.</string>
+    <string name="island_type_troll">&font_gold;Trol&font_end;</string>
+    <string name="island_arrival_type_troll_island">Küçük bir adaya benzeyen bir yere varıyorsun. Uzaktan hırıltılar duyuyorsun.</string>
+    <string name="island_type_dream">&font_cyan;Rüya&font_end;</string>
+    <string name="island_arrival_type_dream_island">Uyuyakalmış gibisin ama çok rüya gibi bir yere vardın. Burada huzuru ve sakinliği hissedebiliyorsun…</string>
 
-    <string name="tile_type_troll_cave">Troll Cave</string>
+    <string name="tile_type_troll_cave">Trol Mağarası</string>
+    <string name="tile_type_dream_cloud">&font_cyan;Rüya Bulutu&font_end;</string>
 
-    <string name="achievement_name_troll_hunter">Troll Hunter</string>
-    <string name="achievement_desc_troll_hunter">Arrive to a Troll Island for the first time.</string>
+    <string name="achievement_name_troll_hunter">Trol Avcısı</string>
+    <string name="achievement_desc_troll_hunter">İlk kez bir Trol Adasına var.</string>
 
-    <string name="title_the_troll_hunter_male">%1$s, the &font_stone;Troll Hunter&font_end;</string>
-    <string name="title_the_troll_hunter_female">%1$s, the &font_stone;Troll Hunter&font_end;</string>
-    <string name="title_the_troll_hunter_no_gender">%1$s, the &font_stone;Troll Hunter&font_end;</string>
+    <string name="title_the_troll_hunter_male">%1$s, &font_stone;Trol Avcısı&font_end;</string>
+    <string name="title_the_troll_hunter_female">%1$s, &font_stone;Trol Avcısı&font_end;</string>
+    <string name="title_the_troll_hunter_no_gender">%1$s, &font_stone;Trol Avcısı&font_end;</string>
 
-    <string name="material_type_troll_crown">&font_green;Troll &font_end;&font_gold;Crown&font_end;</string>
-    <string name="troll_portal_enter_message">Enter this &font_green;Troll &font_end;&font_portal;Portal&font_end;?&br;&br;(If you do, you won\'t be able to come back to this island…)</string>
+    <string name="material_type_troll_crown">&font_green;Trol &font_end;&font_gold;Tacı&font_end;</string>
+    <string name="troll_portal_enter_message">Bu &font_green;Trol &font_end;&font_portal;Portalına &font_end;girilsin mi?&br;&br;(Girersen bu adaya geri dönemeyeceksin…)</string>
 
     <string name="tile_content_type_arena">&font_red;Arena&font_end;</string>
-    <string name="enter_arena_message">Enter the &font_red;Arena&font_end;?&br;&br;You will fight against various enemies of your same level, one after the other.&br;&br;If you win, you will earn a special prize!&br;&br;It costs &font_gold;%d Gold &font_end;to participate.</string>
-    <string name="won_arena_message">Congratulations!&br;&br;You won! Here you have the prize: %1$s and &font_gold;%2$d Gold&font_end;!&br;&br;Bye, champion!</string>
-    <string name="arena_already_completed">You already won in this &font_red;Arena&font_end;, champion!</string>
-    <string name="achievement_desc_arena_fighter">Win in the Arena for the first time.</string>
+    <string name="enter_arena_message">&font_red;Arenaya &font_end;girilsin mi?&br;&br;Aynı seviyedeki çeşitli düşmanlarla sırayla savaşacaksın.&br;&br;Kazanırsan özel bir ödül alacaksın!&br;&br;Katılım ücreti &font_gold;%d Altın&font_end;.</string>
+    <string name="won_arena_message">Tebrikler!&br;&br;Kazandın! İşte ödülün: %1$s ve &font_gold;%2$d Altın&font_end;!&br;&br;Güle güle, şampiyon!</string>
+    <string name="arena_already_completed">Bu &font_red;Arenayı &font_end;zaten kazandın, şampiyon!</string>
+    <string name="achievement_arena_fighter" tools:ignore="MissingTranslation">Arena Savaşçısı</string>
+    <string name="achievement_desc_arena_fighter">İlk kez Arenada kazan.</string>
+    <string name="achievement_dreamer" tools:ignore="MissingTranslation">&font_cyan;Rüyacı&font_end;</string>
+    <string name="achievement_desc_dreamer">İlk kez bir Rüya Adası ile karşılaş.</string>
 
-    <string name="title_the_arena_fighter_male">%1$s, the &font_red;Arena Fighter&font_end;</string>
-    <string name="title_the_arena_fighter_female">%1$s, the &font_red;Arena Fighter&font_end;</string>
-    <string name="title_the_arena_fighter_no_gender">%1$s, the &font_red;Arena Fighter&font_end;</string>
-    <string name="arena_first_enemy_is_here">The first enemy is here!</string>
-    <string name="arena_next_enemy_is_here">The next enemy is here!</string>
-    <string name="arena_last_enemy_is_here">The last enemy is here!</string>
-    <string name="troll_shield">&font_green;Troll&font_end;</string>
-    <string name="world_current">Current</string>
+    <string name="title_the_arena_fighter_male">%1$s, &font_red;Arena Dövüşçüsü&font_end;</string>
+    <string name="title_the_arena_fighter_female">%1$s, &font_red;Arena Dövüşçüsü&font_end;</string>
+    <string name="title_the_arena_fighter_no_gender">%1$s, &font_red;Arena Dövüşçüsü&font_end;</string>
+    <string name="arena_first_enemy_is_here">İlk düşman geldi!</string>
+    <string name="arena_next_enemy_is_here">Sıradaki düşman geldi!</string>
+    <string name="arena_last_enemy_is_here">Son düşman geldi!</string>
+    <string name="troll_shield">&font_green;Trol&font_end;</string>
+    <string name="world_current">Mevcut</string>
 
-    <string name="spell_almost_kill_name">&font_pet;Almost &font_end;&font_red;Kill&font_end;</string>
-    <string name="spell_almost_kill_desc">Hits the enemy, leaving it at 1 health points if its health was greater than 1, otherwise you kill it.</string>
-    <string name="spell_almost_kill_desc_combat">You hit %1$s! %2$s receives &font_red;%3$d &font_end;damage!</string>
-    <string name="you_left_the_monster_very_weak">You left %1$s very weak! Increased chances of &font_pet;capturing &font_end;it!</string>
+    <string name="spell_almost_kill_name">&font_pet;Neredeyse &font_end;&font_red;Öldür&font_end;</string>
+    <string name="spell_almost_kill_desc">Düşmana vurur; canı 1\'den fazlaysa 1 can puanı bırakır, aksi halde onu öldürürsün.</string>
+    <string name="spell_almost_kill_desc_combat">%1$s hedefine vurdun! %2$s &font_red;%3$d &font_end;hasar alıyor!</string>
+    <string name="you_left_the_monster_very_weak">%1$s hedefini çok zayıf bıraktın! Onu &font_pet;ele geçirme &font_end;şansı arttı!</string>
+    <string name="button_points_of_interest">Noktalar</string>
+    <string name="used_item">%1$s kullanıldı!</string>
+    <string name="material_type_apple">&font_plant;Elma&font_end;</string>
+    <string name="tile_content_type_young_boy_not_so_young">Pek Genç Olmayan Çocuk</string>
+    <string name="skill_beer_crafter">&font_gold;Bira &font_end;&font_cyan;Üreticisi&font_end;</string>
+    <string name="skill_elven_magic">&font_mana;Elf Büyüsü&font_end;</string>
+    <string name="skill_vision">&font_mushroom;Görüş&font_end;</string>
+    <string name="skill_beer_crafter_description">&font_gold;Bira &font_end;ve &font_epic;Destansı&font_end; &font_gold;Bira&font_end; üretebilir</string>
+    <string name="skill_elven_magic_description">Fazladan &font_mana;manan &font_end;olur (&font_cyan;+25&font_end;)</string>
+    <string name="skill_vision_description">Zindanlarda &font_red;Meşale &font_end;gerekmeden geniş görüş alanına sahip olursun.</string>
+    <string name="tile_content_type_black_hole">&font_ash;Kara Delik&font_end;</string>
+    <string name="black_hole_no_interaction_message">Bu, her şeyi emmeye hazır görünen bir &font_ash;Kara Delik&font_end;… Dokunmamak daha iyi…</string>
+    <string name="black_hole_not_enough_flame">&asterisk_ascend_color;Yükselme &font_end;&font_red;Alevin &font_end;bu &font_ash;Kara Delik\'e &font_end;yaklaştıkça daha güçlü parlıyor gibi…</string>
+    <string name="black_hole_not_enough_flames">&asterisk_ascend_color;Yükselme &font_end;&font_red;Alevlerin &font_end;bu &font_ash;Kara Delik\'e &font_end;yaklaştıkça daha güçlü parlıyor gibi…</string>
+    <string name="black_hole_enough_flame">&asterisk_ascend_color;Yükselme &font_end;&font_red;Alevlerin &font_end;bu &font_ash;Kara Delik\'e &font_end;yaklaştıkça daha güçlü parlıyor gibi…&br;&br;&font_ash;Kara Delik &font_end;&asterisk_ascend_color;Yükselme &font_end;&font_red;Alevlerini &font_end;istiyor… İçine atmak ister misin?</string>
+    <string name="achievement_desc_black_hole">Tüm &asterisk_ascend_color;Yükselme &font_end;&font_red;Alevlerini &font_end;bir &font_ash;Kara Delik\'e &font_end;at!</string>
+    <string name="title_the_black_hole">%1$s, &font_ash;Kara Delik&font_end;</string>
+    <string name="title_the_dreamer">%1$s, &font_cyan;Rüyacı&font_end;</string>
+    <string name="black_hole_disappears">Kara Delik kayboluyor ve onunla birlikte Yükselme Alevlerin de… ama bedeninin bir şekilde değiştiğini fark ediyorsun…</string>
+    <string name="status_black_hole_level">&font_ash;Kara Delik &font_end;&font_cyan;seviyesi&font_end;&font_white;: &font_end;&font_red;%1$d&font_end;</string>
+    <string name="island_fix_title">Yaratıcı</string>
+    <string name="island_fix_message">Dikkat, kahraman… Bu dünyada ve son seyahat ettiğin adada bir aksaklık olmuş gibiydi ve sonsuza dek yok olmanı önlemek için seni başlangıç adana ışınlamam gerekti…&br;&br;Bu aksaklıklar eski yaralar — seninkinin enkazından yükselmeden çok önce batmış bir adalar dünyasının silik yankıları…&br;&br;Bu sorun için tanrıları ve beni bağışla, umarım geri kalan her şey yolundadır!</string>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- SAVE EXPORT / IMPORT                                                                    -->
@@ -4048,6 +4135,35 @@
     <string name="text_import_unsupported_version_message">Bu kayıt oyunun daha yeni bir sürümünden dışa aktarılmış. Lütfen Random Adventure Roguelike II oyununu güncelle ve tekrar dene.</string>
     <string name="text_import_failed_title">İçe aktarılamadı</string>
     <string name="text_import_failed_message">Kayıt içe aktarılamadı. Slotların değiştirilmedi.</string>
+    <string name="text_new_game_name_needed">Lütfen önce kahramanın için bir ad yaz.</string>
+    <string name="text_journey_log_copied">Seyahat günlüğü kopyalandı!</string>
+    <string name="text_save_progress_preparing">Hazırlanıyor…</string>
+    <string name="text_save_progress_packing_islands">Adalar paketleniyor…</string>
+    <string name="text_save_progress_writing_islands">Adalar yazılıyor…</string>
+    <string name="text_save_progress_finishing">Bitiriliyor…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">Açıldı</string>
+    <string name="a11y_achievement_locked">Kilitli</string>
+    <string name="a11y_achievement_hidden">Gizli başarım</string>
+    <string name="a11y_achievement_row">%1$s. %2$s. %3$s</string>
+    <string name="a11y_unknown">Bilinmiyor</string>
+    <string name="a11y_amount_out_of">%2$d içinde %1$d</string>
+    <string name="a11y_title_with_amount">%1$s, %2$s</string>
+    <string name="a11y_increase_attack">Saldırıyı artır</string>
+    <string name="a11y_increase_defense">Savunmayı artır</string>
+    <string name="a11y_increase_speed">Hızı artır</string>
+    <string name="a11y_increase_intelligence">Zekayı artır</string>
+    <string name="a11y_world_mark_island">%1$s işaretle</string>
+    <string name="a11y_shop_sell_all">Hepsini sat</string>
+    <string name="a11y_cemetery_remove_action">Mezarlıktan kaldır</string>
+    <string name="a11y_cemetery_info_for">%1$s için ayrıntıları göster</string>
+    <string name="a11y_cemetery_row">%1$d. %2$s</string>
+    <string name="a11y_cemetery_level">Seviye %1$d</string>
+    <string name="a11y_cemetery_asterisk_level">%1$d. seviyeye ulaştı</string>
+    <string name="a11y_cemetery_asterisk_main_story">Ana hikaye tamamlandı</string>
+    <string name="a11y_cemetery_asterisk_void_master">Hiçlik Efendisi yenildi</string>
+    <string name="a11y_cemetery_asterisk_creator">Yaratıcıyla tanıştı</string>
+    <string name="a11y_cemetery_asterisk_ascended">Yükseldi</string>
 
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->

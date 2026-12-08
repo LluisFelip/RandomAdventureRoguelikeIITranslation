@@ -23,11 +23,13 @@
     <string name="content_description_tile_content_image">Tile Content Image</string>
     <string name="content_description_recipe_image">The recipe image</string>
     <string name="content_description_monster_icon">Monster Icon</string>
+    <string name="content_description_monster_captured">Монстра упіймано</string>
     <string name="content_description_decrease_minimap_size">Decrease Minimap Size</string>
     <string name="content_description_increase_minimap_size">Increase Minimap Size</string>
     <string name="button_shortcut_content_description">Add to combat shortcut</string>
     <string name="content_description_ranged_weapon_image">Ranged Weapon</string>
     <string name="content_description_dungeon_current_position_info">Current dungeon position button</string>
+    <string name="content_description_dungeon_minimap">Мінікарта підземелля. Для напрямків скористайтеся кнопкою «Інфо».</string>
 
 
     <string name="menu_new_game">Нова Гра</string>
@@ -79,6 +81,8 @@
     <string name="about_title">&line_break;Про RAR II</string>
     <string name="about_text">Ця гра була розроблена однією людиною з любов\'ю і терпінням :)&br;&br;Я був би радий почути Вашу думку! Не соромтеся написати мені і поділитися своїми ідеями і пропозиціями.&br;&br;Сподіваюся, вам сподобається Ваше пригода!</string>
     <string name="about_discord">RAR II на Discord</string>
+    <string name="about_archison_games">Archison Games</string>
+    <string name="about_archison_website">Сайт Archison</string>
 
     <string name="new_game_welcome_hero_whats_your_name">Вітаю, герой! Як тебе звати?</string>
     <string name="new_game_hero_name">Hero</string>
@@ -173,6 +177,8 @@
     <string name="button_sort_by_level">Sort (level)</string>
     <string name="button_sort_by_type">Sort (type)</string>
     <string name="button_sort_by_az">Sort (A-Z)</string>
+    <string name="button_sort_by_mark">Сортувати (Позначка)</string>
+    <string name="button_sort_by_notes">Сортувати (Інфо)</string>
     <string name="button_mine">Mine</string>
     <string name="button_chop_tree">Chop Tree</string>
     <string name="button_fish">Fish</string>
@@ -201,6 +207,23 @@
     <string name="button_deposit_bank">&font_gold;Deposit&font_end;</string>
     <string name="button_exit">Exit</string>
     <string name="button_cancel">Cancel</string>
+    <string name="void_seal_menu">Фрагмент Нескінченності</string>
+    <string name="void_seal_eternal">Вічний</string>
+    <string name="void_seal_title">&font_void;Фрагмент &font_end;&font_infinity;Нескінченності&font_end;</string>
+    <string name="void_seal_message">Дещо перейшло з світу, якого більше немає.&br;&br;Якщо &font_void;Фрагмент &font_end;&font_infinity;Нескінченності&font_end; належав вам у світі до цього… назвіть ім\'я, яке ви носили там, і &font_void;Фрагмент&font_end;, який воно вам дало…</string>
+    <string name="void_seal_message_again">Ви вже носите %1$d…&br;&br;Якщо в світі до цього вам належав ще один &font_void;Фрагмент&font_end;, назвіть те ім\'я та його печатку.&br;&br;Вже названа печатка витрачена.</string>
+    <string name="void_seal_hint_hero_name">Ім\'я героя</string>
+    <string name="void_seal_hint_sigil">VOID-XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="void_seal_button_speak">Назвати</string>
+    <string name="void_seal_accepted_title">&font_void;Безодня &font_end;&font_white;пам\'ятає&font_end;</string>
+    <string name="void_seal_accepted_message">&font_infinity;%1$s&font_end;…&br;&br;Воно знає це ім\'я…&br;&br;Воно пам\'ятає &font_cyan;%2$d &font_end;разів, коли ви клали його в землю, і жодного не забуло…&br;&br;Те, ким ви були, не буде втрачено: тепер ви &font_infinity;Вічний&font_end;.</string>
+    <string name="void_seal_accepted_message_again">І &font_infinity;%1$s&font_end; теж…&br;&br;Ще одне з твоїх імен і &font_cyan;%2$d &font_end;смертей, які воно мені завдало. Тепер мені доводиться пам\'ятати &font_cyan;%3$d &font_end;таких, як ти.&br;&br;Мені це не до вподоби…</string>
+    <string name="void_seal_rejected_spent">Це вже було названо… Воно витрачене.&br;&br;Назви мені ім\'я, якого я не чув.</string>
+    <string name="void_seal_claimed_message">&font_infinity;%1$s&font_end;…&br;&br;Те, що ви носили, знову ваше. Цей герой іде як &font_infinity;Вічний&font_end;.</string>
+    <string name="void_seal_rejected_title">&font_void;Тиша&font_end;</string>
+    <string name="void_seal_rejected_sigil">Ця печатка тут нічого не означає. Перевірте її та назвіть знову.</string>
+    <string name="void_seal_rejected_name">Печатка справжня… але вирізана не для цього імені.</string>
+    <string name="void_seal_rejected_version">Цю печатку створено у світі новішому за цей. Прочитати її поки неможливо.</string>
     <string name="button_free">Free</string>
     <string name="button_thanks">Thanks</string>
     <string name="button_idontknow">I don\'t know…</string>
@@ -271,6 +294,8 @@
     <string name="status_main_story_times">Main Story Completed Times: &font_asterisk_main_story;%1$d&font_end;</string>
     <string name="status_void_master_times">Void Master Killed Times: &font_asterisk_void_master;%1$d&font_end;</string>
     <string name="status_deaths">Deaths: &font_red;%1$d&font_end;</string>
+    <string name="status_cause_of_death">Причина смерті:&br;%1$s</string>
+    <string name="status_cause_of_death_unknown">Невідомо</string>
     <string name="status_ascended_times">Ascended Times: &asterisk_ascend_color;%1$d&font_end;</string>
     <string name="status_met_the_creator_times">Met The Creator Times: &font_asterisk_creator;%1$d&font_end;</string>
     <string name="status_general">&font_cyan;General&font_end;</string>
@@ -3182,6 +3207,7 @@
 
     <string name="dungeon_exit">Exit</string>
     <string name="dungeon_question_mark">\?</string>
+    <string name="dungeon_info">Інфо</string>
     <string name="dungeon_exit_dungeon">You exit %1$s.</string>
     <string name="dungeon_accessibility">You are at &font_cyan;%1$d&font_end;, &font_cyan;%2$d &font_end;in %3$s, Floor &font_cyan;%4$d&font_end;.&br;&br;You can move to the following directions: %5$s.</string>
     <string name="dungeon_can_go_up">You can go &font_cyan;up &font_end;from here.</string>
@@ -3200,8 +3226,39 @@
     <string name="dungeon_south_content">&font_cyan;South&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;East&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;West&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;Напрямки&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: ідіть &font_cyan;%2$s&font_end;, до цілі %3$s.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="one">%1$d крок</item>
+        <item quantity="few">%1$d кроки</item>
+        <item quantity="many">%1$d кроків</item>
+        <item quantity="other">%1$d кроку</item>
+    </plurals>
+    <string name="dungeon_nearest_item">Найближчий предмет</string>
+    <string name="dungeon_nearest_monster">Найближчий монстр</string>
+    <string name="dungeon_stairs_down">Сходи вниз</string>
+    <string name="dungeon_stairs_up">Сходи вгору</string>
+    <string name="dungeon_way_out">Вихід</string>
+    <string name="dungeon_known_title">&font_cyan;Виявлено на цьому поверсі&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">На цьому поверсі поки більше нічого не виявлено.</string>
+    <string name="dungeon_offset_north">%1$d на північ</string>
+    <string name="dungeon_offset_south">%1$d на південь</string>
+    <string name="dungeon_offset_east">%1$d на схід</string>
+    <string name="dungeon_offset_west">%1$d на захід</string>
+    <plurals name="dungeon_route_more_steps">
+        <item quantity="one">потім ще %1$d крок</item>
+        <item quantity="few">потім ще %1$d кроки</item>
+        <item quantity="many">потім ще %1$d кроків</item>
+        <item quantity="other">потім ще %1$d кроку</item>
+    </plurals>
+    <string name="dungeon_no_known_path">%1$s (шлях поки невідомий)</string>
+    <string name="dungeon_announce_floor">Поверх %1$d.</string>
+    <string name="dungeon_announce_open">Відкрито: %1$s.</string>
+    <string name="dungeon_announce_discovered">Виявлено: %1$s.</string>
     <string name="dungeon_boss">&font_dungeon_boss;Boss&font_end;</string>
     <string name="settings_show_combat_shortcuts">Enable Combat Shortcuts</string>
+    <string name="settings_combat_animations">Увімкнути анімації бою</string>
 
     <string name="dungeon_enter_portal">Enter Portal</string>
     <string name="dungeon_entered_portal">You entered the portal and appeared at the entrance of the dungeon!</string>
@@ -3218,6 +3275,7 @@
     <string name="food_cooked_fish">&font_white;Cooked &font_end;&font_blue;Fish&font_end;</string>
     <string name="share_dialog_title">Share</string>
     <string name="share_dialog_message">Share your hero\'s status as an image or as text!</string>
+    <string name="share_status_error">Не вдалося поділитися статусом, будь ласка, зв\'яжіться з розробником!</string>
     <string name="button_share_image">As Image</string>
     <string name="button_share_text">As Text</string>
 
@@ -3305,6 +3363,9 @@
     <string name="title_the_ascended_male">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_female">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
     <string name="title_the_ascended_no_gender">%1$s, the &asterisk_ascend_color;Ascended&font_end;</string>
+    <string name="title_the_eternal_male">%1$s, &font_infinity;Вічний&font_end;</string>
+    <string name="title_the_eternal_female">%1$s, &font_infinity;Вічна&font_end;</string>
+    <string name="title_the_eternal_no_gender">%1$s, &font_infinity;Вічний&font_end;</string>
 
     <string name="material_type_ascension_flame">&asterisk_ascend_color;Ascension &font_end;&font_red;Flame&font_end;</string>
 
@@ -3581,6 +3642,7 @@
 
     <string name="tool_chopping_axe_infinite">&font_infinity;Infinite &font_end;&font_wood;Chopping &font_end;Axe</string>
     <string name="tool_pickaxe_infinite">&font_infinity;Infinite &font_end;&font_silver;Pickaxe&font_end;</string>
+    <string name="tool_shovel_infinite">&font_infinity;Нескінченна &font_end;&font_stone;лопата&font_end;</string>
     <string name="tool_fishing_rod_infinite">&font_infinity;Infinite &font_end;&font_cyan;Fishing &font_end;Rod</string>
     <string name="tool_net_infinite">&font_infinity;Infinite &font_end;&font_insect;Net&font_end;</string>
     <string name="tool_skinning_knife_infinite">&font_infinity;Infinite &font_end;&font_skin;Skinning &font_end;Knife</string>
@@ -3673,6 +3735,7 @@
     <string name="settings_show_progress_bars">Show Progress Bars</string>
 
     <string name="wise_have_in_void_island">Great, you are here! You should be careful… Creatures here are more dangerous… And there\'s a powerful being waiting for you…</string>
+    <string name="void_master_after_killing_text_void_touched">Ти…&br;&br;Я вже казав тобі ці слова… У світі, що тепер попіл, у тому, що затонув до народження цього.&br;&br;&font_infinity;%1$s&font_end;. Ти клав мене в землю &font_cyan;%2$d &font_end;разів, і &font_cyan;%2$d &font_end;разів я прокидався під небом, що ніколи не чуло твого імені…&br;&br;І все ж ти перейшов. Майже ніщо не переходить.&br;&br;Убивай мене тут скільки хочеш. Я чекав…</string>
 
     <string name="void_master_after_killing_text_3_new">Well well… You are wearing a complete set of the &font_void;Void&font_end;… Here, take this… You will know what to do with it… See you soon…</string>
     <string name="settings_show_double_space_map">Double Space In Map</string>
@@ -3790,8 +3853,11 @@
 
     <string name="island_type_troll">&font_gold;Troll&font_end;</string>
     <string name="island_arrival_type_troll_island">You arrive to what seems to be a small island. You hear some growlings in the distance.</string>
+    <string name="island_type_dream">&font_cyan;Сон&font_end;</string>
+    <string name="island_arrival_type_dream_island">Схоже, ви заснули, але опинилися в такому казковому місці. Тут ви відчуваєте мир і спокій…</string>
 
     <string name="tile_type_troll_cave">Troll Cave</string>
+    <string name="tile_type_dream_cloud">&font_cyan;Хмара снів&font_end;</string>
 
     <string name="achievement_name_troll_hunter">Troll Hunter</string>
     <string name="achievement_desc_troll_hunter">Arrive to a Troll Island for the first time.</string>
@@ -3807,7 +3873,10 @@
     <string name="enter_arena_message">Enter the &font_red;Arena&font_end;?&br;&br;You will fight against various enemies of your same level, one after the other.&br;&br;If you win, you will earn a special prize!&br;&br;It costs &font_gold;%d Gold &font_end;to participate.</string>
     <string name="won_arena_message">Congratulations!&br;&br;You won! Here you have the prize: %1$s and &font_gold;%2$d Gold&font_end;!&br;&br;Bye, champion!</string>
     <string name="arena_already_completed">You already won in this &font_red;Arena&font_end;, champion!</string>
+    <string name="achievement_arena_fighter" tools:ignore="MissingTranslation">Боєць арени</string>
     <string name="achievement_desc_arena_fighter">Win in the Arena for the first time.</string>
+    <string name="achievement_dreamer" tools:ignore="MissingTranslation">&font_cyan;Сновида&font_end;</string>
+    <string name="achievement_desc_dreamer">Вперше потрапити на Острів снів.</string>
 
     <string name="title_the_arena_fighter_male">%1$s, the &font_red;Arena Fighter&font_end;</string>
     <string name="title_the_arena_fighter_female">%1$s, the &font_red;Arena Fighter&font_end;</string>
@@ -3822,6 +3891,74 @@
     <string name="spell_almost_kill_desc">Hits the enemy, leaving it at 1 health points if its health was greater than 1, otherwise you kill it.</string>
     <string name="spell_almost_kill_desc_combat">You hit %1$s! %2$s receives &font_red;%3$d &font_end;damage!</string>
     <string name="you_left_the_monster_very_weak">You left %1$s very weak! Increased chances of &font_pet;capturing &font_end;it!</string>
+    <string name="button_points_of_interest">Місця</string>
+    <string name="used_item">Використано: %1$s!</string>
+    <string name="material_type_apple">&font_plant;Яблуко&font_end;</string>
+    <string name="tile_content_type_young_boy_not_so_young">Не такий уже й малий хлопчик</string>
+    <string name="skill_beer_crafter">&font_gold;Пивовар&font_end;</string>
+    <string name="skill_elven_magic">&font_mana;Ельфійська магія&font_end;</string>
+    <string name="skill_vision">&font_mushroom;Зір&font_end;</string>
+    <string name="skill_beer_crafter_description">Може створювати &font_gold;пиво &font_end;та &font_epic;епічне&font_end; &font_gold;пиво&font_end;</string>
+    <string name="skill_elven_magic_description">Більше &font_mana;мани &font_end;(&font_cyan;+25&font_end;)</string>
+    <string name="skill_vision_description">Розширений огляд у підземеллях без потреби у &font_red;Смолоскипі&font_end;.</string>
+    <string name="tile_content_type_black_hole">&font_ash;Чорна діра&font_end;</string>
+    <string name="black_hole_no_interaction_message">Це &font_ash;Чорна діра&font_end;, яка, здається, готова поглинути все… Краще її не торкатися…</string>
+    <string name="black_hole_not_enough_flame">Ваше &font_red;Полум\'я &font_end;&asterisk_ascend_color;Піднесення &font_end;, здається, горить яскравіше, коли ви наближаєтеся до цієї &font_ash;Чорної діри&font_end;…</string>
+    <string name="black_hole_not_enough_flames">Ваше &font_red;Полум\'я &font_end;&asterisk_ascend_color;Піднесення &font_end;, здається, горить яскравіше, коли ви наближаєтеся до цієї &font_ash;Чорної діри&font_end;…</string>
+    <string name="black_hole_enough_flame">Ваше &font_red;Полум\'я &font_end;&asterisk_ascend_color;Піднесення &font_end;, здається, горить яскравіше, коли ви наближаєтеся до цієї &font_ash;Чорної діри&font_end;…&br;&br;&font_ash;Чорна діра &font_end;просить ваше &font_red;Полум\'я &font_end;&asterisk_ascend_color;Піднесення&font_end;… бажаєте кинути його всередину?</string>
+    <string name="achievement_desc_black_hole">Киньте все своє &font_red;Полум\'я &font_end;&asterisk_ascend_color;Піднесення &font_end;в &font_ash;Чорну діру&font_end;!</string>
+    <string name="title_the_black_hole">%1$s, &font_ash;Чорна діра&font_end;</string>
+    <string name="title_the_dreamer">%1$s, &font_cyan;Сновида&font_end;</string>
+    <string name="black_hole_disappears">Чорна діра зникає, а разом з нею і ваше Полум\'я Піднесення… але ви помічаєте, що ваше тіло якось змінилося…</string>
+    <string name="status_black_hole_level">&font_ash;Чорна діра, &font_end;&font_cyan;рівень&font_end;&font_white;: &font_end;&font_red;%1$d&font_end;</string>
+    <string name="island_fix_title">Творець</string>
+    <string name="island_fix_message">Увага, герою… У цьому світі та на останньому острові, куди ви вирушили, стався збій, і мені довелося телепортувати вас на ваш початковий острів, щоб вас не було знищено назавжди…&br;&br;Ці збої — старі рани, слабкі відлуння світу островів, що затонув задовго до того, як ваш піднявся з його уламків…&br;&br;Пробачте богів і мене за цю незручність, сподіваюся, решта в порядку!</string>
+    <string name="settings_save_data">&font_cyan;Дані збереження&font_end;</string>
+    <string name="button_export_save">Експортувати збереження</string>
+    <string name="text_export_confirm_title">Експортувати збереження?</string>
+    <string name="text_export_confirm_message">Буде створено файл збереження вашої поточної гри, який можна зберегти як резервну копію або імпортувати на інший пристрій.</string>
+    <string name="text_export_failed_title">Не вдалося експортувати</string>
+    <string name="text_export_failed_message">Під час підготовки файлу збереження щось пішло не так. Будь ласка, спробуйте ще раз.</string>
+    <string name="button_import_save">Імпортувати збереження</string>
+    <string name="text_import_confirm_title">Імпортувати збереження?</string>
+    <string name="text_import_confirm_message">&bold;%1$s&bold_end;: рівень &font_cyan;%2$d&font_end;</string>
+    <string name="text_import_success_title">Збереження імпортовано!</string>
+    <string name="text_import_success_message">&bold;%1$s&bold_end; готовий продовжити пригоду.</string>
+    <string name="text_import_invalid_file_title">Недійсне збереження</string>
+    <string name="text_import_invalid_file_message">Цей файл не є збереженням Random Adventure Roguelike II, або його пошкоджено чи змінено.</string>
+    <string name="text_import_unsupported_version_title">Збереження занадто нове</string>
+    <string name="text_import_unsupported_version_message">Це збереження експортовано з новішої версії гри. Будь ласка, оновіть Random Adventure Roguelike II і спробуйте ще раз.</string>
+    <string name="text_import_failed_title">Не вдалося імпортувати</string>
+    <string name="text_import_failed_message">Збереження не вдалося імпортувати. Ваші слоти не змінено.</string>
+    <string name="text_new_game_name_needed">Спочатку напишіть ім\'я для свого героя.</string>
+    <string name="text_journey_log_copied">Журнал подорожі скопійовано!</string>
+    <string name="text_save_progress_preparing">Підготовка…</string>
+    <string name="text_save_progress_packing_islands">Пакування островів…</string>
+    <string name="text_save_progress_writing_islands">Запис островів…</string>
+    <string name="text_save_progress_finishing">Завершення…</string>
+    <string name="text_save_progress_count">%1$d / %2$d</string>
+    <string name="a11y_achievement_unlocked">Отримано</string>
+    <string name="a11y_achievement_locked">Заблоковано</string>
+    <string name="a11y_achievement_hidden">Приховане досягнення</string>
+    <string name="a11y_achievement_row">%1$s. %2$s. %3$s</string>
+    <string name="a11y_unknown">Невідомо</string>
+    <string name="a11y_amount_out_of">%1$d з %2$d</string>
+    <string name="a11y_title_with_amount">%1$s, %2$s</string>
+    <string name="a11y_increase_attack">Збільшити атаку</string>
+    <string name="a11y_increase_defense">Збільшити захист</string>
+    <string name="a11y_increase_speed">Збільшити швидкість</string>
+    <string name="a11y_increase_intelligence">Збільшити інтелект</string>
+    <string name="a11y_world_mark_island">Позначити: %1$s</string>
+    <string name="a11y_shop_sell_all">Продати все</string>
+    <string name="a11y_cemetery_remove_action">Видалити з цвинтаря</string>
+    <string name="a11y_cemetery_info_for">Показати подробиці: %1$s</string>
+    <string name="a11y_cemetery_row">%1$d. %2$s</string>
+    <string name="a11y_cemetery_level">Рівень %1$d</string>
+    <string name="a11y_cemetery_asterisk_level">Досягнуто рівня %1$d</string>
+    <string name="a11y_cemetery_asterisk_main_story">Основний сюжет завершено</string>
+    <string name="a11y_cemetery_asterisk_void_master">Володаря Безодні переможено</string>
+    <string name="a11y_cemetery_asterisk_creator">Зустрів Творця</string>
+    <string name="a11y_cemetery_asterisk_ascended">Піднісся</string>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- EASTER EGGS (reserved Creator name, wealthy-player bank greeting)                        -->
