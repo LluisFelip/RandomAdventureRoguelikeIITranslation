@@ -3285,6 +3285,27 @@
     <string name="dungeon_south_content">&font_cyan;South&font_end;: %1$s</string>
     <string name="dungeon_east_content">&font_cyan;East&font_end;: %1$s</string>
     <string name="dungeon_west_content">&font_cyan;West&font_end;: %1$s</string>
+    <string name="dungeon_directions_title">&font_cyan;Directions&font_end;</string>
+    <string name="dungeon_directions_entry">%1$s: go &font_cyan;%2$s&font_end;, %3$s away.</string>
+    <plurals name="dungeon_steps">
+        <item quantity="one">%1$d step</item>
+        <item quantity="other">%1$d steps</item>
+    </plurals>
+    <string name="dungeon_nearest_item">Nearest item</string>
+    <string name="dungeon_nearest_monster">Nearest monster</string>
+    <string name="dungeon_stairs_down">Stairs down</string>
+    <string name="dungeon_stairs_up">Stairs up</string>
+    <string name="dungeon_way_out">Exit</string>
+    <string name="dungeon_known_title">&font_cyan;Discovered on this floor&font_end;</string>
+    <string name="dungeon_known_entry">%1$s: %2$s.</string>
+    <string name="dungeon_known_none">Nothing else discovered on this floor yet.</string>
+    <string name="dungeon_offset_north">%1$d north</string>
+    <string name="dungeon_offset_south">%1$d south</string>
+    <string name="dungeon_offset_east">%1$d east</string>
+    <string name="dungeon_offset_west">%1$d west</string>
+    <string name="dungeon_announce_floor">Floor %1$d.</string>
+    <string name="dungeon_announce_open">Open: %1$s.</string>
+    <string name="dungeon_announce_discovered">Discovered: %1$s.</string>
     <string name="dungeon_boss">&font_dungeon_boss;Boss&font_end;</string>
     <string name="settings_show_combat_shortcuts">Enable Combat Shortcuts</string>
     <string name="settings_combat_animations">Enable Combat Animations</string>
